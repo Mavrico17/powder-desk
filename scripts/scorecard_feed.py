@@ -15,6 +15,7 @@ a problem here can't stop the dashboard update. Standard library only.
 """
 import datetime as dt
 import json
+import math
 import re
 import time
 import urllib.error
@@ -42,6 +43,15 @@ DEFAULTS = {
         "RRFS": ["ncep_rrfs_conus"],
     },
     "hourly_for": ["RRFS"],       # sources that also publish their hour-by-hour series
+    # Open-Meteo turns these models' snow-phase liquid into snow at a flat 7:1, which runs
+    # light for Utah snow. For them the feed converts that liquid again, hour by hour, with
+    # the report's own temperature rule. NBM and RRFS publish their own snow amounts (RRFS
+    # came out near 14:1 at Tony Grove when this was written), so they are left alone.
+    "ratio_rule_models": ["GFS", "ECMWF", "ICON", "GEM"],
+    # [coldest whole-degree F the ratio applies at, snow-to-liquid ratio], warmest band first.
+    # The same rule the report's hourly chart uses for NWS liquid.
+    "ratio_rule": [[31, 10], [28, 12], [24, 14], [None, 16]],
+    "open_meteo_ratio": 7.0,      # the flat ratio Open-Meteo applies
     "forecast_days": 9,           # nine requested = eight full dates, so an evening file still covers Day 7
     "nws_hours": 120,             # length of the NWS hourly series
     "time_budget_s": 150,         # hard cap on the whole feed
@@ -99,6 +109,35 @@ def _hours_in_day(day, tz):
     return round((end.astimezone(utc) - start.astimezone(utc)).total_seconds() / 3600)
 
 
+def _ratio(temp_f, rule):
+    """Snow-to-liquid ratio for a temperature, which is rounded to a whole degree first."""
+    t = math.floor(temp_f + 0.5)
+    for coldest, ratio in rule:
+        if coldest is None or t >= coldest:
+            return ratio
+    return rule[-1][1]
+
+
+def _daily(times, vals, dates, tz):
+    """({date: total or None}, {date: hours with a number}) for hour-ending values.
+
+    Open-Meteo stamps each hourly amount with the END of its hour, so a calendar date's
+    snow is the hours stamped 01:00 that day through 00:00 the next. A total is kept only
+    when every one of those hours has a number: a model that stops partway through a day
+    (RRFS ends at 84 h) gets no total for that day, instead of a partial one that would be
+    logged as a full-day forecast.
+    """
+    per = {}
+    for t, v in zip(times, vals):
+        day = (dt.datetime.fromisoformat(t) - dt.timedelta(hours=1)).date().isoformat()
+        rec = per.setdefault(day, [0.0, 0])
+        if v is not None:
+            rec[0] += v
+            rec[1] += 1
+    totals = {day: (_r(per[day][0]) if day in per and per[day][1] == _hours_in_day(day, tz) else None) for day in dates}
+    return totals, {day: per.get(day, [0.0, 0])[1] for day in dates}
+
+
 def _model_request(model_id, points, tz_name, days, ua):
     params = {
         "latitude": ",".join(f"{p['lat']:.4f}" for p in points),
@@ -115,7 +154,7 @@ def _model_request(model_id, points, tz_name, days, ua):
     return res if isinstance(res, list) else [res]
 
 
-def _model_point(item, model_id, want_hourly, dates, tz):
+def _model_point(item, model_id, want_hourly, dates, tz, rule=None, flat=7.0):
     h, hu = item["hourly"], item.get("hourly_units", {})
     d, du = item.get("daily") or {}, item.get("daily_units", {})
     times = h["time"]
@@ -127,33 +166,40 @@ def _model_point(item, model_id, want_hourly, dates, tz):
     if len(snow) != len(times):
         raise ValueError("hourly snowfall missing or the wrong length")
 
-    # Daily totals from the hourly series. Open-Meteo stamps each hourly amount with the
-    # END of its hour, so a calendar date's snow is the hours stamped 01:00 that day through
-    # 00:00 the next. A total is kept only when every one of those hours has a number: a
-    # model that stops partway through a day (RRFS ends at 84 h) gets no total for that day,
-    # instead of a partial one that would be logged as a full-day forecast.
-    per = {}
-    for t, v in zip(times, snow):
-        day = (dt.datetime.fromisoformat(t) - dt.timedelta(hours=1)).date().isoformat()
-        rec = per.setdefault(day, [0.0, 0])
-        if v is not None:
-            rec[0] += v
-            rec[1] += 1
-    snow_in = {day: (_r(per[day][0]) if day in per and per[day][1] == _hours_in_day(day, tz) else None) for day in dates}
-    hours = {day: per.get(day, [0.0, 0])[1] for day in dates}
+    raw_in, hours = _daily(times, snow, dates, tz)
+    if rule:
+        # Back out the liquid Open-Meteo started from (its snow / 7), then apply the
+        # temperature rule with the model's own temperature for that hour. Using its snow
+        # rather than its total precipitation keeps rain out of the conversion.
+        temp = temp + [None] * (len(snow) - len(temp))
+        ruled = [None if v is None else 0.0 if v == 0 else None if t is None else v / flat * _ratio(t, rule)
+                 for v, t in zip(snow, temp)]
+        snow_in, hours = _daily(times, ruled, dates, tz)
+    else:
+        snow_in = raw_in
+    wet = [(v, q) for v, q in zip(snow, liquid) if v and q]
+    liquid_sum = sum(q for v, q in wet)
 
     own = _scaled(_col(d, "snowfall_sum", model_id), 1 / 2.54 if "cm" in _unit(du, "snowfall_sum", model_id) else 1.0)
     out = {
         "model_id": model_id,
         "grid_elevation_m": item.get("elevation"),
         "snow_in": snow_in,
+        # "temperature rule": snow_in is this model's snow-phase liquid converted with the
+        # report's rule. "model's own": snow_in is the snow amount the model itself gives.
+        "ratio": "temperature rule" if rule else "model's own",
         "hours_with_data": hours,
+        # Snow divided by liquid across this model's snowy hours, as Open-Meteo reports them.
+        # About 7 means Open-Meteo's flat conversion; anything else is the model's own.
+        "open_meteo_implied_ratio": _r(sum(v for v, q in wet) / liquid_sum, 1) if liquid_sum > 0.02 else None,
         # Open-Meteo's own daily sums, for cross-checking only. They split days an hour
         # earlier than snow_in, and for ECMWF three hours earlier still (its last three
         # hours of each day land in the next day), so log snow_in, not these.
         "open_meteo_daily_in": {day: _r(v) for day, v in zip(d.get("time", []), own) if day in dates},
         "has_data": any(v is not None for v in snow),
     }
+    if rule:
+        out["snow_in_open_meteo_7to1"] = raw_in   # what Open-Meteo's flat 7:1 gives, for reference
     if want_hourly:
         last = max((i for i, v in enumerate(snow) if v is not None), default=-1)
         out["hourly"] = {
@@ -177,7 +223,9 @@ def _models(cfg, tz_name, tz, dates, ua, check_time, errors):
                 try:
                     check_time()
                     res = _model_request(model_id, cfg["points"], tz_name, cfg["forecast_days"], ua)
-                    pts = [_model_point(item, model_id, source in cfg["hourly_for"], dates, tz) for item in res]
+                    rule = cfg["ratio_rule"] if source in cfg["ratio_rule_models"] else None
+                    pts = [_model_point(item, model_id, source in cfg["hourly_for"], dates, tz,
+                                        rule, cfg["open_meteo_ratio"]) for item in res]
                     if len(pts) != len(cfg["points"]):
                         raise ValueError(f"expected {len(cfg['points'])} points, got {len(pts)}")
                 except OutOfTime:
@@ -314,12 +362,27 @@ def build(config, now, ua):
     except OutOfTime:
         errors.append(f"Stopped early: the feed's {cfg['time_budget_s']} s time budget ran out")
 
+    bands, warmer = [], None
+    for coldest, ratio in cfg["ratio_rule"]:
+        if warmer is None:
+            bands.append(f"{ratio}:1 at {coldest}F and warmer")
+        elif coldest is None:
+            bands.append(f"{ratio}:1 at {warmer - 1}F and colder")
+        else:
+            bands.append(f"{ratio}:1 at {coldest} to {warmer - 1}F")
+        warmer = coldest
+    ruled = [m for m in cfg["ratio_rule_models"] if m in model_ids]
+    own = [m for m in model_ids if m not in ruled]
     notes = [
         "snow_in is inches of new snow per local calendar date (midnight to midnight), summed from "
-        "Open-Meteo's hourly values with no snow-ratio rescale and no elevation override, unlike "
-        "the dashboard's numbers.",
+        "Open-Meteo's hourly values at the point's real elevation (no elevation override).",
         "A date is null when the model has no number for every hour of that date. Null means "
         "'no forecast', never zero.",
+        f"Ratio, {', '.join(ruled)}: Open-Meteo converts these models' snow-phase liquid at a flat "
+        f"{cfg['open_meteo_ratio']:g}:1. snow_in converts that liquid again, hour by hour, with the "
+        f"report's temperature rule ({', '.join(bands)}), using the model's own temperature. "
+        "snow_in_open_meteo_7to1 keeps Open-Meteo's number.",
+        f"Ratio, {', '.join(own)}: snow_in is the snow amount the model itself publishes, unchanged.",
         "Model hourly series: each value is the total for the hour ENDING at its time. "
         "NWS grid hourly series: each value is for the hour STARTING at its time.",
     ]

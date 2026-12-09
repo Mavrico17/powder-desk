@@ -53,6 +53,14 @@ All in `config.json`:
 
 If a source fails, the rest of the page still updates and a note at the bottom says which source missed.
 
+## Scorecard feed
+
+Each update also writes a `scorecard` block into `docs/data.json` for the Daily Snow Report, a separate morning report that logs every source's forecast to a Google Sheet and scores it against what fell. The block holds daily snow per model (GFS, ECMWF, ICON, GEM, NBM and RRFS) at Logan, Tony Grove and Beaver Mountain, RRFS hour by hour, and the NWS forecast for those three points. The dashboard page doesn't use it.
+
+The feed handles snow ratio differently from the dashboard's flat `snow_ratio`. For GFS, ECMWF, ICON and GEM it converts the model's snow-phase liquid by temperature: 10:1 at 31°F and warmer, 12:1 at 28 to 30°F, 14:1 at 24 to 27°F, 16:1 at 23°F and colder. NBM and RRFS publish their own snow amounts, so those are left as they come.
+
+The code is `scripts/scorecard_feed.py`. Its points, models and ratio rule can be overridden with a `scorecard` section in `config.json`. It runs after the dashboard data is saved and stops itself after 150 seconds, so it can't hold up the dashboard or alerts.
+
 ## Off-season
 
 Leave it running. With no snow in the forecast nothing alerts, and the UAC section shows "No rating" until rated forecasts start in early winter. To pause it entirely: **Actions > Update forecast > ... > Disable workflow**.
