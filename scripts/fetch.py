@@ -622,6 +622,18 @@ def main():
     STATE_PATH.write_text(json.dumps(state, indent=1))
     print(f"Wrote {OUT} with {len(spots)} spots, {len(model_ids)} models, {len(ERRORS)} warnings, {len(active)} active alerts.")
 
+    # Raw numbers for the Daily Snow Report's scorecard (see scorecard_feed.py). This runs
+    # last and is time-boxed: the dashboard data above is already saved, so a problem here
+    # only means the file goes out without its "scorecard" block.
+    try:
+        import scorecard_feed
+        data["scorecard"] = scorecard_feed.build(CONFIG, NOW, UA)
+        print(f"Scorecard feed: {len(data['scorecard']['model_ids'])} models, "
+              f"{len(data['scorecard']['errors'])} warnings.")
+    except Exception as e:  # noqa: BLE001
+        note_error("Scorecard feed", e)
+    OUT.write_text(json.dumps(data, indent=1))
+
 
 if __name__ == "__main__":
     main()
