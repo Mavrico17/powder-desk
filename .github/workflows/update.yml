@@ -5,6 +5,12 @@ on:
     # every 2 hours, plus one right after the UAC's ~7 AM forecast (13:30 UTC)
     - cron: "17 */2 * * *"
     - cron: "30 13 * * *"
+    # two extra early-morning runs (3:47 and 4:47 AM MST, an hour later on the clock in
+    # summer) so the Daily Snow Report, which reads docs/data.json at 6:59 AM Mountain, is
+    # more likely to find a fresh file. GitHub often starts scheduled runs late or skips
+    # them, hence the head start.
+    - cron: "47 10 * * *"
+    - cron: "47 11 * * *"
   workflow_dispatch: {}
 
 permissions:
