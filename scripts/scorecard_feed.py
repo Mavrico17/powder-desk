@@ -42,7 +42,7 @@ DEFAULTS = {
         "RRFS": ["ncep_rrfs_conus"],
     },
     "hourly_for": ["RRFS"],       # sources that also publish their hour-by-hour series
-    "forecast_days": 8,           # one more than the report needs, so an evening file still covers Day 7
+    "forecast_days": 9,           # nine requested = eight full dates, so an evening file still covers Day 7
     "nws_hours": 120,             # length of the NWS hourly series
     "time_budget_s": 150,         # hard cap on the whole feed
 }
@@ -91,6 +91,14 @@ def _scaled(vals, k):
     return [None if v is None else v * k for v in (vals or [])]
 
 
+def _hours_in_day(day, tz):
+    """24, or 23/25 on the days the clocks change."""
+    start = dt.datetime.fromisoformat(day).replace(tzinfo=tz)
+    end = (dt.datetime.fromisoformat(day) + dt.timedelta(days=1)).replace(tzinfo=tz)
+    utc = dt.timezone.utc  # compare in UTC: subtracting two times in the same zone ignores clock changes
+    return round((end.astimezone(utc) - start.astimezone(utc)).total_seconds() / 3600)
+
+
 def _model_request(model_id, points, tz_name, days, ua):
     params = {
         "latitude": ",".join(f"{p['lat']:.4f}" for p in points),
@@ -107,7 +115,7 @@ def _model_request(model_id, points, tz_name, days, ua):
     return res if isinstance(res, list) else [res]
 
 
-def _model_point(item, model_id, want_hourly):
+def _model_point(item, model_id, want_hourly, dates, tz):
     h, hu = item["hourly"], item.get("hourly_units", {})
     d, du = item.get("daily") or {}, item.get("daily_units", {})
     times = h["time"]
@@ -119,18 +127,20 @@ def _model_point(item, model_id, want_hourly):
     if len(snow) != len(times):
         raise ValueError("hourly snowfall missing or the wrong length")
 
-    # Daily totals from the hourly series, kept only when every hour of that date has a
-    # number. A model that stops partway through a day (RRFS ends at 84 h) gets no total
-    # for that day, instead of a partial one that would be logged as a full-day forecast.
+    # Daily totals from the hourly series. Open-Meteo stamps each hourly amount with the
+    # END of its hour, so a calendar date's snow is the hours stamped 01:00 that day through
+    # 00:00 the next. A total is kept only when every one of those hours has a number: a
+    # model that stops partway through a day (RRFS ends at 84 h) gets no total for that day,
+    # instead of a partial one that would be logged as a full-day forecast.
     per = {}
     for t, v in zip(times, snow):
-        rec = per.setdefault(t[:10], [0.0, 0, 0])
-        rec[2] += 1
+        day = (dt.datetime.fromisoformat(t) - dt.timedelta(hours=1)).date().isoformat()
+        rec = per.setdefault(day, [0.0, 0])
         if v is not None:
             rec[0] += v
             rec[1] += 1
-    snow_in = {day: (_r(s) if have == expect and expect >= 23 else None) for day, (s, have, expect) in per.items()}
-    hours = {day: have for day, (s, have, expect) in per.items()}
+    snow_in = {day: (_r(per[day][0]) if day in per and per[day][1] == _hours_in_day(day, tz) else None) for day in dates}
+    hours = {day: per.get(day, [0.0, 0])[1] for day in dates}
 
     own = _scaled(_col(d, "snowfall_sum", model_id), 1 / 2.54 if "cm" in _unit(du, "snowfall_sum", model_id) else 1.0)
     out = {
@@ -138,9 +148,10 @@ def _model_point(item, model_id, want_hourly):
         "grid_elevation_m": item.get("elevation"),
         "snow_in": snow_in,
         "hours_with_data": hours,
-        # Open-Meteo's own daily sums, for cross-checking only. They are not held to the
-        # every-hour rule above, so use snow_in for anything that gets logged.
-        "open_meteo_daily_in": {day: _r(v) for day, v in zip(d.get("time", []), own)},
+        # Open-Meteo's own daily sums, for cross-checking only. They split days an hour
+        # earlier than snow_in, and for ECMWF three hours earlier still (its last three
+        # hours of each day land in the next day), so log snow_in, not these.
+        "open_meteo_daily_in": {day: _r(v) for day, v in zip(d.get("time", []), own) if day in dates},
         "has_data": any(v is not None for v in snow),
     }
     if want_hourly:
@@ -154,7 +165,7 @@ def _model_point(item, model_id, want_hourly):
     return out
 
 
-def _models(cfg, tz_name, ua, check_time, errors):
+def _models(cfg, tz_name, tz, dates, ua, check_time, errors):
     """{source: {"model_id": ..., "points": [per-point dict]}} for every source that answered."""
     out = {}
     for source, candidates in cfg["models"].items():
@@ -166,7 +177,7 @@ def _models(cfg, tz_name, ua, check_time, errors):
                 try:
                     check_time()
                     res = _model_request(model_id, cfg["points"], tz_name, cfg["forecast_days"], ua)
-                    pts = [_model_point(item, model_id, source in cfg["hourly_for"]) for item in res]
+                    pts = [_model_point(item, model_id, source in cfg["hourly_for"], dates, tz) for item in res]
                     if len(pts) != len(cfg["points"]):
                         raise ValueError(f"expected {len(cfg['points'])} points, got {len(pts)}")
                 except OutOfTime:
@@ -283,12 +294,12 @@ def build(config, now, ua):
         if time.monotonic() > deadline:
             raise OutOfTime()
 
-    dates = [(now.date() + dt.timedelta(days=i)).isoformat() for i in range(cfg["forecast_days"])]
+    dates = [(now.date() + dt.timedelta(days=i)).isoformat() for i in range(cfg["forecast_days"] - 1)]
     locations = {p["name"]: {"lat": p["lat"], "lon": p["lon"], "models": {}, "nws": None} for p in cfg["points"]}
     model_ids = {}
 
     try:
-        for source, res in _models(cfg, tz_name, ua, check_time, errors).items():
+        for source, res in _models(cfg, tz_name, tz, dates, ua, check_time, errors).items():
             model_ids[source] = res["model_id"]
             for p, point in zip(cfg["points"], res["points"]):
                 point.pop("has_data", None)
@@ -304,10 +315,13 @@ def build(config, now, ua):
         errors.append(f"Stopped early: the feed's {cfg['time_budget_s']} s time budget ran out")
 
     notes = [
-        "snow_in is inches of new snow per local calendar date, exactly as Open-Meteo derives it "
-        "(no snow-ratio rescale and no elevation override, unlike the dashboard's numbers).",
+        "snow_in is inches of new snow per local calendar date (midnight to midnight), summed from "
+        "Open-Meteo's hourly values with no snow-ratio rescale and no elevation override, unlike "
+        "the dashboard's numbers.",
         "A date is null when the model has no number for every hour of that date. Null means "
         "'no forecast', never zero.",
+        "Model hourly series: each value is the total for the hour ENDING at its time. "
+        "NWS grid hourly series: each value is for the hour STARTING at its time.",
     ]
     if model_ids.get("GFS") in BLENDED_IDS:
         notes.append("GFS fell back to gfs_seamless, which blends RRFS into the first few days. "
