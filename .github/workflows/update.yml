@@ -11,6 +11,16 @@ on:
     # them, hence the head start.
     - cron: "47 10 * * *"
     - cron: "47 11 * * *"
+    # GitHub has been starting only 2 to 4 of these scheduled runs a day, often an hour or more
+    # late, so the run meant for the report rarely lands. These extra starts in the two hours
+    # before 6:59 AM Mountain (12:59 UTC in summer, 13:59 UTC in winter) raise the odds that
+    # at least one does. A build takes about 30 seconds, so the extra runs cost little.
+    - cron: "7 12 * * *"
+    - cron: "37 12 * * *"
+    - cron: "52 12 * * *"
+    - cron: "7 13 * * *"
+    - cron: "22 13 * * *"
+    - cron: "41 13 * * *"
   workflow_dispatch: {}
 
 permissions:
@@ -32,7 +42,8 @@ jobs:
       - name: Fetch forecasts and send alerts
         run: python scripts/fetch.py
         env:
-          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+          # Phone alerts go out from main only, so a test build on a branch can't send one.
+          NTFY_TOPIC: ${{ github.ref == 'refs/heads/main' && secrets.NTFY_TOPIC || '' }}
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           DASHBOARD_URL: ${{ vars.DASHBOARD_URL }}
       - name: Save data
