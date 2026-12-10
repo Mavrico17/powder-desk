@@ -1,0 +1,14 @@
+{
+ "run_date": "2026-12-10",
+ "beaver_sites_read": "7:05 AM",
+ "scorecard_3day_miss": {"Logan": {"NWS": 3.8, "Blend": 3.8}, "Tony Grove": {"NWS": 1.7, "Blend": 1.7},
+   "Beaver Mountain": {"NWS": 3.2, "OpenSnow": 0.8, "Snow-Forecast": 3.9, "Blend": 3.0}},
+ "opensnow": {"days": [
+   {"date": "2026-12-10", "day": [0, 0], "night": [0, 0]}, {"date": "2026-12-11", "day": [3, 5], "night": [1, 3]},
+   {"date": "2026-12-12", "day": [0, 1], "night": [0, 0]}, {"date": "2026-12-13", "day": [0, 1], "night": [2, 4]},
+   {"date": "2026-12-14", "day": [1, 2], "night": [0, 0]}]},
+ "snow_forecast": {"days": [
+   {"date": "2026-12-10", "am_cm": 0, "pm_cm": 0, "night_cm": 0}, {"date": "2026-12-11", "am_cm": 2, "pm_cm": 2, "night_cm": 2},
+   {"date": "2026-12-12", "am_cm": 2, "pm_cm": 2, "night_cm": 0}, {"date": "2026-12-13", "am_cm": 0, "pm_cm": 0, "night_cm": 2},
+   {"date": "2026-12-14", "am_cm": 1, "pm_cm": 1, "night_cm": 1}, {"date": "2026-12-15", "am_cm": 0, "pm_cm": 0, "night_cm": 0}]}
+}
