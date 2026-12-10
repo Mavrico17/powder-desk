@@ -6,8 +6,12 @@ Usage:
 
 Draws both PNGs and writes summary.json (the numbers behind them, for the report text).
 See README.md in this folder for the inputs.json format.
+
+scorecard_rows.py imports Data from here, so the Blend it logs is the same weighted mean
+the charts draw.
 """
 import argparse, json, datetime as dt, statistics
+from zoneinfo import ZoneInfo
 import numpy as np
 import matplotlib; matplotlib.use('Agg')
 import matplotlib.pyplot as plt
@@ -28,6 +32,13 @@ COL = {'Beaver Mountain': {'mean': '#d63031', 'NWS': '#e6b800', 'RRFS': '#f47230
 BAR_ALPHA = 0.75
 NAMES = {'OpenSnow': 'Open Snow', 'mean': 'Weighted mean'}
 P = dt.datetime.fromisoformat
+MT = ZoneInfo('America/Denver')
+# The trim: with TRIM_MIN_SOURCES or more sources reporting, the highest and lowest of the
+# sources with no 3-day record of their own are left out of the weighted mean, as long as
+# TRIM_MIN_UNSCORED of those report (so at least one stays in). Sources with a record are
+# never dropped. Set "trim_unscored": false in inputs.json to turn it off.
+TRIM_MIN_SOURCES = 5
+TRIM_MIN_UNSCORED = 3
 
 
 def ratio(t):
@@ -37,7 +48,7 @@ def ratio(t):
 def naive(t):
     """Mountain Time wall clock, no tzinfo."""
     if t.tzinfo is not None:
-        t = t.astimezone(dt.timezone(dt.timedelta(hours=-7))).replace(tzinfo=None)
+        t = t.astimezone(MT).replace(tzinfo=None)
     return t
 
 
@@ -53,6 +64,7 @@ class Data:
         self.feed = feed.get('scorecard') if feed else None
         self.feed_ok = bool(self.feed) and not inp.get('feed_stale', False)
         self.miss = inp.get('scorecard_3day_miss', {})
+        self.trim = bool(inp.get('trim_unscored', True))
         self.notes = []
         # NWS hourly: inputs override (NWS table) per location, else the feed grid
         self.nws = {}; self.nws_issued = {}; self.nws_from_feed = {}
@@ -112,6 +124,22 @@ class Data:
         med = statistics.median(known.values()) if known else 1.0
         return {s: known.get(s, med) for s in srcs}
 
+    def unscored(self, L):
+        """Sources with no 3-day average miss of their own here (they ride on the median weight)."""
+        return [s for s in self.sources(L) if self.miss.get(L, {}).get(s) is None]
+
+    def dropped(self, L, vals, unscored=None):
+        """The sources left out of the mean of vals ({source: number}): none, or the lowest and
+        the highest of the unscored ones. Ties go to the earlier source in SOURCES order."""
+        if not self.trim or len(vals) < TRIM_MIN_SOURCES:
+            return set()
+        un = [s for s in (self.unscored(L) if unscored is None else unscored) if s in vals]
+        if len(un) < TRIM_MIN_UNSCORED:
+            return set()
+        lo = min(un, key=lambda s: vals[s])
+        hi = max((s for s in un if s != lo), key=lambda s: vals[s])
+        return {lo, hi}
+
     # ---- daily values for the 7-day chart ----
     def nws_daily(self, L):
         h = self.nws.get(L)
@@ -132,12 +160,16 @@ class Data:
                 v = self.model(L, s)['snow_in']; D[s] = [v.get(d.isoformat()) for d in self.days]
         return D
 
-    def wmean_daily(self, L):
-        D = self.daily(L); W = self.weights(L); out = []
+    def wmean_daily(self, L, detail=False):
+        """The weighted mean per day. With detail=True, also the sources trimmed out each day."""
+        D = self.daily(L); W = self.weights(L); un = self.unscored(L); out = []; cut = []
         for i in range(7):
-            v = [(D[s][i], W[s]) for s in D if D[s][i] is not None]
+            vals = {s: D[s][i] for s in D if D[s][i] is not None}
+            drop = self.dropped(L, vals, un)
+            v = [(a, W[s]) for s, a in vals.items() if s not in drop]
             out.append(None if not v else sum(a * w for a, w in v) / sum(w for _, w in v))
-        return out
+            cut.append([s for s in vals if s in drop])
+        return (out, cut) if detail else out
 
     def nws_partial(self, L, i):
         h = self.nws.get(L)
@@ -151,9 +183,9 @@ def seven_day(D, path):
     cols = {L: COL[L]['mean'] for L in LOCS}
     fig, ax = plt.subplots(figsize=(10.8, 6.4), dpi=100)
     fig.subplots_adjust(top=0.84, bottom=0.17, left=0.07, right=0.98)
-    w = 0.26; x = np.arange(7); tot = {}; plus = {}; ymax = 8; any_partial = False; daily_out = {}
+    w = 0.26; x = np.arange(7); tot = {}; plus = {}; ymax = 8; any_partial = False; daily_out = {}; cut_out = {}
     for j, L in enumerate(LOCS):
-        xs = x + (j - 1) * w; t = 0; p = False; M = D.wmean_daily(L); S = D.daily(L); daily_out[L] = []
+        xs = x + (j - 1) * w; t = 0; p = False; M, cut_out[L] = D.wmean_daily(L, detail=True); S = D.daily(L); daily_out[L] = []
         for i in range(7):
             b = M[i]
             if b is not None:
@@ -196,11 +228,16 @@ def seven_day(D, path):
     line1 = "Bars = scorecard-weighted mean, same sources and weights as the hourly chart: " + ', '.join(used)
     line2 = (f"plus {' and '.join(beav)} at Beaver (read {D.inp.get('beaver_sites_read','this morning')}). " if beav else '') + \
             "Weight = 1/(3-day miss + 0.5). ? = no source gave an amount. + = total has unknown days."
-    fig.text(0.07, 0.055, line1 + ',', color='#777', fontsize=8.5, ha='left')
-    fig.text(0.07, 0.03, line2, color='#777', fontsize=8.5, ha='left')
+    lines = [line1 + ',', line2]
+    if D.trim:
+        lines.append(f"With {TRIM_MIN_SOURCES}+ sources on a day, the highest and lowest of the sources with no 3-day record of their own "
+                     "are left out of the bar. Whiskers still show every source.")
+    y0 = 0.055 if len(lines) == 2 else 0.062
+    for i, tx in enumerate(lines): fig.text(0.07, y0 - 0.025 * i, tx, color='#777', fontsize=8.5, ha='left')
     fig.savefig(path); plt.close(fig)
     return {'daily_mean': daily_out, 'totals': tot, 'totals_have_unknowns': plus,
-            'sources_by_day': {L: {s: v for s, v in D.daily(L).items()} for L in LOCS}}
+            'sources_by_day': {L: {s: v for s, v in D.daily(L).items()} for L in LOCS},
+            'trim': D.trim, 'left_out_by_day': cut_out}
 
 
 def hourly(D, path):
@@ -222,6 +259,8 @@ def hourly(D, path):
     num = lambda ts: [t.timestamp() for t in ts]
     at = lambda ts, ys, g: np.interp(num(g), num(ts), ys)
 
+    by_hour = set(); by_day = set()   # which of the five models were drawn from hourly data / daily totals
+
     def series(L):
         out = {}
         if L in D.nws:
@@ -240,6 +279,14 @@ def hourly(D, path):
         for m in MODELS:
             md = D.model(L, m)
             if not md: continue
+            mh = md.get('hourly')
+            if mh and mh.get('time'):
+                # hour-ending values, like RRFS: a running total from the window start
+                mm = [(naive(P(t)), s) for t, s in zip(mh['time'], mh['snow_in']) if s is not None and start < naive(P(t)) <= end]
+                if mm:
+                    out[m] = ([start] + [t for t, _ in mm], [0] + list(np.cumsum([s for _, s in mm]))); by_hour.add(m)
+                    continue
+            by_day.add(m)
             v = [md['snow_in'].get(d.isoformat()) for d in D.days]
             ts = [dt.datetime.combine(D.days[1], dt.time())]; ys = [0.0]
             for i in range(1, 7):
@@ -260,7 +307,7 @@ def hourly(D, path):
         heavy[L] = {'first': nz[0][0].isoformat() if nz else None, 'last': nz[-1][0].isoformat() if nz else None,
                     'peak_in_per_hr': round(max([s for _, s in h] or [0]), 2),
                     'peak_hours': [t.isoformat() for t, s in h if nz and s >= max(s2 for _, s2 in h) - 1e-9]}
-    ends = {}; weights_used = {}; source_ends = {}; SER = {}
+    ends = {}; weights_used = {}; source_ends = {}; SER = {}; cut_end = {}
     for L in order:
         ser = series(L); SER[L] = ser
         if not ser: continue
@@ -268,7 +315,13 @@ def hourly(D, path):
         for k in ks:
             if L != 'Logan':
                 a2.plot(*ser[k], color=COL[L][k], lw=1.0, ls=(0, (4, 2)), alpha=0.4, label=f'{L}|{k}')
-        wm = np.average([at(*ser[k], grid) for k in ks], axis=0, weights=[W[k] for k in ks])
+        A = np.array([at(*ser[k], grid) for k in ks]); wk = np.array([W[k] for k in ks]); keep = np.ones(A.shape, dtype=bool)
+        un = D.unscored(L)
+        for j in range(A.shape[1]):   # the trim, hour by hour, on the running totals
+            for k in D.dropped(L, {k: A[i, j] for i, k in enumerate(ks)}, un): keep[ks.index(k), j] = False
+        cut_end[L] = [k for i, k in enumerate(ks) if not keep[i, -1]]
+        if keep.all(): wm = np.average(A, axis=0, weights=wk)
+        else: wm = (A * wk[:, None] * keep).sum(axis=0) / (wk[:, None] * keep).sum(axis=0)
         a2.plot(grid, wm, color=COL[L]['mean'], lw=4, label=f'{L}|mean', zorder=5)
         ends[L] = float(wm[-1]); weights_used[L] = {k: round(W[k], 2) for k in ks}
         source_ends[L] = {k: round(float(at(*ser[k], grid)[-1]), 1) for k in ks}
@@ -321,14 +374,25 @@ def hourly(D, path):
         return f"{LAB[L]}: " + ', '.join(odd) + f", all others {common:.2f}".replace(' 0.', ' .')
     foot = ["Weights = 1/(3-day miss + 0.5); sources with no record get the median. " + '. '.join(filter(None, [wtxt(L) for L in order])) + '.',
             "Snow = NWS hourly liquid × ratio by hour's temperature: 10:1 at 31F+, 12:1 at 28–30F, 14:1 at 24–27F, 16:1 at 23F and colder"]
+    if D.trim:
+        foot.insert(1, f"Each hour, with {TRIM_MIN_SOURCES}+ sources, the highest and lowest running totals among the sources with no 3-day record are left out of the mean.")
     if D.feed_ok:
-        foot.append(f"RRFS: model's own hourly snow. GFS, ECMWF, ICON, GEM, NBM: daily totals only, drawn as straight lines midnight to midnight; feed built {fmt_time(P(D.feed['generated_at']))}")
+        built = f"feed built {fmt_time(P(D.feed['generated_at']))}"
+        hr = [m for m in MODELS if m in by_hour]; dy = [m for m in MODELS if m in by_day and m not in by_hour]
+        if not hr:
+            foot.append(f"RRFS: model's own hourly snow. GFS, ECMWF, ICON, GEM, NBM: daily totals only, drawn as straight lines midnight to midnight; {built}")
+        else:
+            foot.append(f"RRFS, {', '.join(hr)}: hour-by-hour snow from the feed (GFS, ECMWF, ICON, GEM converted with the ratio rule above)"
+                        + (f". {', '.join(dy)}: daily totals only, straight lines midnight to midnight" if dy else '') + f"; {built}")
     foot.append("Open Snow: skithebeav.com day/night midpoints at ~6AM/6PM, shading = range. Snow-Forecast: AM/PM/night at ~noon/6PM/6AM. Logan mean uses NWS"
                 + (", RRFS and the 5 models." if D.feed_ok else " only."))
-    for i, tx in enumerate(foot): fig.text(0.07, 0.072 - 0.017 * i, tx, fontsize=7.6, color='#777')
+    y0 = 0.072 if len(foot) <= 4 else 0.08
+    for i, tx in enumerate(foot): fig.text(0.07, y0 - 0.017 * i, tx, fontsize=7.6, color='#777')
     fig.savefig(path); plt.close(fig)
     return {'window': [start.isoformat(), end.isoformat()], 'mean_totals': {L: round(v, 1) for L, v in ends.items()},
-            'source_totals': source_ends, 'weights': weights_used, 'nws_hourly': heavy, 'off_scale': offscale}
+            'source_totals': source_ends, 'weights': weights_used, 'nws_hourly': heavy, 'off_scale': offscale,
+            'trim': D.trim, 'left_out_at_end': cut_end,
+            'model_lines': {'hourly': [m for m in MODELS if m in by_hour], 'daily_totals': [m for m in MODELS if m in by_day and m not in by_hour]}}
 
 
 def main():

@@ -1,0 +1,178 @@
+#!/usr/bin/env python3
+"""Checks for bear_river_charts.py and scorecard_rows.py against saved feeds.
+
+  python3 charts/test_charts.py
+
+Fixtures in charts/tests/:
+- feed_2026-12-09.json: the feed built 1:57 pm Dec 9 (daily model totals only). With the trim
+  off, example_inputs.json on this feed must keep giving the Dec 9 numbers.
+- feed_2026-12-10_hourly.json: a feed built 9:51 am Dec 10 with hourly model snow and the
+  observed block.
+- inputs_2026-12-10.json, readings_2026-12-10.json: the Dec 10 chart inputs and run readings
+  (sheet status as it stood before that morning's run).
+"""
+import copy, datetime as dt, json, os, sys, tempfile
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, HERE)
+import bear_river_charts as bc
+import scorecard_rows as sr
+
+T = lambda name: os.path.join(HERE, 'tests', name)
+load = lambda path: json.load(open(path))
+FEED9, FEED10 = load(T('feed_2026-12-09.json')), load(T('feed_2026-12-10_hourly.json'))
+EX, IN10, READ10 = load(os.path.join(HERE, 'example_inputs.json')), load(T('inputs_2026-12-10.json')), load(T('readings_2026-12-10.json'))
+L3 = ('Logan', 'Tony Grove', 'Beaver Mountain')
+
+
+def charts(feed, inputs):
+    D = bc.Data(feed, inputs)
+    with tempfile.TemporaryDirectory() as tmp:
+        return D, bc.seven_day(D, os.path.join(tmp, '7.png')), bc.hourly(D, os.path.join(tmp, 'h.png'))
+
+
+def test_dec9_baseline_without_trim():
+    _, seven, hourly = charts(FEED9, {**EX, 'trim_unscored': False})
+    assert seven['totals'] == {'Logan': 6.0, 'Tony Grove': 19.9, 'Beaver Mountain': 14.7}, seven['totals']
+    assert hourly['mean_totals'] == {'Beaver Mountain': 6.2, 'Tony Grove': 10.7, 'Logan': 2.5}, hourly['mean_totals']
+    assert not any(c for L in L3 for c in seven['left_out_by_day'][L])
+    assert hourly['model_lines'] == {'hourly': [], 'daily_totals': ['GFS', 'ECMWF', 'ICON', 'GEM', 'NBM']}
+
+
+def test_dec9_with_trim():
+    D, seven, hourly = charts(FEED9, EX)
+    assert seven['totals'] == {'Logan': 5.6, 'Tony Grove': 17.3, 'Beaver Mountain': 14.6}, seven['totals']
+    assert hourly['mean_totals'] == {'Beaver Mountain': 6.2, 'Tony Grove': 8.7, 'Logan': 2.5}, hourly['mean_totals']
+    for L in L3:
+        scored = set(D.sources(L)) - set(D.unscored(L))
+        assert 'NWS' in scored
+        for cut in seven['left_out_by_day'][L] + [hourly['left_out_at_end'][L]]:
+            assert len(cut) in (0, 2) and not scored & set(cut), (L, cut)     # a source with a record is never dropped
+    assert 'OpenSnow' not in D.unscored('Beaver Mountain') and 'Snow-Forecast' not in D.unscored('Beaver Mountain')
+
+
+def test_trim_rule():
+    D = bc.Data(FEED9, EX)
+    un = ['RRFS', 'GFS', 'ECMWF', 'ICON']
+    v = {'NWS': 9.0, 'RRFS': 1.0, 'GFS': 5.0, 'ECMWF': 2.0, 'ICON': 3.0}
+    assert D.dropped('Logan', v, un) == {'RRFS', 'GFS'}                      # NWS is highest but has a record
+    assert D.dropped('Logan', {k: v[k] for k in ('NWS', 'RRFS', 'GFS', 'ECMWF')}, un) == set()   # fewer than 5 sources
+    assert D.dropped('Logan', v, ['RRFS', 'GFS']) == set()                   # fewer than 3 unscored
+    assert len(D.dropped('Logan', {k: 0.0 for k in v}, un)) == 2             # a tie still drops two different sources
+    off = bc.Data(FEED9, {**EX, 'trim_unscored': False})
+    assert off.dropped('Logan', v, un) == set()
+
+
+def test_hourly_model_curves():
+    _, seven, hourly = charts(FEED10, IN10)
+    assert hourly['model_lines'] == {'hourly': ['GFS', 'ECMWF', 'ICON', 'GEM', 'NBM'], 'daily_totals': []}
+    assert seven['totals'] == {'Logan': 3.0, 'Tony Grove': 11.5, 'Beaver Mountain': 9.3}, seven['totals']
+    assert hourly['mean_totals'] == {'Beaver Mountain': 5.3, 'Tony Grove': 7.8, 'Logan': 1.7}, hourly['mean_totals']
+    assert 'GEM' in hourly['left_out_at_end']['Tony Grove']                  # 28.5 in against 4 to 13 from the rest
+
+
+def test_nws_phrases():
+    P = sr.period_snow
+    assert P('Sunny, with a high near 30.') == (0.0, 'no snow')
+    assert P('Rain showers. Snow level 6500 feet. High near 41.')[0] == 0.0
+    assert P('Snow likely. New snow accumulation of 3 to 7 inches possible.')[0] == 5.0
+    assert P('A chance of snow. New snow accumulation of less than one inch possible.')[0] == 0.5
+    assert P('Snow showers. New snow accumulation of less than a half inch possible.')[0] == 0.2
+    assert P('Snow. New snow accumulation of around an inch possible.')[0] == 1.0
+    assert P('Snow. New snow accumulation of around 2 inches.')[0] == 2.0
+    assert P('Snow showers. Little or no snow accumulation expected.')[0] == 0.0
+    assert P('Heavy snow. Total daytime snow accumulation of 1 to 2 feet possible.')[0] == 18.0
+    assert P('Rain and snow. New snow and sleet accumulation of 1 to 3 inches possible.')[0] == 2.0
+    assert P('A slight chance of snow showers before 11am.')[0] is None                    # snow, no amount
+    assert P('Snow. New snow accumulation of up to 4 inches possible.')[0] is None         # wording outside the rules
+
+
+def test_nws_day_assignment():
+    per = lambda name, start, day, text: {'name': name, 'start': start, 'daytime': day, 'detailed': text}
+    dry, snow = 'Sunny.', 'Snow. New snow accumulation of 2 to 4 inches possible.'
+    dates = [dt.date(2026, 12, 10) + dt.timedelta(days=i) for i in range(3)]
+    periods = [per('Overnight', '2026-12-10T03:00:00-07:00', False, snow),       # the tail of Dec 9's night: no day gets it
+               per('Thursday', '2026-12-10T06:00:00-07:00', True, dry), per('Thursday Night', '2026-12-10T18:00:00-07:00', False, snow),
+               per('Friday', '2026-12-11T06:00:00-07:00', True, snow), per('Friday Night', '2026-12-11T18:00:00-07:00', False, 'A chance of snow.'),
+               per('Saturday', '2026-12-12T06:00:00-07:00', True, snow)]
+    vals, _ = sr.nws_days(periods, dates)
+    assert vals == [3.0, None, None], vals       # day + night; an unknown night or a missing night leaves the day empty
+
+
+def rows(feed=FEED10, **over):
+    readings = {**copy.deepcopy(READ10), **over}
+    return sr.build(feed, readings)
+
+
+def test_rows_for_a_normal_morning():
+    res, inp = rows()
+    fc, ob = res['forecast_log'], res['observed']
+    assert (fc['range'], fc['count']) == ("'Forecast log'!A92:K117", 26)
+    assert [r[1] for r in fc['rows'] if r[2] == 'Beaver Mountain'] == ['NWS', 'NBM', 'GFS', 'ECMWF', 'ICON', 'GEM', 'RRFS', 'OpenSnow', 'Snow-Forecast', 'Blend']
+    by = {(r[1], r[2]): r[3:10] for r in fc['rows']}
+    assert by[('NWS', 'Tony Grove')] == [0.5, 5.0, 1.0, 4.5, 2.0, 1.0, 0.0]
+    assert by[('OpenSnow', 'Beaver Mountain')] == [0.0, 6.0, 0.5, 3.5, 1.5, '', '']
+    assert by[('Snow-Forecast', 'Beaver Mountain')] == [0.0, 2.4, 1.6, 0.8, 1.2, 0.0, '']
+    assert by[('RRFS', 'Logan')][3:] == ['', '', '', '']                                  # RRFS stops after Day 3: empty, never 0
+    # the logged Blend is the number the charts draw
+    D, seven, _ = charts(FEED10, inp)
+    for L in L3:
+        assert by[('Blend', L)] == seven['daily_mean'][L], (L, by[('Blend', L)], seven['daily_mean'][L])
+    assert all(isinstance(v, float) or v == '' for r in fc['rows'] for v in r[3:10])      # numbers as numbers, unknown as empty
+
+    assert (ob['range'], ob['count']) == ("'Observed'!A50:I52", 3)
+    assert [r[:7] for r in ob['rows']] == [['2026-12-09', 'Logan', '', '', '', '', 0.0],
+                                           ['2026-12-09', 'Tony Grove', 25.0, 24.0, 5.2, 5.2, ''],
+                                           ['2026-12-09', 'Beaver Mountain', 30.0, 30.0, 6.1, 6.3, 0.0]]
+    # two Logan rows from the last week had no measurement: ACIS has them now. A 0.1 in SWE wobble is not corrected.
+    assert [u['range'] for u in ob['cell_updates']] == ["'Observed'!G46", "'Observed'!H46", "'Observed'!I46",
+                                                         "'Observed'!G47", "'Observed'!H47", "'Observed'!I47"]
+    assert res['held'] == [] and res['data_gaps'] == []
+
+
+def test_rows_hold_when_todays_snotel_reading_is_missing():
+    feed = copy.deepcopy(FEED10)
+    feed['scorecard']['observed']['snotel']['823']['days']['2026-12-10'] = {'depth_in': None, 'swe_in': None}
+    del feed['scorecard']['observed']['snotel']['1098']['days']['2026-12-10']
+    res, _ = rows(feed)
+    # Tony Grove waits a day rather than logging a row whose empty cells can never be filled.
+    # Beaver still goes in because it has a reported new-snow number.
+    assert [(r[0], r[1]) for r in res['observed']['rows']] == [('2026-12-09', 'Logan'), ('2026-12-09', 'Beaver Mountain')]
+    assert res['observed']['rows'][1][3] == '' and res['observed']['rows'][1][6] == 0.0
+    assert len(res['held']) == 1 and res['held'][0].startswith('Tony Grove Dec 9')
+    res, _ = rows(feed, snotel_manual={'823': {'2026-12-10': {'depth_in': 24, 'swe_in': 5.2}}})
+    assert res['held'] == [] and [r[2:6] for r in res['observed']['rows'] if r[1] == 'Tony Grove'] == [[25.0, 24.0, 5.2, 5.2]]
+
+
+def test_rows_with_a_stale_feed():
+    res, inp = rows(now='2026-12-11T06:59')                  # the 9:51 am feed is 21 hours old by then
+    srcs = {r[1] for r in res['forecast_log']['rows']}
+    assert srcs == {'OpenSnow', 'Snow-Forecast', 'Blend'} and inp['feed_stale'] is True
+    assert res['data_gaps'] and res['data_gaps'][0].startswith('model feed stale (built 9:51 am Dec 10)')
+    res, _ = rows(feed=None)
+    assert res['data_gaps'][0] == 'no model feed'
+
+
+def test_rows_on_a_same_day_rerun():
+    first, _ = rows()
+    sc = copy.deepcopy(READ10['scorecard_values'])
+    sc[5][1], sc[6][1] = '2026-12-10', '117'                 # today is already logged, 26 rows further down
+    logged = [r for r in first['forecast_log']['rows'] if not (r[1] in sr.FEED_MODELS and r[2] == 'Logan')]
+    res, _ = rows(scorecard_values=sc, forecast_log_today={'values': logged})
+    fc = res['forecast_log']
+    assert fc['same_day_rerun'] and fc['range'] == "'Forecast log'!A118:K123"
+    assert {(r[1], r[2]) for r in fc['rows']} == {(m, 'Logan') for m in sr.FEED_MODELS}       # only the model rows that were missing
+    assert all(r[10].endswith('Added later the same day.') for r in fc['rows'])
+    try:
+        rows(scorecard_values=sc)
+    except ValueError:
+        pass
+    else:
+        raise AssertionError('a same-day rerun without forecast_log_today must refuse, not log twice')
+
+
+if __name__ == '__main__':
+    for name, fn in list(globals().items()):
+        if name.startswith('test_'):
+            fn()
+            print('ok', name)
