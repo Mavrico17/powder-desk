@@ -210,16 +210,32 @@ def nws_alerts(lat, lon):
     return out
 
 
+_SECTION = r"^[ \t]*\.([A-Za-z][^\n]*?)\.\.\.[ \t]*"
+
+
+def discussion_sections(text):
+    """{SECTION NAME: body} for an NWS forecast discussion. A section starts at a line such as
+    ".KEY MESSAGES, Issued 922 PM MST Wed Dec 9 2026..." or ".SHORT TERM (Through 12Z Friday)..."
+    and runs to the next such line, a "&&" or the "$$" that ends the product. Offices name and
+    order their sections differently (Salt Lake City uses KEY MESSAGES, DISCUSSION, AVIATION,
+    often with the section's own issue time in the heading), so every section is kept."""
+    sections = {}
+    text = text.replace("\r\n", "\n")
+    for m in re.finditer(_SECTION + r"(.*?)(?=" + _SECTION + r"|^[ \t]*&&|^[ \t]*\$\$|\Z)", text, re.M | re.S):
+        name = m.group(1).strip().upper()
+        body = re.sub(r"\s*\n\s*", " ", m.group(2)).strip()
+        if body and name not in sections:
+            sections[name] = body
+    return sections
+
+
 def area_discussion(office):
     listing = get(f"https://api.weather.gov/products/types/AFD/locations/{office}")
     latest = listing["@graph"][0]
     prod = get(f"https://api.weather.gov/products/{latest['id']}")
     text = prod["productText"]
-    sections = {}
-    for m in re.finditer(r"^\.([A-Z][A-Z /\-]+?)\.\.\.(.*?)(?=^\.[A-Z][A-Z /\-]+?\.\.\.|^&&|\Z)", text, re.M | re.S):
-        name = m.group(1).strip()
-        body = re.sub(r"\s*\n\s*", " ", m.group(2)).replace("&&", "").strip()
-        sections[name] = body
+    sections = discussion_sections(text)
+
     def find(*keys):
         for k in sections:
             if any(key in k for key in keys):
@@ -228,10 +244,17 @@ def area_discussion(office):
     return {
         "office": office,
         "issued": prod.get("issuanceTime"),
-        "key_messages": find("KEY MESSAGES"),
+        "key_messages": find("KEY MESSAGE"),
         "synopsis": find("SYNOPSIS", "OVERVIEW"),
-        "short_term": find("SHORT TERM"),
+        "short_term": find("SHORT TERM", "NEAR TERM"),
         "long_term": find("LONG TERM", "EXTENDED"),
+        # The forecasters' main write-up where the office files it under one heading.
+        "discussion": next((v for k, v in sections.items() if re.match(r"DISCUSSION\b", k)), None),
+        # The headings as written. An update often repeats an earlier discussion, and the
+        # heading then carries that section's own issue time ("DISCUSSION, ISSUED 922 PM ...").
+        "headings": list(sections),
+        # The whole product, so a reader is never left with nothing when the headings change.
+        "text": text.strip()[:12000],
         "url": f"https://forecast.weather.gov/product.php?site={office}&issuedby={office}&product=AFD",
     }
 
