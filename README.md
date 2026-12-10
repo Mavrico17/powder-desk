@@ -55,11 +55,24 @@ If a source fails, the rest of the page still updates and a note at the bottom s
 
 ## Scorecard feed
 
-Each update also writes a `scorecard` block into `docs/data.json` for the Daily Snow Report, a separate morning report that logs every source's forecast to a Google Sheet and scores it against what fell. The block holds daily snow per model (GFS, ECMWF, ICON, GEM, NBM and RRFS) at Logan, Tony Grove and Beaver Mountain, RRFS hour by hour, and the NWS forecast for those three points. The dashboard page doesn't use it.
+Each update also writes a `scorecard` block into `docs/data.json` for the Daily Snow Report, a separate morning report that logs every source's forecast to a Google Sheet and scores it against what fell. The block holds daily and hourly snow per model (GFS, ECMWF, ICON, GEM, NBM and RRFS) at Logan, Tony Grove and Beaver Mountain, and the NWS forecast for those three points. The dashboard page doesn't use it.
 
 The feed handles snow ratio differently from the dashboard's flat `snow_ratio`. For GFS, ECMWF, ICON and GEM it converts the model's snow-phase liquid by temperature: 10:1 at 31°F and warmer, 12:1 at 28 to 30°F, 14:1 at 24 to 27°F, 16:1 at 23°F and colder. NBM and RRFS publish their own snow amounts, so those are left as they come.
 
-The code is `scripts/scorecard_feed.py`. Its points, models and ratio rule can be overridden with a `scorecard` section in `config.json`. It runs after the dashboard data is saved and stops itself after 150 seconds, so it can't hold up the dashboard or alerts.
+It also carries what fell, under `scorecard.observed`, because the report's own runs often can't reach these sites:
+
+| Key | What it holds | Source |
+|---|---|---|
+| `observed.snotel["823"]`, `["1098"]`, `["1114"]` | Start-of-day snow depth and snow water equivalent for the last 10 days at Tony Grove Lake, USU Doc Daniel and Garden City Summit | NRCS report generator (wcc.sc.egov.usda.gov), free, no key |
+| `observed.acis["USC00425186"]` | The Logan Utah State University cooperative observer's daily snowfall, snow depth and precipitation for the last 14 days | ACIS (data.rcc-acis.org), free, no key |
+
+Each station has `fetched_at`, the name the source reported, and `days` keyed by date. A station that couldn't be read has `error` instead of `days`, and the failure is listed in `scorecard.errors`. A value the source hasn't published is `null`, never 0.
+
+The code is `scripts/scorecard_feed.py`. Its points, models, stations and ratio rule can be overridden with a `scorecard` section in `config.json`. It runs after the dashboard data is saved and stops itself (150 seconds for models and NWS, 60 for the observed block), so it can't hold up the dashboard or alerts. `python scripts/test_scorecard_feed.py` runs its offline checks.
+
+## Build schedule
+
+The workflow asks GitHub for a build every 2 hours plus a cluster of starts before the Daily Snow Report's 6:59 AM Mountain run. GitHub starts only some scheduled runs, and often late, so check `generated_at` before trusting the file's age. **Actions > Update forecast > Run workflow** builds on demand. Phone alerts are sent from builds on `main` only, so a test build on a branch stays quiet.
 
 ## Off-season
 
