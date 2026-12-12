@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T23:39-07:00",
+ "generated_at": "2026-12-11T23:46-07:00",
  "timezone": "America/Denver",
  "home": {
   "name": "Logan",
@@ -50,33 +50,33 @@
     "name": "Tuesday",
     "hi": 36,
     "short": "Chance Light Snow",
-    "detailed": "A chance of snow. Mostly cloudy, with a high near 36.",
-    "pop": 36,
-    "lo": 21,
+    "detailed": "A chance of snow before 2pm, then a chance of rain and snow. Mostly cloudy, with a high near 36. Little or no snow accumulation expected.",
+    "pop": 47,
+    "lo": 20,
     "night_short": "Slight Chance Light Snow then Mostly Cloudy",
-    "pop_night": 19
+    "pop_night": 24
    },
    {
     "date": "2026-12-16",
     "name": "Wednesday",
-    "hi": 33,
+    "hi": 32,
     "short": "Mostly Sunny",
-    "detailed": "Mostly sunny, with a high near 33.",
-    "pop": 4,
-    "lo": 21,
+    "detailed": "Mostly sunny, with a high near 32.",
+    "pop": 7,
+    "lo": 19,
     "night_short": "Partly Cloudy",
-    "pop_night": 6
+    "pop_night": 4
    },
    {
     "date": "2026-12-17",
     "name": "Thursday",
     "hi": 35,
-    "short": "Partly Sunny",
-    "detailed": "Partly sunny, with a high near 35.",
-    "pop": 13,
-    "lo": 22,
+    "short": "Mostly Sunny",
+    "detailed": "Mostly sunny, with a high near 35.",
+    "pop": 8,
+    "lo": 21,
     "night_short": "Partly Cloudy",
-    "pop_night": 5
+    "pop_night": 7
    }
   ]
  },
@@ -264,16 +264,16 @@
    },
    "nws": {
     "days": {
-     "2026-12-11": 1.1,
+     "2026-12-11": 0.5,
      "2026-12-12": 2.6,
      "2026-12-13": 1.7,
      "2026-12-14": 1.4,
-     "2026-12-15": 0.3,
+     "2026-12-15": 1.4,
      "2026-12-16": 0,
      "2026-12-17": 0
     },
     "h72": 5.8,
-    "d7": 7.1,
+    "d7": 7.7,
     "days_covered": 5
    }
   },
@@ -3271,7 +3271,7 @@
   }
  ],
  "take": null,
- "rules_take": "Beaver Mountain: the forecasts put 7\u201319 in. over the next 7 days (middle 10 in.), and they disagree a lot. About 6 in. of that lands in the next 72 hours. The NWS forecasters have 7 in. for the week.",
+ "rules_take": "Beaver Mountain: the forecasts put 7\u201319 in. over the next 7 days (middle 10 in.), and they disagree a lot. About 6 in. of that lands in the next 72 hours. The NWS forecasters have 8 in. for the week.",
  "alerts_active": [
   {
    "kind": "local",
@@ -3298,8 +3298,8 @@
   "UAC detail (optional): HTTPError: HTTP Error 401: Unauthorized"
  ],
  "scorecard": {
-  "generated_at": "2026-12-11T23:39-07:00",
-  "generated_utc": "2026-12-12T06:39Z",
+  "generated_at": "2026-12-11T23:46-07:00",
+  "generated_utc": "2026-12-12T06:46Z",
   "timezone": "America/Denver",
   "dates": [
    "2026-12-11",
@@ -5721,16 +5721,16 @@
     },
     "nws": {
      "text": {
-      "updated": "2026-12-12T04:46:31+00:00",
+      "updated": "2026-12-12T06:31:22+00:00",
       "elevation_m": 1398.1176,
       "periods": [
        {
         "name": "Tonight",
-        "start": "2026-12-11T22:00:00-07:00",
+        "start": "2026-12-11T23:00:00-07:00",
         "end": "2026-12-12T06:00:00-07:00",
         "daytime": false,
         "short": "Mostly Cloudy then Chance Light Snow",
-        "detailed": "A chance of snow after 2am. Mostly cloudy, with a low around 21. South wind around 2 mph. Chance of precipitation is 30%. New snow accumulation of less than one inch possible."
+        "detailed": "A chance of snow after 2am. Mostly cloudy, with a low around 21. South wind around 2 mph. Chance of precipitation is 30%. New snow accumulation of less than half an inch possible."
        },
        {
         "name": "Saturday",
@@ -5778,7 +5778,7 @@
         "end": "2026-12-15T06:00:00-07:00",
         "daytime": false,
         "short": "Chance Light Snow",
-        "detailed": "A chance of snow. Mostly cloudy, with a low around 28. Little or no snow accumulation expected."
+        "detailed": "A chance of snow. Cloudy, with a low around 28. Little or no snow accumulation expected."
        },
        {
         "name": "Tuesday",
@@ -5786,7 +5786,7 @@
         "end": "2026-12-15T18:00:00-07:00",
         "daytime": true,
         "short": "Chance Light Snow",
-        "detailed": "A chance of snow. Mostly cloudy, with a high near 36."
+        "detailed": "A chance of snow before 2pm, then a chance of rain and snow. Mostly cloudy, with a high near 36. Little or no snow accumulation expected."
        },
        {
         "name": "Tuesday Night",
@@ -5794,7 +5794,7 @@
         "end": "2026-12-16T06:00:00-07:00",
         "daytime": false,
         "short": "Slight Chance Light Snow then Mostly Cloudy",
-        "detailed": "A slight chance of snow before 11pm. Mostly cloudy, with a low around 21."
+        "detailed": "A slight chance of snow before 11pm. Mostly cloudy, with a low around 20. Little or no snow accumulation expected."
        },
        {
         "name": "Wednesday",
@@ -5802,7 +5802,7 @@
         "end": "2026-12-16T18:00:00-07:00",
         "daytime": true,
         "short": "Mostly Sunny",
-        "detailed": "Mostly sunny, with a high near 33."
+        "detailed": "Mostly sunny, with a high near 32."
        },
        {
         "name": "Wednesday Night",
@@ -5810,15 +5810,15 @@
         "end": "2026-12-17T06:00:00-07:00",
         "daytime": false,
         "short": "Partly Cloudy",
-        "detailed": "Partly cloudy, with a low around 21."
+        "detailed": "Partly cloudy, with a low around 19."
        },
        {
         "name": "Thursday",
         "start": "2026-12-17T06:00:00-07:00",
         "end": "2026-12-17T18:00:00-07:00",
         "daytime": true,
-        "short": "Partly Sunny",
-        "detailed": "Partly sunny, with a high near 35."
+        "short": "Mostly Sunny",
+        "detailed": "Mostly sunny, with a high near 35."
        },
        {
         "name": "Thursday Night",
@@ -5826,20 +5826,20 @@
         "end": "2026-12-18T06:00:00-07:00",
         "daytime": false,
         "short": "Partly Cloudy",
-        "detailed": "Partly cloudy, with a low around 22."
+        "detailed": "Partly cloudy, with a low around 21."
        },
        {
         "name": "Friday",
         "start": "2026-12-18T06:00:00-07:00",
         "end": "2026-12-18T18:00:00-07:00",
         "daytime": true,
-        "short": "Partly Sunny",
-        "detailed": "Partly sunny, with a high near 34."
+        "short": "Mostly Sunny",
+        "detailed": "Mostly sunny, with a high near 33."
        }
       ]
      },
      "grid": {
-      "updated": "2026-12-12T04:46:31+00:00",
+      "updated": "2026-12-12T06:31:22+00:00",
       "hourly": {
        "time": [
         "2026-12-11T23:00",
@@ -6051,17 +6051,16 @@
         33.0,
         34.0,
         35.0,
+        36.0,
+        36.0,
         35.0,
-        35.0,
-        34.0,
         33.0,
+        32.0,
         32.0,
         31.0,
         30.0,
         29.0,
-        29.0,
         28.0,
-        27.0,
         27.0,
         26.0,
         25.0,
@@ -6069,21 +6068,22 @@
         23.0,
         22.0,
         21.0,
-        21.0,
-        23.0,
+        20.0,
+        20.0,
+        22.0,
         26.0,
         29.0,
         31.0,
-        33.0,
-        33.0,
+        32.0,
         32.0,
         31.0,
-        29.0,
+        30.0,
         28.0,
         27.0,
         26.0,
-        26.0,
-        25.0
+        25.0,
+        25.0,
+        24.0
        ],
        "liquid_in": [
         0.002,
@@ -6170,18 +6170,18 @@
         0.0,
         0.0,
         0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
+        0.003,
+        0.003,
+        0.003,
+        0.003,
+        0.003,
+        0.003,
+        0.002,
+        0.002,
+        0.002,
+        0.002,
+        0.002,
+        0.002,
         0.0,
         0.0,
         0.0,
@@ -6298,12 +6298,12 @@
         0.0,
         0.0,
         0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
+        0.017,
+        0.017,
+        0.017,
+        0.017,
+        0.017,
+        0.017,
         0.0,
         0.0,
         0.0,
@@ -6332,8 +6332,8 @@
       },
       "snow_by_day": {
        "2026-12-11": {
-        "in": 0.33,
-        "hours": 9
+        "in": 0.13,
+        "hours": 7
        },
        "2026-12-12": {
         "in": 0.57,
@@ -6348,7 +6348,7 @@
         "hours": 24
        },
        "2026-12-15": {
-        "in": 0.0,
+        "in": 0.1,
         "hours": 24
        },
        "2026-12-16": {
@@ -6361,7 +6361,7 @@
        },
        "2026-12-18": {
         "in": 0.0,
-        "hours": 17
+        "hours": 24
        }
       }
      }
@@ -8768,16 +8768,16 @@
     },
     "nws": {
      "text": {
-      "updated": "2026-12-12T04:46:31+00:00",
+      "updated": "2026-12-12T06:31:22+00:00",
       "elevation_m": 2499.0552,
       "periods": [
        {
         "name": "Tonight",
-        "start": "2026-12-11T22:00:00-07:00",
+        "start": "2026-12-11T23:00:00-07:00",
         "end": "2026-12-12T06:00:00-07:00",
         "daytime": false,
         "short": "Light Snow Likely",
-        "detailed": "Snow likely. Mostly cloudy, with a low around 10. Wind chill values as low as -2. West northwest wind 7 to 14 mph, with gusts as high as 31 mph. Chance of precipitation is 60%. New snow accumulation of 1 to 3 inches possible."
+        "detailed": "Snow likely. Mostly cloudy, with a low around 10. Wind chill values as low as -2. West northwest wind 7 to 12 mph. Chance of precipitation is 60%. New snow accumulation of 1 to 2 inches possible."
        },
        {
         "name": "Saturday",
@@ -8793,7 +8793,7 @@
         "end": "2026-12-13T06:00:00-07:00",
         "daytime": false,
         "short": "Slight Chance Light Snow then Partly Cloudy",
-        "detailed": "A slight chance of snow before 8pm. Partly cloudy. Low around 0, with temperatures rising to around 2 overnight. Wind chill values as low as -10. West wind 3 to 7 mph. Chance of precipitation is 20%. New snow accumulation of less than half an inch possible."
+        "detailed": "A slight chance of snow before 8pm. Partly cloudy. Low around 0, with temperatures rising to around 2 overnight. Wind chill values as low as -9. West wind 3 to 7 mph. Chance of precipitation is 20%. New snow accumulation of less than half an inch possible."
        },
        {
         "name": "Sunday",
@@ -8833,15 +8833,15 @@
         "end": "2026-12-15T18:00:00-07:00",
         "daytime": true,
         "short": "Light Snow Likely",
-        "detailed": "Snow likely. Partly sunny, with a high near 27. New snow accumulation of less than half an inch possible."
+        "detailed": "Snow likely. Mostly cloudy, with a high near 26. New snow accumulation of around one inch possible."
        },
        {
         "name": "Tuesday Night",
         "start": "2026-12-15T18:00:00-07:00",
         "end": "2026-12-16T06:00:00-07:00",
         "daytime": false,
-        "short": "Chance Light Snow then Mostly Cloudy",
-        "detailed": "A chance of snow before 11pm. Mostly cloudy, with a low around 13."
+        "short": "Chance Light Snow",
+        "detailed": "A chance of snow before 5am. Mostly cloudy, with a low around 11. New snow accumulation of less than half an inch possible."
        },
        {
         "name": "Wednesday",
@@ -8849,15 +8849,15 @@
         "end": "2026-12-16T18:00:00-07:00",
         "daytime": true,
         "short": "Mostly Sunny",
-        "detailed": "Mostly sunny, with a high near 26."
+        "detailed": "Mostly sunny, with a high near 25."
        },
        {
         "name": "Wednesday Night",
         "start": "2026-12-16T18:00:00-07:00",
         "end": "2026-12-17T06:00:00-07:00",
         "daytime": false,
-        "short": "Partly Cloudy",
-        "detailed": "Partly cloudy, with a low around 15."
+        "short": "Mostly Clear",
+        "detailed": "Mostly clear, with a low around 11."
        },
        {
         "name": "Thursday",
@@ -8865,7 +8865,7 @@
         "end": "2026-12-17T18:00:00-07:00",
         "daytime": true,
         "short": "Mostly Sunny",
-        "detailed": "Mostly sunny, with a high near 28."
+        "detailed": "Mostly sunny, with a high near 29."
        },
        {
         "name": "Thursday Night",
@@ -8873,7 +8873,7 @@
         "end": "2026-12-18T06:00:00-07:00",
         "daytime": false,
         "short": "Partly Cloudy",
-        "detailed": "Partly cloudy, with a low around 14."
+        "detailed": "Partly cloudy, with a low around 12."
        },
        {
         "name": "Friday",
@@ -8881,7 +8881,7 @@
         "end": "2026-12-18T18:00:00-07:00",
         "daytime": true,
         "short": "Mostly Sunny",
-        "detailed": "Mostly sunny, with a high near 28."
+        "detailed": "Mostly sunny, with a high near 27."
        }
       ]
      },
@@ -11820,11 +11820,11 @@
       "periods": [
        {
         "name": "Tonight",
-        "start": "2026-12-11T22:00:00-07:00",
+        "start": "2026-12-11T23:00:00-07:00",
         "end": "2026-12-12T06:00:00-07:00",
         "daytime": false,
         "short": "Chance Light Snow",
-        "detailed": "A chance of snow. Mostly cloudy, with a low around 9. Wind chill values as low as 0. West northwest wind 2 to 12 mph, with gusts as high as 32 mph. Chance of precipitation is 50%. New snow accumulation of 1 to 2 inches possible."
+        "detailed": "A chance of snow. Mostly cloudy, with a low around 9. Wind chill values as low as 1. West northwest wind 2 to 7 mph. Chance of precipitation is 50%. New snow accumulation of around one inch possible."
        },
        {
         "name": "Saturday",
@@ -11933,7 +11933,7 @@
       ]
      },
      "grid": {
-      "updated": "2026-12-12T04:46:31+00:00",
+      "updated": "2026-12-12T06:31:22+00:00",
       "hourly": {
        "time": [
         "2026-12-11T23:00",
@@ -12140,23 +12140,23 @@
         22.0,
         22.0,
         22.0,
-        24.0,
+        23.0,
         25.0,
         27.0,
+        28.0,
         28.0,
         28.0,
         27.0,
         26.0,
-        25.0,
         23.0,
         22.0,
         20.0,
         19.0,
         18.0,
+        18.0,
         17.0,
         16.0,
         16.0,
-        15.0,
         15.0,
         14.0,
         14.0,
@@ -12168,16 +12168,16 @@
         19.0,
         23.0,
         26.0,
-        28.0,
-        28.0,
         27.0,
-        24.0,
-        21.0,
+        27.0,
+        25.0,
+        22.0,
         19.0,
+        17.0,
         16.0,
         15.0,
         14.0,
-        15.0
+        14.0
        ],
        "liquid_in": [
         0.002,
@@ -12258,24 +12258,24 @@
         0.002,
         0.002,
         0.002,
-        0.002,
-        0.002,
-        0.002,
-        0.002,
-        0.002,
-        0.002,
-        0.002,
-        0.002,
-        0.002,
-        0.002,
-        0.002,
-        0.002,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
+        0.003,
+        0.003,
+        0.003,
+        0.003,
+        0.003,
+        0.003,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.003,
+        0.003,
+        0.003,
+        0.003,
+        0.003,
+        0.003,
         0.0,
         0.0,
         0.0,
@@ -12380,24 +12380,24 @@
         0.017,
         0.017,
         0.017,
-        0.017,
-        0.017,
-        0.017,
-        0.017,
-        0.017,
-        0.017,
-        0.017,
-        0.017,
-        0.017,
-        0.017,
-        0.017,
-        0.017,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
+        0.033,
+        0.033,
+        0.033,
+        0.033,
+        0.033,
+        0.033,
+        0.133,
+        0.133,
+        0.133,
+        0.133,
+        0.133,
+        0.133,
+        0.05,
+        0.05,
+        0.05,
+        0.05,
+        0.05,
+        0.05,
         0.0,
         0.0,
         0.0,
@@ -12426,8 +12426,8 @@
       },
       "snow_by_day": {
        "2026-12-11": {
-        "in": 1.05,
-        "hours": 9
+        "in": 0.55,
+        "hours": 7
        },
        "2026-12-12": {
         "in": 2.65,
@@ -12442,7 +12442,7 @@
         "hours": 24
        },
        "2026-12-15": {
-        "in": 0.28,
+        "in": 1.38,
         "hours": 24
        },
        "2026-12-16": {
@@ -12455,7 +12455,7 @@
        },
        "2026-12-18": {
         "in": 0.0,
-        "hours": 17
+        "hours": 24
        }
       }
      }
@@ -12470,7 +12470,7 @@
      "location": "Tony Grove",
      "url": "https://wcc.sc.egov.usda.gov/reportGenerator/view_csv/customSingleStationReport/daily/start_of_period/823:UT:SNTL%7Cid=%22%22%7Cname/-10,0/SNWD::value,WTEQ::value",
      "reported_name": "Tony Grove Lake",
-     "fetched_at": "2026-12-11T23:39-07:00",
+     "fetched_at": "2026-12-11T23:46-07:00",
      "latest_date": "2026-12-11",
      "days": {
       "2026-12-01": {
@@ -12525,7 +12525,7 @@
      "location": "Beaver Mountain",
      "url": "https://wcc.sc.egov.usda.gov/reportGenerator/view_csv/customSingleStationReport/daily/start_of_period/1098:UT:SNTL%7Cid=%22%22%7Cname/-10,0/SNWD::value,WTEQ::value",
      "reported_name": "Usu Doc Daniel",
-     "fetched_at": "2026-12-11T23:39-07:00",
+     "fetched_at": "2026-12-11T23:46-07:00",
      "latest_date": "2026-12-11",
      "days": {
       "2026-12-01": {
@@ -12580,7 +12580,7 @@
      "location": null,
      "url": "https://wcc.sc.egov.usda.gov/reportGenerator/view_csv/customSingleStationReport/daily/start_of_period/1114:UT:SNTL%7Cid=%22%22%7Cname/-10,0/SNWD::value,WTEQ::value",
      "reported_name": "Garden City Summit",
-     "fetched_at": "2026-12-11T23:39-07:00",
+     "fetched_at": "2026-12-11T23:46-07:00",
      "latest_date": "2026-12-11",
      "days": {
       "2026-12-01": {
@@ -12637,7 +12637,7 @@
      "location": "Logan",
      "url": "https://data.rcc-acis.org/StnData?sid=USC00425186&sdate=2026-11-27&edate=2026-12-11&elems=snow,snwd,pcpn&output=csv",
      "reported_name": "LOGAN UTAH ST U",
-     "fetched_at": "2026-12-11T23:39-07:00",
+     "fetched_at": "2026-12-11T23:46-07:00",
      "latest_snow_date": "2026-12-11",
      "days": {
       "2026-11-27": {
