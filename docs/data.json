@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T21:57-07:00",
+ "generated_at": "2026-12-12T22:10-07:00",
  "timezone": "America/Denver",
  "home": {
   "name": "Logan",
@@ -7,32 +7,32 @@
    {
     "date": "2026-12-12",
     "name": "Tonight",
-    "short": "Slight Chance Light Snow then Partly Cloudy",
+    "short": "Partly Cloudy",
     "lo": 12,
-    "night_short": "Slight Chance Light Snow then Partly Cloudy",
-    "pop_night": 17
+    "night_short": "Partly Cloudy",
+    "pop_night": 7
    },
    {
     "date": "2026-12-13",
     "name": "Sunday",
-    "hi": 25,
-    "short": "Partly Sunny then Light Snow",
-    "detailed": "Snow after 2pm. Partly sunny, with a high near 25. South southeast wind 2 to 6 mph. Chance of precipitation is 80%. New snow accumulation of around one inch possible.",
-    "pop": 75,
+    "hi": 26,
+    "short": "Partly Sunny then Light Snow Likely",
+    "detailed": "Snow likely after 5pm. Partly sunny. High near 26, with temperatures falling to around 24 in the afternoon. Wind chill values as low as 6. South southeast wind 2 to 6 mph. Chance of precipitation is 70%. New snow accumulation of less than one inch possible.",
+    "pop": 66,
     "lo": 22,
-    "night_short": "Light Snow",
-    "pop_night": 75
+    "night_short": "Light Snow Likely",
+    "pop_night": 66
    },
    {
     "date": "2026-12-14",
     "name": "Monday",
-    "hi": 32,
+    "hi": 33,
     "short": "Chance Light Snow",
-    "detailed": "A chance of snow. Mostly cloudy, with a high near 32. South southwest wind around 1 mph. Chance of precipitation is 30%. New snow accumulation of less than one inch possible.",
-    "pop": 26,
-    "lo": 28,
-    "night_short": "Chance Light Snow then Cloudy",
-    "pop_night": 26
+    "detailed": "A chance of snow. Cloudy, with a high near 33. South southwest wind around 1 mph. Chance of precipitation is 40%. New snow accumulation of less than half an inch possible.",
+    "pop": 42,
+    "lo": 29,
+    "night_short": "Slight Chance Light Snow then Cloudy",
+    "pop_night": 21
    },
    {
     "date": "2026-12-15",
@@ -134,13 +134,13 @@
     },
     {
      "date": "2026-12-14",
-     "median": 1.3,
+     "median": 1.6,
      "min": 0.4,
      "max": 1.9,
      "n": 5,
      "models": {
       "gfs_seamless": 1.9,
-      "ncep_nbm_conus": 1.2,
+      "ncep_nbm_conus": 1.6,
       "ecmwf_ifs025": 1.3,
       "icon_seamless": 1.7,
       "gem_seamless": 0.4
@@ -152,11 +152,11 @@
      "date": "2026-12-15",
      "median": 1.9,
      "min": 1.3,
-     "max": 5.3,
+     "max": 4.7,
      "n": 5,
      "models": {
       "gfs_seamless": 1.9,
-      "ncep_nbm_conus": 5.3,
+      "ncep_nbm_conus": 4.7,
       "ecmwf_ifs025": 1.3,
       "icon_seamless": 3.1,
       "gem_seamless": 1.7
@@ -215,14 +215,14 @@
    ],
    "h72": {
     "median": 4.9,
-    "min": 3.1,
-    "max": 9.5,
+    "min": 3.2,
+    "max": 9.4,
     "n": 5
    },
    "d7": {
     "median": 6.8,
     "min": 4.3,
-    "max": 12.7,
+    "max": 12.5,
     "n": 5
    },
    "by_model": {
@@ -231,19 +231,19 @@
      "d7": 6.8
     },
     "ncep_nbm_conus": {
-     "h72": 9.5,
-     "d7": 12.7
+     "h72": 9.4,
+     "d7": 12.5
     },
     "ecmwf_ifs025": {
      "h72": 3.6,
      "d7": 4.3
     },
     "icon_seamless": {
-     "h72": 6.6,
+     "h72": 6.7,
      "d7": 11.4
     },
     "gem_seamless": {
-     "h72": 3.1,
+     "h72": 3.2,
      "d7": 6.5
     }
    },
@@ -264,16 +264,16 @@
    },
    "nws": {
     "days": {
-     "2026-12-12": 0.5,
-     "2026-12-13": 1.5,
-     "2026-12-14": 1.6,
+     "2026-12-12": 1.7,
+     "2026-12-13": 1.4,
+     "2026-12-14": 1.3,
      "2026-12-15": 1.4,
      "2026-12-16": 0,
      "2026-12-17": 0,
      "2026-12-18": 0
     },
-    "h72": 4.5,
-    "d7": 5.0,
+    "h72": 4.1,
+    "d7": 5.8,
     "days_covered": 4
    }
   },
@@ -323,11 +323,11 @@
      "date": "2026-12-14",
      "median": 2.5,
      "min": 1.4,
-     "max": 2.9,
+     "max": 3.0,
      "n": 5,
      "models": {
       "gfs_seamless": 2.5,
-      "ncep_nbm_conus": 2.8,
+      "ncep_nbm_conus": 3.0,
       "ecmwf_ifs025": 1.4,
       "icon_seamless": 2.9,
       "gem_seamless": 1.8
@@ -403,7 +403,7 @@
    "h72": {
     "median": 8.0,
     "min": 3.4,
-    "max": 14.1,
+    "max": 14.0,
     "n": 5
    },
    "d7": {
@@ -418,8 +418,8 @@
      "d7": 10.1
     },
     "ncep_nbm_conus": {
-     "h72": 13.8,
-     "d7": 18.5
+     "h72": 14.0,
+     "d7": 18.7
     },
     "ecmwf_ifs025": {
      "h72": 3.4,
@@ -430,7 +430,7 @@
      "d7": 14.0
     },
     "gem_seamless": {
-     "h72": 14.1,
+     "h72": 13.6,
      "d7": 19.8
     }
    },
@@ -451,16 +451,16 @@
    },
    "nws": {
     "days": {
-     "2026-12-12": 0.4,
-     "2026-12-13": 3.0,
-     "2026-12-14": 2.5,
+     "2026-12-12": 1.6,
+     "2026-12-13": 1.8,
+     "2026-12-14": 1.8,
      "2026-12-15": 1.6,
      "2026-12-16": 0,
      "2026-12-17": 0,
      "2026-12-18": 0
     },
-    "h72": 7.1,
-    "d7": 7.5,
+    "h72": 5.2,
+    "d7": 6.8,
     "days_covered": 4
    }
   },
@@ -494,11 +494,11 @@
      "date": "2026-12-13",
      "median": 2.0,
      "min": 1.0,
-     "max": 4.6,
+     "max": 4.8,
      "n": 5,
      "models": {
       "gfs_seamless": 1.6,
-      "ncep_nbm_conus": 4.6,
+      "ncep_nbm_conus": 4.8,
       "ecmwf_ifs025": 1.0,
       "icon_seamless": 2.0,
       "gem_seamless": 2.0
@@ -514,7 +514,7 @@
      "n": 5,
      "models": {
       "gfs_seamless": 2.4,
-      "ncep_nbm_conus": 2.0,
+      "ncep_nbm_conus": 2.3,
       "ecmwf_ifs025": 1.3,
       "icon_seamless": 1.7,
       "gem_seamless": 0.9
@@ -526,11 +526,11 @@
      "date": "2026-12-15",
      "median": 3.1,
      "min": 1.3,
-     "max": 6.4,
+     "max": 5.8,
      "n": 5,
      "models": {
       "gfs_seamless": 1.9,
-      "ncep_nbm_conus": 6.4,
+      "ncep_nbm_conus": 5.8,
       "ecmwf_ifs025": 1.3,
       "icon_seamless": 3.1,
       "gem_seamless": 4.9
@@ -588,15 +588,15 @@
     }
    ],
    "h72": {
-    "median": 6.6,
+    "median": 6.7,
     "min": 3.6,
-    "max": 12.8,
+    "max": 12.7,
     "n": 5
    },
    "d7": {
     "median": 11.4,
     "min": 4.3,
-    "max": 16.7,
+    "max": 16.6,
     "n": 5
    },
    "by_model": {
@@ -605,19 +605,19 @@
      "d7": 7.5
     },
     "ncep_nbm_conus": {
-     "h72": 12.8,
-     "d7": 16.7
+     "h72": 12.7,
+     "d7": 16.6
     },
     "ecmwf_ifs025": {
      "h72": 3.6,
      "d7": 4.3
     },
     "icon_seamless": {
-     "h72": 6.6,
+     "h72": 6.7,
      "d7": 11.4
     },
     "gem_seamless": {
-     "h72": 7.7,
+     "h72": 7.8,
      "d7": 12.4
     }
    },
@@ -701,7 +701,7 @@
      "n": 5,
      "models": {
       "gfs_seamless": 1.9,
-      "ncep_nbm_conus": 1.9,
+      "ncep_nbm_conus": 2.4,
       "ecmwf_ifs025": 1.4,
       "icon_seamless": 2.9,
       "gem_seamless": 0.8
@@ -717,7 +717,7 @@
      "n": 5,
      "models": {
       "gfs_seamless": 1.2,
-      "ncep_nbm_conus": 4.0,
+      "ncep_nbm_conus": 4.1,
       "ecmwf_ifs025": 0.9,
       "icon_seamless": 3.2,
       "gem_seamless": 6.5
@@ -777,11 +777,11 @@
    "h72": {
     "median": 8.0,
     "min": 3.4,
-    "max": 11.5,
+    "max": 11.0,
     "n": 5
    },
    "d7": {
-    "median": 12.5,
+    "median": 13.0,
     "min": 5.6,
     "max": 16.2,
     "n": 5
@@ -792,8 +792,8 @@
      "d7": 5.6
     },
     "ncep_nbm_conus": {
-     "h72": 10.5,
-     "d7": 12.5
+     "h72": 11.0,
+     "d7": 13.0
     },
     "ecmwf_ifs025": {
      "h72": 3.4,
@@ -804,7 +804,7 @@
      "d7": 14.0
     },
     "gem_seamless": {
-     "h72": 11.5,
+     "h72": 9.6,
      "d7": 16.2
     }
    },
@@ -854,11 +854,11 @@
      "date": "2026-12-13",
      "median": 1.2,
      "min": 0.2,
-     "max": 1.8,
+     "max": 1.9,
      "n": 5,
      "models": {
       "gfs_seamless": 0.3,
-      "ncep_nbm_conus": 1.8,
+      "ncep_nbm_conus": 1.9,
       "ecmwf_ifs025": 0.2,
       "icon_seamless": 1.2,
       "gem_seamless": 1.7
@@ -874,7 +874,7 @@
      "n": 5,
      "models": {
       "gfs_seamless": 0.9,
-      "ncep_nbm_conus": 0.5,
+      "ncep_nbm_conus": 0.7,
       "ecmwf_ifs025": 0.4,
       "icon_seamless": 2.1,
       "gem_seamless": 0.9
@@ -884,13 +884,13 @@
     },
     {
      "date": "2026-12-15",
-     "median": 1.3,
+     "median": 1.8,
      "min": 0.4,
      "max": 4.1,
      "n": 5,
      "models": {
       "gfs_seamless": 0.9,
-      "ncep_nbm_conus": 1.3,
+      "ncep_nbm_conus": 1.8,
       "ecmwf_ifs025": 0.4,
       "icon_seamless": 2.6,
       "gem_seamless": 4.1
@@ -948,25 +948,25 @@
     }
    ],
    "h72": {
-    "median": 3.6,
+    "median": 4.3,
     "min": 1.1,
     "max": 6.7,
     "n": 5
    },
    "d7": {
-    "median": 4.0,
+    "median": 4.7,
     "min": 2.3,
     "max": 9.6,
     "n": 5
    },
    "by_model": {
     "gfs_seamless": {
-     "h72": 2.0,
+     "h72": 2.1,
      "d7": 2.3
     },
     "ncep_nbm_conus": {
-     "h72": 3.6,
-     "d7": 4.0
+     "h72": 4.3,
+     "d7": 4.7
     },
     "ecmwf_ifs025": {
      "h72": 1.1,
@@ -1015,7 +1015,7 @@
      "n": 5,
      "models": {
       "gfs_seamless": 0.7,
-      "ncep_nbm_conus": 0.8,
+      "ncep_nbm_conus": 0.9,
       "ecmwf_ifs025": 3.0,
       "icon_seamless": 3.6,
       "gem_seamless": 2.7
@@ -1057,13 +1057,13 @@
     },
     {
      "date": "2026-12-15",
-     "median": 2.6,
+     "median": 2.5,
      "min": 0.4,
-     "max": 4.7,
+     "max": 2.6,
      "n": 5,
      "models": {
       "gfs_seamless": 1.4,
-      "ncep_nbm_conus": 4.7,
+      "ncep_nbm_conus": 2.5,
       "ecmwf_ifs025": 0.4,
       "icon_seamless": 2.6,
       "gem_seamless": 2.6
@@ -1121,25 +1121,25 @@
     }
    ],
    "h72": {
-    "median": 4.9,
+    "median": 4.8,
     "min": 2.4,
-    "max": 6.8,
+    "max": 5.8,
     "n": 5
    },
    "d7": {
-    "median": 7.6,
+    "median": 6.0,
     "min": 4.4,
     "max": 9.6,
     "n": 5
    },
    "by_model": {
     "gfs_seamless": {
-     "h72": 3.8,
+     "h72": 3.6,
      "d7": 4.4
     },
     "ncep_nbm_conus": {
-     "h72": 6.8,
-     "d7": 8.1
+     "h72": 4.8,
+     "d7": 6.0
     },
     "ecmwf_ifs025": {
      "h72": 2.4,
@@ -1200,11 +1200,11 @@
      "date": "2026-12-13",
      "median": 0.7,
      "min": 0.5,
-     "max": 0.9,
+     "max": 1.2,
      "n": 5,
      "models": {
       "gfs_seamless": 0.5,
-      "ncep_nbm_conus": 0.8,
+      "ncep_nbm_conus": 1.2,
       "ecmwf_ifs025": 0.6,
       "icon_seamless": 0.7,
       "gem_seamless": 0.9
@@ -1294,32 +1294,32 @@
     }
    ],
    "h72": {
-    "median": 2.7,
-    "min": 2.0,
+    "median": 3.1,
+    "min": 1.9,
     "max": 5.2,
     "n": 5
    },
    "d7": {
-    "median": 4.0,
+    "median": 4.4,
     "min": 3.0,
     "max": 10.7,
     "n": 5
    },
    "by_model": {
     "gfs_seamless": {
-     "h72": 2.1,
+     "h72": 2.2,
      "d7": 3.0
     },
     "ncep_nbm_conus": {
-     "h72": 2.7,
-     "d7": 4.0
+     "h72": 3.1,
+     "d7": 4.4
     },
     "ecmwf_ifs025": {
-     "h72": 2.0,
+     "h72": 1.9,
      "d7": 3.9
     },
     "icon_seamless": {
-     "h72": 4.5,
+     "h72": 4.7,
      "d7": 10.7
     },
     "gem_seamless": {
@@ -1373,11 +1373,11 @@
      "date": "2026-12-13",
      "median": 1.7,
      "min": 1.1,
-     "max": 4.0,
+     "max": 3.9,
      "n": 5,
      "models": {
       "gfs_seamless": 1.5,
-      "ncep_nbm_conus": 4.0,
+      "ncep_nbm_conus": 3.9,
       "ecmwf_ifs025": 1.1,
       "icon_seamless": 1.7,
       "gem_seamless": 2.9
@@ -1389,11 +1389,11 @@
      "date": "2026-12-14",
      "median": 1.0,
      "min": 0.4,
-     "max": 1.9,
+     "max": 1.7,
      "n": 5,
      "models": {
       "gfs_seamless": 1.0,
-      "ncep_nbm_conus": 1.9,
+      "ncep_nbm_conus": 1.7,
       "ecmwf_ifs025": 0.4,
       "icon_seamless": 0.5,
       "gem_seamless": 1.0
@@ -1409,7 +1409,7 @@
      "n": 5,
      "models": {
       "gfs_seamless": 2.0,
-      "ncep_nbm_conus": 3.2,
+      "ncep_nbm_conus": 3.3,
       "ecmwf_ifs025": 1.1,
       "icon_seamless": 1.6,
       "gem_seamless": 3.3
@@ -1469,13 +1469,13 @@
    "h72": {
     "median": 4.5,
     "min": 2.6,
-    "max": 9.1,
+    "max": 9.0,
     "n": 5
    },
    "d7": {
     "median": 5.6,
     "min": 3.3,
-    "max": 10.2,
+    "max": 10.1,
     "n": 5
    },
    "by_model": {
@@ -1484,8 +1484,8 @@
      "d7": 5.6
     },
     "ncep_nbm_conus": {
-     "h72": 9.1,
-     "d7": 10.2
+     "h72": 9.0,
+     "d7": 10.1
     },
     "ecmwf_ifs025": {
      "h72": 2.6,
@@ -1546,13 +1546,13 @@
     },
     {
      "date": "2026-12-14",
-     "median": 1.4,
+     "median": 1.3,
      "min": 0.5,
      "max": 2.7,
      "n": 5,
      "models": {
       "gfs_seamless": 1.9,
-      "ncep_nbm_conus": 1.4,
+      "ncep_nbm_conus": 1.3,
       "ecmwf_ifs025": 1.2,
       "icon_seamless": 2.7,
       "gem_seamless": 0.5
@@ -1562,13 +1562,13 @@
     },
     {
      "date": "2026-12-15",
-     "median": 2.1,
+     "median": 1.3,
      "min": 0.2,
      "max": 2.5,
      "n": 5,
      "models": {
       "gfs_seamless": 0.5,
-      "ncep_nbm_conus": 2.3,
+      "ncep_nbm_conus": 1.3,
       "ecmwf_ifs025": 0.2,
       "icon_seamless": 2.1,
       "gem_seamless": 2.5
@@ -1626,7 +1626,7 @@
     }
    ],
    "h72": {
-    "median": 4.5,
+    "median": 3.7,
     "min": 1.8,
     "max": 6.3,
     "n": 5
@@ -1634,7 +1634,7 @@
    "d7": {
     "median": 8.5,
     "min": 4.1,
-    "max": 13.6,
+    "max": 12.6,
     "n": 5
    },
    "by_model": {
@@ -1643,8 +1643,8 @@
      "d7": 5.7
     },
     "ncep_nbm_conus": {
-     "h72": 4.5,
-     "d7": 13.6
+     "h72": 3.7,
+     "d7": 12.6
     },
     "ecmwf_ifs025": {
      "h72": 1.8,
@@ -1655,7 +1655,7 @@
      "d7": 9.4
     },
     "gem_seamless": {
-     "h72": 4.6,
+     "h72": 4.7,
      "d7": 8.5
     }
    },
@@ -1735,13 +1735,13 @@
     },
     {
      "date": "2026-12-15",
-     "median": 2.0,
+     "median": 1.0,
      "min": 0.2,
      "max": 2.5,
      "n": 5,
      "models": {
       "gfs_seamless": 0.5,
-      "ncep_nbm_conus": 2.0,
+      "ncep_nbm_conus": 1.0,
       "ecmwf_ifs025": 0.2,
       "icon_seamless": 2.1,
       "gem_seamless": 2.5
@@ -1799,7 +1799,7 @@
     }
    ],
    "h72": {
-    "median": 4.2,
+    "median": 3.5,
     "min": 1.8,
     "max": 6.3,
     "n": 5
@@ -1807,17 +1807,17 @@
    "d7": {
     "median": 8.5,
     "min": 4.1,
-    "max": 13.0,
+    "max": 12.0,
     "n": 5
    },
    "by_model": {
     "gfs_seamless": {
-     "h72": 1.9,
+     "h72": 2.0,
      "d7": 4.6
     },
     "ncep_nbm_conus": {
-     "h72": 4.2,
-     "d7": 13.0
+     "h72": 3.5,
+     "d7": 12.0
     },
     "ecmwf_ifs025": {
      "h72": 1.8,
@@ -1828,7 +1828,7 @@
      "d7": 9.4
     },
     "gem_seamless": {
-     "h72": 4.6,
+     "h72": 4.7,
      "d7": 8.5
     }
    },
@@ -1908,13 +1908,13 @@
     },
     {
      "date": "2026-12-15",
-     "median": 1.9,
+     "median": 1.1,
      "min": 0.1,
      "max": 2.5,
      "n": 5,
      "models": {
       "gfs_seamless": 0.2,
-      "ncep_nbm_conus": 1.9,
+      "ncep_nbm_conus": 1.1,
       "ecmwf_ifs025": 0.1,
       "icon_seamless": 2.1,
       "gem_seamless": 2.5
@@ -1972,7 +1972,7 @@
     }
    ],
    "h72": {
-    "median": 3.7,
+    "median": 3.2,
     "min": 1.5,
     "max": 6.3,
     "n": 5
@@ -1980,7 +1980,7 @@
    "d7": {
     "median": 8.5,
     "min": 3.2,
-    "max": 11.5,
+    "max": 10.7,
     "n": 5
    },
    "by_model": {
@@ -1989,8 +1989,8 @@
      "d7": 5.0
     },
     "ncep_nbm_conus": {
-     "h72": 3.7,
-     "d7": 11.5
+     "h72": 3.2,
+     "d7": 10.7
     },
     "ecmwf_ifs025": {
      "h72": 1.5,
@@ -2001,7 +2001,7 @@
      "d7": 9.4
     },
     "gem_seamless": {
-     "h72": 4.6,
+     "h72": 4.7,
      "d7": 8.5
     }
    },
@@ -2081,13 +2081,13 @@
     },
     {
      "date": "2026-12-15",
-     "median": 1.9,
+     "median": 1.2,
      "min": 0.1,
      "max": 2.5,
      "n": 5,
      "models": {
       "gfs_seamless": 0.2,
-      "ncep_nbm_conus": 1.9,
+      "ncep_nbm_conus": 1.2,
       "ecmwf_ifs025": 0.1,
       "icon_seamless": 2.1,
       "gem_seamless": 2.5
@@ -2145,7 +2145,7 @@
     }
    ],
    "h72": {
-    "median": 3.4,
+    "median": 3.0,
     "min": 1.5,
     "max": 6.3,
     "n": 5
@@ -2153,17 +2153,17 @@
    "d7": {
     "median": 8.5,
     "min": 3.2,
-    "max": 11.3,
+    "max": 10.6,
     "n": 5
    },
    "by_model": {
     "gfs_seamless": {
-     "h72": 1.7,
+     "h72": 1.8,
      "d7": 4.3
     },
     "ncep_nbm_conus": {
-     "h72": 3.4,
-     "d7": 11.3
+     "h72": 3.0,
+     "d7": 10.6
     },
     "ecmwf_ifs025": {
      "h72": 1.5,
@@ -2174,7 +2174,7 @@
      "d7": 9.4
     },
     "gem_seamless": {
-     "h72": 4.6,
+     "h72": 4.7,
      "d7": 8.5
     }
    },
@@ -2260,7 +2260,7 @@
      "n": 5,
      "models": {
       "gfs_seamless": 0.4,
-      "ncep_nbm_conus": 1.6,
+      "ncep_nbm_conus": 0.9,
       "ecmwf_ifs025": 0.2,
       "icon_seamless": 2.1,
       "gem_seamless": 0.4
@@ -2319,7 +2319,7 @@
    ],
    "h72": {
     "median": 1.3,
-    "min": 0.7,
+    "min": 0.9,
     "max": 6.3,
     "n": 5
    },
@@ -2331,12 +2331,12 @@
    },
    "by_model": {
     "gfs_seamless": {
-     "h72": 0.7,
+     "h72": 0.9,
      "d7": 2.5
     },
     "ncep_nbm_conus": {
-     "h72": 2.6,
-     "d7": 8.2
+     "h72": 2.1,
+     "d7": 7.4
     },
     "ecmwf_ifs025": {
      "h72": 1.1,
@@ -2397,13 +2397,13 @@
     },
     {
      "date": "2026-12-14",
-     "median": 1.6,
+     "median": 1.8,
      "min": 0.5,
      "max": 2.7,
      "n": 5,
      "models": {
       "gfs_seamless": 1.8,
-      "ncep_nbm_conus": 1.6,
+      "ncep_nbm_conus": 2.3,
       "ecmwf_ifs025": 1.2,
       "icon_seamless": 2.7,
       "gem_seamless": 0.5
@@ -2413,13 +2413,13 @@
     },
     {
      "date": "2026-12-15",
-     "median": 1.9,
+     "median": 0.9,
      "min": 0.2,
      "max": 2.5,
      "n": 5,
      "models": {
       "gfs_seamless": 0.5,
-      "ncep_nbm_conus": 1.9,
+      "ncep_nbm_conus": 0.9,
       "ecmwf_ifs025": 0.2,
       "icon_seamless": 2.1,
       "gem_seamless": 2.5
@@ -2485,17 +2485,17 @@
    "d7": {
     "median": 8.5,
     "min": 4.1,
-    "max": 13.3,
+    "max": 12.9,
     "n": 5
    },
    "by_model": {
     "gfs_seamless": {
-     "h72": 2.5,
+     "h72": 2.6,
      "d7": 5.6
     },
     "ncep_nbm_conus": {
      "h72": 4.4,
-     "d7": 13.3
+     "d7": 12.9
     },
     "ecmwf_ifs025": {
      "h72": 1.8,
@@ -2506,7 +2506,7 @@
      "d7": 9.4
     },
     "gem_seamless": {
-     "h72": 4.6,
+     "h72": 4.7,
      "d7": 8.5
     }
    },
@@ -2586,13 +2586,13 @@
     },
     {
      "date": "2026-12-15",
-     "median": 2.1,
+     "median": 1.5,
      "min": 0.2,
      "max": 2.5,
      "n": 5,
      "models": {
       "gfs_seamless": 0.5,
-      "ncep_nbm_conus": 2.4,
+      "ncep_nbm_conus": 1.5,
       "ecmwf_ifs025": 0.2,
       "icon_seamless": 2.1,
       "gem_seamless": 2.5
@@ -2650,7 +2650,7 @@
     }
    ],
    "h72": {
-    "median": 4.5,
+    "median": 3.9,
     "min": 1.8,
     "max": 6.3,
     "n": 5
@@ -2658,17 +2658,17 @@
    "d7": {
     "median": 8.5,
     "min": 4.1,
-    "max": 13.9,
+    "max": 13.0,
     "n": 5
    },
    "by_model": {
     "gfs_seamless": {
-     "h72": 2.1,
+     "h72": 2.2,
      "d7": 4.7
     },
     "ncep_nbm_conus": {
-     "h72": 4.5,
-     "d7": 13.9
+     "h72": 3.9,
+     "d7": 13.0
     },
     "ecmwf_ifs025": {
      "h72": 1.8,
@@ -2679,7 +2679,7 @@
      "d7": 9.4
     },
     "gem_seamless": {
-     "h72": 4.6,
+     "h72": 4.7,
      "d7": 8.5
     }
    },
@@ -2743,13 +2743,13 @@
     },
     {
      "date": "2026-12-14",
-     "median": 2.6,
+     "median": 2.8,
      "min": 1.4,
      "max": 3.5,
      "n": 5,
      "models": {
       "gfs_seamless": 3.5,
-      "ncep_nbm_conus": 2.4,
+      "ncep_nbm_conus": 3.0,
       "ecmwf_ifs025": 1.4,
       "icon_seamless": 2.8,
       "gem_seamless": 2.6
@@ -2765,7 +2765,7 @@
      "n": 5,
      "models": {
       "gfs_seamless": 3.7,
-      "ncep_nbm_conus": 11.1,
+      "ncep_nbm_conus": 10.6,
       "ecmwf_ifs025": 3.0,
       "icon_seamless": 6.3,
       "gem_seamless": 12.4
@@ -2823,15 +2823,15 @@
     }
    ],
    "h72": {
-    "median": 13.1,
+    "median": 13.2,
     "min": 6.2,
-    "max": 22.3,
+    "max": 22.5,
     "n": 5
    },
    "d7": {
     "median": 19.2,
     "min": 7.9,
-    "max": 28.3,
+    "max": 28.4,
     "n": 5
    },
    "by_model": {
@@ -2840,19 +2840,19 @@
      "d7": 12.3
     },
     "ncep_nbm_conus": {
-     "h72": 22.3,
-     "d7": 28.3
+     "h72": 22.5,
+     "d7": 28.4
     },
     "ecmwf_ifs025": {
      "h72": 6.2,
      "d7": 7.9
     },
     "icon_seamless": {
-     "h72": 13.1,
+     "h72": 13.2,
      "d7": 19.2
     },
     "gem_seamless": {
-     "h72": 18.0,
+     "h72": 18.2,
      "d7": 22.3
     }
    },
@@ -2902,11 +2902,11 @@
      "date": "2026-12-13",
      "median": 2.5,
      "min": 1.7,
-     "max": 6.1,
+     "max": 6.2,
      "n": 5,
      "models": {
       "gfs_seamless": 2.5,
-      "ncep_nbm_conus": 6.1,
+      "ncep_nbm_conus": 6.2,
       "ecmwf_ifs025": 1.7,
       "icon_seamless": 2.9,
       "gem_seamless": 2.5
@@ -2918,11 +2918,11 @@
      "date": "2026-12-14",
      "median": 2.4,
      "min": 1.2,
-     "max": 4.5,
+     "max": 4.8,
      "n": 5,
      "models": {
       "gfs_seamless": 4.2,
-      "ncep_nbm_conus": 4.5,
+      "ncep_nbm_conus": 4.8,
       "ecmwf_ifs025": 1.5,
       "icon_seamless": 2.4,
       "gem_seamless": 1.2
@@ -2934,11 +2934,11 @@
      "date": "2026-12-15",
      "median": 3.9,
      "min": 1.3,
-     "max": 9.3,
+     "max": 7.6,
      "n": 5,
      "models": {
       "gfs_seamless": 3.9,
-      "ncep_nbm_conus": 9.3,
+      "ncep_nbm_conus": 7.6,
       "ecmwf_ifs025": 2.8,
       "icon_seamless": 4.6,
       "gem_seamless": 1.3
@@ -2996,15 +2996,15 @@
     }
    ],
    "h72": {
-    "median": 9.8,
+    "median": 9.9,
     "min": 5.1,
-    "max": 19.7,
+    "max": 18.5,
     "n": 5
    },
    "d7": {
     "median": 12.8,
     "min": 8.1,
-    "max": 24.7,
+    "max": 23.5,
     "n": 5
    },
    "by_model": {
@@ -3013,15 +3013,15 @@
      "d7": 12.8
     },
     "ncep_nbm_conus": {
-     "h72": 19.7,
-     "d7": 24.7
+     "h72": 18.5,
+     "d7": 23.5
     },
     "ecmwf_ifs025": {
      "h72": 6.0,
      "d7": 8.2
     },
     "icon_seamless": {
-     "h72": 9.8,
+     "h72": 9.9,
      "d7": 13.9
     },
     "gem_seamless": {
@@ -3075,11 +3075,11 @@
      "date": "2026-12-13",
      "median": 3.3,
      "min": 1.0,
-     "max": 6.4,
+     "max": 6.3,
      "n": 5,
      "models": {
       "gfs_seamless": 4.3,
-      "ncep_nbm_conus": 6.4,
+      "ncep_nbm_conus": 6.3,
       "ecmwf_ifs025": 1.0,
       "icon_seamless": 3.3,
       "gem_seamless": 2.3
@@ -3089,13 +3089,13 @@
     },
     {
      "date": "2026-12-14",
-     "median": 1.6,
+     "median": 1.9,
      "min": 0.5,
      "max": 3.1,
      "n": 5,
      "models": {
       "gfs_seamless": 3.1,
-      "ncep_nbm_conus": 1.6,
+      "ncep_nbm_conus": 2.1,
       "ecmwf_ifs025": 1.3,
       "icon_seamless": 1.9,
       "gem_seamless": 0.5
@@ -3107,11 +3107,11 @@
      "date": "2026-12-15",
      "median": 4.6,
      "min": 1.7,
-     "max": 7.9,
+     "max": 6.1,
      "n": 5,
      "models": {
       "gfs_seamless": 4.6,
-      "ncep_nbm_conus": 7.9,
+      "ncep_nbm_conus": 6.1,
       "ecmwf_ifs025": 2.2,
       "icon_seamless": 5.8,
       "gem_seamless": 1.7
@@ -3169,32 +3169,32 @@
     }
    ],
    "h72": {
-    "median": 10.8,
+    "median": 10.9,
     "min": 4.5,
-    "max": 15.7,
+    "max": 14.4,
     "n": 5
    },
    "d7": {
     "median": 14.6,
     "min": 5.6,
-    "max": 20.1,
+    "max": 18.7,
     "n": 5
    },
    "by_model": {
     "gfs_seamless": {
-     "h72": 11.7,
+     "h72": 11.9,
      "d7": 16.0
     },
     "ncep_nbm_conus": {
-     "h72": 15.7,
-     "d7": 20.1
+     "h72": 14.4,
+     "d7": 18.7
     },
     "ecmwf_ifs025": {
      "h72": 4.5,
      "d7": 5.6
     },
     "icon_seamless": {
-     "h72": 10.8,
+     "h72": 10.9,
      "d7": 14.6
     },
     "gem_seamless": {
@@ -3271,7 +3271,7 @@
   }
  ],
  "take": null,
- "rules_take": "Beaver Mountain: the forecasts put 4\u201313 in. over the next 7 days (middle 7 in.), and they disagree a lot. About 5 in. of that lands in the next 72 hours. The NWS forecasters have 5 in. for the week.",
+ "rules_take": "Beaver Mountain: the forecasts put 4\u201312 in. over the next 7 days (middle 7 in.), and they disagree a lot. About 5 in. of that lands in the next 72 hours. The NWS forecasters have 6 in. for the week.",
  "alerts_active": [
   {
    "kind": "local",
@@ -3298,8 +3298,8 @@
   "UAC detail (optional): HTTPError: HTTP Error 401: Unauthorized"
  ],
  "scorecard": {
-  "generated_at": "2026-12-12T21:57-07:00",
-  "generated_utc": "2026-12-13T04:57Z",
+  "generated_at": "2026-12-12T22:10-07:00",
+  "generated_utc": "2026-12-13T05:10Z",
   "timezone": "America/Denver",
   "dates": [
    "2026-12-12",
@@ -4890,7 +4890,7 @@
       "snow_in": {
        "2026-12-12": 0.51,
        "2026-12-13": 0.63,
-       "2026-12-14": 0.45,
+       "2026-12-14": 0.44,
        "2026-12-15": 0.89,
        "2026-12-16": 0.0,
        "2026-12-17": 0.01,
@@ -4908,11 +4908,11 @@
        "2026-12-18": 24,
        "2026-12-19": 24
       },
-      "open_meteo_implied_ratio": 7.0,
+      "open_meteo_implied_ratio": 6.6,
       "open_meteo_daily_in": {
        "2026-12-12": 0.51,
        "2026-12-13": 0.55,
-       "2026-12-14": 0.52,
+       "2026-12-14": 0.51,
        "2026-12-15": 0.9,
        "2026-12-16": 0.0,
        "2026-12-17": 0.0,
@@ -5149,9 +5149,9 @@
         0.039,
         0.0,
         0.0,
-        0.028,
-        0.028,
-        0.028,
+        0.0,
+        0.039,
+        0.039,
         0.012,
         0.012,
         0.012,
@@ -5697,32 +5697,32 @@
     },
     "nws": {
      "text": {
-      "updated": "2026-12-13T04:41:28+00:00",
+      "updated": "2026-12-12T18:31:25+00:00",
       "elevation_m": 1398.1176,
       "periods": [
        {
         "name": "Tonight",
-        "start": "2026-12-12T21:00:00-07:00",
+        "start": "2026-12-12T19:00:00-07:00",
         "end": "2026-12-13T06:00:00-07:00",
         "daytime": false,
-        "short": "Slight Chance Light Snow then Partly Cloudy",
-        "detailed": "A slight chance of snow before 11pm. Partly cloudy. Low around 12, with temperatures rising to around 14 overnight. South southeast wind around 2 mph. Chance of precipitation is 20%. Little or no snow accumulation expected."
+        "short": "Partly Cloudy",
+        "detailed": "Partly cloudy. Low around 12, with temperatures rising to around 14 overnight. Southeast wind around 2 mph. Little or no snow accumulation expected."
        },
        {
         "name": "Sunday",
         "start": "2026-12-13T06:00:00-07:00",
         "end": "2026-12-13T18:00:00-07:00",
         "daytime": true,
-        "short": "Partly Sunny then Light Snow",
-        "detailed": "Snow after 2pm. Partly sunny, with a high near 25. South southeast wind 2 to 6 mph. Chance of precipitation is 80%. New snow accumulation of around one inch possible."
+        "short": "Partly Sunny then Light Snow Likely",
+        "detailed": "Snow likely after 5pm. Partly sunny. High near 26, with temperatures falling to around 24 in the afternoon. Wind chill values as low as 6. South southeast wind 2 to 6 mph. Chance of precipitation is 70%. New snow accumulation of less than one inch possible."
        },
        {
         "name": "Sunday Night",
         "start": "2026-12-13T18:00:00-07:00",
         "end": "2026-12-14T06:00:00-07:00",
         "daytime": false,
-        "short": "Light Snow",
-        "detailed": "Snow. Cloudy. Low around 22, with temperatures rising to around 24 overnight. South southeast wind 1 to 6 mph. Chance of precipitation is 80%. New snow accumulation of 1 to 3 inches possible."
+        "short": "Light Snow Likely",
+        "detailed": "Snow likely. Cloudy. Low around 22, with temperatures rising to around 25 overnight. South wind 1 to 6 mph. Chance of precipitation is 70%. New snow accumulation of 1 to 2 inches possible."
        },
        {
         "name": "Monday",
@@ -5730,15 +5730,15 @@
         "end": "2026-12-14T18:00:00-07:00",
         "daytime": true,
         "short": "Chance Light Snow",
-        "detailed": "A chance of snow. Mostly cloudy, with a high near 32. South southwest wind around 1 mph. Chance of precipitation is 30%. New snow accumulation of less than one inch possible."
+        "detailed": "A chance of snow. Cloudy, with a high near 33. South southwest wind around 1 mph. Chance of precipitation is 40%. New snow accumulation of less than half an inch possible."
        },
        {
         "name": "Monday Night",
         "start": "2026-12-14T18:00:00-07:00",
         "end": "2026-12-15T06:00:00-07:00",
         "daytime": false,
-        "short": "Chance Light Snow then Cloudy",
-        "detailed": "A chance of snow before 11pm. Cloudy, with a low around 28. South southwest wind around 2 mph. Chance of precipitation is 30%. Little or no snow accumulation expected."
+        "short": "Slight Chance Light Snow then Cloudy",
+        "detailed": "A slight chance of snow before 11pm. Cloudy, with a low around 29. South southwest wind around 2 mph. Chance of precipitation is 20%."
        },
        {
         "name": "Tuesday",
@@ -5815,10 +5815,9 @@
       ]
      },
      "grid": {
-      "updated": "2026-12-13T04:41:28+00:00",
+      "updated": "2026-12-12T18:31:25+00:00",
       "hourly": {
        "time": [
-        "2026-12-12T21:00",
         "2026-12-12T22:00",
         "2026-12-12T23:00",
         "2026-12-13T00:00",
@@ -5937,17 +5936,17 @@
         "2026-12-17T17:00",
         "2026-12-17T18:00",
         "2026-12-17T19:00",
-        "2026-12-17T20:00"
+        "2026-12-17T20:00",
+        "2026-12-17T21:00"
        ],
        "temp_f": [
-        23.0,
-        21.0,
-        19.0,
         18.0,
         17.0,
-        17.0,
-        17.0,
+        16.0,
         15.0,
+        15.0,
+        15.0,
+        14.0,
         14.0,
         13.0,
         12.0,
@@ -5955,44 +5954,44 @@
         15.0,
         18.0,
         20.0,
+        22.0,
+        24.0,
+        25.0,
+        25.0,
+        26.0,
+        24.0,
+        24.0,
+        25.0,
+        25.0,
+        25.0,
+        25.0,
+        25.0,
+        25.0,
+        25.0,
         23.0,
-        24.0,
         25.0,
         25.0,
         25.0,
-        24.0,
-        24.0,
-        25.0,
-        25.0,
-        25.0,
-        25.0,
-        25.0,
-        25.0,
-        25.0,
-        23.0,
-        25.0,
-        24.0,
-        24.0,
-        25.0,
-        25.0,
-        25.0,
+        26.0,
+        26.0,
+        26.0,
         26.0,
         27.0,
         28.0,
         29.0,
         30.0,
-        30.0,
-        31.0,
-        32.0,
-        31.0,
         31.0,
         32.0,
         32.0,
+        33.0,
+        33.0,
+        33.0,
+        33.0,
+        33.0,
         32.0,
-        31.0,
-        31.0,
-        31.0,
         32.0,
+        32.0,
+        33.0,
         33.0,
         33.0,
         33.0,
@@ -6059,11 +6058,10 @@
         32.0,
         31.0,
         29.0,
+        28.0,
         28.0
        ],
        "liquid_in": [
-        0.002,
-        0.002,
         0.0,
         0.0,
         0.0,
@@ -6071,47 +6069,6 @@
         0.0,
         0.0,
         0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.01,
-        0.01,
-        0.01,
-        0.01,
-        0.01,
-        0.01,
-        0.007,
-        0.007,
-        0.007,
-        0.007,
-        0.007,
-        0.007,
-        0.002,
-        0.002,
-        0.002,
-        0.002,
-        0.002,
-        0.002,
-        0.002,
-        0.002,
-        0.002,
-        0.002,
-        0.002,
-        0.002,
-        0.002,
-        0.002,
-        0.002,
-        0.002,
-        0.002,
-        0.002,
         0.0,
         0.0,
         0.0,
@@ -6130,6 +6087,49 @@
         0.007,
         0.007,
         0.007,
+        0.003,
+        0.003,
+        0.003,
+        0.003,
+        0.003,
+        0.003,
+        0.003,
+        0.003,
+        0.003,
+        0.003,
+        0.003,
+        0.003,
+        0.002,
+        0.002,
+        0.002,
+        0.002,
+        0.002,
+        0.002,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.007,
+        0.007,
+        0.007,
+        0.007,
+        0.007,
+        0.007,
+        0.0,
         0.0,
         0.0,
         0.0,
@@ -6185,7 +6185,6 @@
        ],
        "snow_in": [
         0.017,
-        0.017,
         0.0,
         0.0,
         0.0,
@@ -6204,36 +6203,37 @@
         0.0,
         0.0,
         0.0,
-        0.183,
-        0.183,
-        0.183,
-        0.183,
-        0.183,
-        0.183,
-        0.133,
-        0.133,
-        0.133,
-        0.133,
-        0.133,
-        0.133,
-        0.033,
-        0.033,
-        0.033,
-        0.033,
-        0.033,
-        0.033,
-        0.033,
-        0.033,
-        0.033,
-        0.033,
-        0.033,
-        0.033,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.067,
+        0.067,
+        0.067,
+        0.067,
+        0.067,
+        0.067,
+        0.05,
+        0.05,
+        0.05,
+        0.05,
+        0.05,
+        0.05,
         0.017,
         0.017,
         0.017,
         0.017,
         0.017,
         0.017,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
         0.0,
         0.0,
         0.0,
@@ -6308,15 +6308,15 @@
       },
       "snow_by_day": {
        "2026-12-12": {
-        "in": 0.2,
-        "hours": 9
+        "in": 0.9,
+        "hours": 19
        },
        "2026-12-13": {
-        "in": 1.23,
+        "in": 0.67,
         "hours": 24
        },
        "2026-12-14": {
-        "in": 1.17,
+        "in": 0.73,
         "hours": 24
        },
        "2026-12-15": {
@@ -7913,7 +7913,7 @@
       "snow_in": {
        "2026-12-12": 2.24,
        "2026-12-13": 3.5,
-       "2026-12-14": 1.17,
+       "2026-12-14": 1.41,
        "2026-12-15": 3.91,
        "2026-12-16": 0.0,
        "2026-12-17": 0.15,
@@ -7931,11 +7931,11 @@
        "2026-12-18": 24,
        "2026-12-19": 24
       },
-      "open_meteo_implied_ratio": 16.5,
+      "open_meteo_implied_ratio": 16.0,
       "open_meteo_daily_in": {
        "2026-12-12": 2.4,
        "2026-12-13": 3.15,
-       "2026-12-14": 1.5,
+       "2026-12-14": 1.73,
        "2026-12-15": 3.94,
        "2026-12-16": 0.0,
        "2026-12-17": 0.14,
@@ -8157,24 +8157,24 @@
         0.039,
         0.079,
         0.236,
-        0.354,
+        0.394,
         0.394,
         0.472,
-        0.551,
+        0.512,
         0.512,
         0.472,
         0.354,
         0.315,
-        0.157,
-        0.118,
+        0.276,
+        0.236,
         0.079,
         0.039,
         0.039,
         0.039,
         0.0,
-        0.039,
-        0.039,
-        0.039,
+        0.0,
+        0.059,
+        0.059,
         0.02,
         0.02,
         0.02,
@@ -8720,24 +8720,24 @@
     },
     "nws": {
      "text": {
-      "updated": "2026-12-13T04:41:28+00:00",
+      "updated": "2026-12-12T18:31:25+00:00",
       "elevation_m": 2499.0552,
       "periods": [
        {
         "name": "Tonight",
-        "start": "2026-12-12T21:00:00-07:00",
+        "start": "2026-12-12T19:00:00-07:00",
         "end": "2026-12-13T06:00:00-07:00",
         "daytime": false,
-        "short": "Slight Chance Light Snow then Partly Cloudy",
-        "detailed": "A slight chance of snow before 11pm. Partly cloudy, with a low around -1. Wind chill values as low as -12. West northwest wind 2 to 6 mph. Chance of precipitation is 20%. New snow accumulation of less than half an inch possible."
+        "short": "Partly Cloudy",
+        "detailed": "Partly cloudy, with a low around 0. Wind chill values as low as -9. West northwest wind 3 to 8 mph."
        },
        {
         "name": "Sunday",
         "start": "2026-12-13T06:00:00-07:00",
         "end": "2026-12-13T18:00:00-07:00",
         "daytime": true,
-        "short": "Partly Sunny then Light Snow",
-        "detailed": "Snow after 2pm. Partly sunny. High near 13, with temperatures falling to around 11 in the afternoon. Wind chill values as low as -15. West wind 6 to 22 mph, with gusts as high as 44 mph. Chance of precipitation is 90%. New snow accumulation of 2 to 4 inches possible."
+        "short": "Mostly Sunny then Light Snow",
+        "detailed": "Snow after 5pm. Mostly sunny. High near 13, with temperatures falling to around 10 in the afternoon. Wind chill values as low as -13. West wind 5 to 24 mph, with gusts as high as 45 mph. Chance of precipitation is 80%. New snow accumulation of 1 to 2 inches possible."
        },
        {
         "name": "Sunday Night",
@@ -8745,7 +8745,7 @@
         "end": "2026-12-14T06:00:00-07:00",
         "daytime": false,
         "short": "Light Snow",
-        "detailed": "Snow. Mostly cloudy. Low around 9, with temperatures rising to around 12 overnight. Wind chill values as low as -8. West northwest wind 3 to 22 mph, with gusts as high as 44 mph. Chance of precipitation is 90%. New snow accumulation of 4 to 6 inches possible."
+        "detailed": "Snow. Mostly cloudy. Low around 10, with temperatures rising to around 13 overnight. Wind chill values as low as -9. West southwest wind 3 to 24 mph, with gusts as high as 45 mph. Chance of precipitation is 90%. New snow accumulation of 2 to 4 inches possible."
        },
        {
         "name": "Monday",
@@ -8753,7 +8753,7 @@
         "end": "2026-12-14T18:00:00-07:00",
         "daytime": true,
         "short": "Chance Light Snow",
-        "detailed": "A chance of snow. Partly sunny, with a high near 21. Wind chill values as low as 4. West wind 3 to 10 mph. Chance of precipitation is 40%. New snow accumulation of around one inch possible."
+        "detailed": "A chance of snow. Mostly cloudy, with a high near 22. Wind chill values as low as 9. West southwest wind 2 to 9 mph. Chance of precipitation is 40%. New snow accumulation of less than one inch possible."
        },
        {
         "name": "Monday Night",
@@ -8761,7 +8761,7 @@
         "end": "2026-12-15T06:00:00-07:00",
         "daytime": false,
         "short": "Chance Light Snow then Mostly Cloudy",
-        "detailed": "A chance of snow before 11pm. Mostly cloudy, with a low around 18. West southwest wind around 8 mph. Chance of precipitation is 40%. New snow accumulation of less than half an inch possible."
+        "detailed": "A chance of snow before 11pm. Mostly cloudy, with a low around 20. West southwest wind 6 to 9 mph. Chance of precipitation is 30%. New snow accumulation of less than half an inch possible."
        },
        {
         "name": "Tuesday",
@@ -8838,10 +8838,9 @@
       ]
      },
      "grid": {
-      "updated": "2026-12-13T04:41:28+00:00",
+      "updated": "2026-12-12T18:31:25+00:00",
       "hourly": {
        "time": [
-        "2026-12-12T21:00",
         "2026-12-12T22:00",
         "2026-12-12T23:00",
         "2026-12-13T00:00",
@@ -8960,62 +8959,62 @@
         "2026-12-17T17:00",
         "2026-12-17T18:00",
         "2026-12-17T19:00",
-        "2026-12-17T20:00"
+        "2026-12-17T20:00",
+        "2026-12-17T21:00"
        ],
        "temp_f": [
-        5.0,
         4.0,
         3.0,
-        1.0,
-        1.0,
-        1.0,
-        1.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        -1.0,
         3.0,
-        8.0,
-        10.0,
-        12.0,
-        13.0,
-        13.0,
-        13.0,
-        12.0,
+        2.0,
+        2.0,
+        2.0,
+        1.0,
+        1.0,
+        1.0,
+        0.0,
+        2.0,
+        4.0,
+        9.0,
         11.0,
+        12.0,
+        13.0,
+        13.0,
+        13.0,
+        12.0,
+        10.0,
         11.0,
         12.0,
         12.0,
         12.0,
-        12.0,
-        12.0,
-        12.0,
-        12.0,
-        10.0,
-        12.0,
+        13.0,
         12.0,
         12.0,
         13.0,
+        11.0,
         13.0,
         13.0,
-        14.0,
-        17.0,
+        13.0,
+        15.0,
+        15.0,
+        15.0,
+        16.0,
         18.0,
-        19.0,
+        20.0,
+        21.0,
+        21.0,
+        22.0,
+        21.0,
+        21.0,
+        20.0,
+        20.0,
         21.0,
         21.0,
         21.0,
-        20.0,
-        19.0,
-        20.0,
-        20.0,
-        20.0,
-        20.0,
-        20.0,
-        20.0,
-        20.0,
         21.0,
+        21.0,
+        22.0,
+        22.0,
         23.0,
         23.0,
         23.0,
@@ -9082,11 +9081,10 @@
         22.0,
         20.0,
         19.0,
-        18.0
+        18.0,
+        17.0
        ],
        "liquid_in": [
-        0.002,
-        0.002,
         0.0,
         0.0,
         0.0,
@@ -9099,30 +9097,31 @@
         0.0,
         0.0,
         0.0,
-        0.002,
-        0.002,
-        0.002,
-        0.002,
-        0.002,
-        0.002,
-        0.023,
-        0.023,
-        0.023,
-        0.023,
-        0.023,
-        0.023,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
         0.015,
         0.015,
         0.015,
         0.015,
         0.015,
         0.015,
-        0.007,
-        0.007,
-        0.007,
-        0.007,
-        0.007,
-        0.007,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.005,
+        0.005,
+        0.005,
+        0.005,
+        0.005,
+        0.005,
         0.002,
         0.002,
         0.002,
@@ -9153,6 +9152,7 @@
         0.017,
         0.017,
         0.017,
+        0.0,
         0.0,
         0.0,
         0.0,
@@ -9207,8 +9207,6 @@
         0.0
        ],
        "snow_in": [
-        0.033,
-        0.033,
         0.0,
         0.0,
         0.0,
@@ -9216,47 +9214,6 @@
         0.0,
         0.0,
         0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.033,
-        0.033,
-        0.033,
-        0.033,
-        0.033,
-        0.033,
-        0.4,
-        0.4,
-        0.4,
-        0.4,
-        0.4,
-        0.4,
-        0.25,
-        0.25,
-        0.25,
-        0.25,
-        0.25,
-        0.25,
-        0.1,
-        0.1,
-        0.1,
-        0.1,
-        0.1,
-        0.1,
-        0.033,
-        0.033,
-        0.033,
-        0.033,
-        0.033,
-        0.033,
-        0.033,
-        0.033,
-        0.033,
-        0.033,
-        0.033,
-        0.033,
         0.0,
         0.0,
         0.0,
@@ -9275,6 +9232,49 @@
         0.25,
         0.25,
         0.25,
+        0.167,
+        0.167,
+        0.167,
+        0.167,
+        0.167,
+        0.167,
+        0.067,
+        0.067,
+        0.067,
+        0.067,
+        0.067,
+        0.067,
+        0.033,
+        0.033,
+        0.033,
+        0.033,
+        0.033,
+        0.033,
+        0.033,
+        0.033,
+        0.033,
+        0.033,
+        0.033,
+        0.033,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.25,
+        0.25,
+        0.25,
+        0.25,
+        0.25,
+        0.25,
+        0.0,
         0.0,
         0.0,
         0.0,
@@ -9331,15 +9331,15 @@
       },
       "snow_by_day": {
        "2026-12-12": {
-        "in": 0.4,
-        "hours": 9
+        "in": 1.6,
+        "hours": 19
        },
        "2026-12-13": {
-        "in": 2.85,
+        "in": 1.67,
         "hours": 24
        },
        "2026-12-14": {
-        "in": 2.25,
+        "in": 1.63,
         "hours": 24
        },
        "2026-12-15": {
@@ -10935,9 +10935,9 @@
       "grid_elevation_m": 2263.0,
       "snow_in": {
        "2026-12-12": 1.22,
-       "2026-12-13": 1.54,
-       "2026-12-14": 0.4,
-       "2026-12-15": 2.87,
+       "2026-12-13": 1.34,
+       "2026-12-14": 0.55,
+       "2026-12-15": 2.59,
        "2026-12-16": 0.0,
        "2026-12-17": 0.16,
        "2026-12-18": 0.16,
@@ -10954,12 +10954,12 @@
        "2026-12-18": 24,
        "2026-12-19": 24
       },
-      "open_meteo_implied_ratio": 12.7,
+      "open_meteo_implied_ratio": 12.0,
       "open_meteo_daily_in": {
        "2026-12-12": 1.26,
-       "2026-12-13": 1.38,
-       "2026-12-14": 0.54,
-       "2026-12-15": 2.88,
+       "2026-12-13": 1.06,
+       "2026-12-14": 0.81,
+       "2026-12-15": 2.6,
        "2026-12-16": 0.0,
        "2026-12-17": 0.14,
        "2026-12-18": 0.17,
@@ -11182,12 +11182,12 @@
         0.079,
         0.118,
         0.197,
-        0.315,
-        0.276,
-        0.236,
+        0.197,
+        0.197,
+        0.118,
         0.079,
-        0.157,
-        0.039,
+        0.276,
+        0.197,
         0.039,
         0.039,
         0.039,
@@ -11195,9 +11195,9 @@
         0.0,
         0.0,
         0.0,
-        0.028,
-        0.028,
-        0.028,
+        0.0,
+        0.039,
+        0.039,
         0.012,
         0.012,
         0.012,
@@ -11222,12 +11222,12 @@
         0.059,
         0.059,
         0.059,
-        0.362,
-        0.362,
-        0.362,
-        0.362,
-        0.362,
-        0.362,
+        0.315,
+        0.315,
+        0.315,
+        0.315,
+        0.315,
+        0.315,
         0.047,
         0.047,
         0.047,
@@ -11743,7 +11743,7 @@
     },
     "nws": {
      "text": {
-      "updated": "2026-12-13T04:41:28+00:00",
+      "updated": "2026-12-12T18:31:25+00:00",
       "elevation_m": 2314.956,
       "periods": [
        {
@@ -11751,16 +11751,16 @@
         "start": "2026-12-12T21:00:00-07:00",
         "end": "2026-12-13T06:00:00-07:00",
         "daytime": false,
-        "short": "Slight Chance Light Snow then Partly Cloudy",
-        "detailed": "A slight chance of snow before 11pm. Partly cloudy, with a low around 1. Wind chill values as low as -3. Northwest wind 0 to 3 mph. Chance of precipitation is 20%. New snow accumulation of less than half an inch possible."
+        "short": "Partly Cloudy",
+        "detailed": "Partly cloudy, with a low around 1. Wind chill values as low as -2. Northwest wind around 3 mph."
        },
        {
         "name": "Sunday",
         "start": "2026-12-13T06:00:00-07:00",
         "end": "2026-12-13T18:00:00-07:00",
         "daytime": true,
-        "short": "Partly Sunny then Light Snow",
-        "detailed": "Snow after 2pm. Partly sunny. High near 16, with temperatures falling to around 14 in the afternoon. Wind chill values as low as -10. West wind 2 to 15 mph, with gusts as high as 38 mph. Chance of precipitation is 80%. New snow accumulation of 1 to 2 inches possible."
+        "short": "Mostly Sunny then Light Snow",
+        "detailed": "Snow after 5pm. Mostly sunny. High near 16, with temperatures falling to around 14 in the afternoon. Wind chill values as low as -10. West wind 2 to 15 mph, with gusts as high as 39 mph. Chance of precipitation is 80%. New snow accumulation of 1 to 2 inches possible."
        },
        {
         "name": "Sunday Night",
@@ -11768,7 +11768,7 @@
         "end": "2026-12-14T06:00:00-07:00",
         "daytime": false,
         "short": "Light Snow",
-        "detailed": "Snow. Mostly cloudy. Low around 7, with temperatures rising to around 11 overnight. Wind chill values as low as -4. Southwest wind 0 to 15 mph, with gusts as high as 38 mph. Chance of precipitation is 80%. New snow accumulation of 2 to 4 inches possible."
+        "detailed": "Snow. Mostly cloudy. Low around 8, with temperatures rising to around 13 overnight. Wind chill values as low as -4. West southwest wind 1 to 15 mph, with gusts as high as 39 mph. Chance of precipitation is 80%. New snow accumulation of 2 to 4 inches possible."
        },
        {
         "name": "Monday",
@@ -11776,7 +11776,7 @@
         "end": "2026-12-14T18:00:00-07:00",
         "daytime": true,
         "short": "Chance Light Snow",
-        "detailed": "A chance of snow. Partly sunny, with a high near 24. West southwest wind 0 to 7 mph. Chance of precipitation is 30%. New snow accumulation of around one inch possible."
+        "detailed": "A chance of snow. Mostly cloudy, with a high near 25. West southwest wind 1 to 7 mph. Chance of precipitation is 40%. New snow accumulation of less than one inch possible."
        },
        {
         "name": "Monday Night",
@@ -11784,7 +11784,7 @@
         "end": "2026-12-15T06:00:00-07:00",
         "daytime": false,
         "short": "Chance Light Snow then Mostly Cloudy",
-        "detailed": "A chance of snow before 11pm. Mostly cloudy, with a low around 17. West southwest wind 1 to 6 mph. Chance of precipitation is 30%. New snow accumulation of less than half an inch possible."
+        "detailed": "A chance of snow before 11pm. Mostly cloudy, with a low around 19. West southwest wind 1 to 7 mph. Chance of precipitation is 30%."
        },
        {
         "name": "Tuesday",
@@ -11861,10 +11861,9 @@
       ]
      },
      "grid": {
-      "updated": "2026-12-13T04:41:28+00:00",
+      "updated": "2026-12-12T18:31:25+00:00",
       "hourly": {
        "time": [
-        "2026-12-12T21:00",
         "2026-12-12T22:00",
         "2026-12-12T23:00",
         "2026-12-13T00:00",
@@ -11983,12 +11982,12 @@
         "2026-12-17T17:00",
         "2026-12-17T18:00",
         "2026-12-17T19:00",
-        "2026-12-17T20:00"
+        "2026-12-17T20:00",
+        "2026-12-17T21:00"
        ],
        "temp_f": [
         5.0,
         4.0,
-        3.0,
         4.0,
         3.0,
         3.0,
@@ -12001,7 +12000,7 @@
         5.0,
         10.0,
         13.0,
-        14.0,
+        15.0,
         16.0,
         16.0,
         16.0,
@@ -12010,35 +12009,35 @@
         13.0,
         12.0,
         12.0,
-        11.0,
+        12.0,
+        12.0,
+        12.0,
+        12.0,
+        12.0,
+        10.0,
         12.0,
         11.0,
-        11.0,
-        11.0,
-        9.0,
-        10.0,
-        10.0,
-        11.0,
-        12.0,
-        13.0,
         13.0,
         14.0,
+        14.0,
+        15.0,
         17.0,
-        20.0,
+        19.0,
         22.0,
         23.0,
         24.0,
+        25.0,
+        24.0,
         23.0,
-        23.0,
+        22.0,
+        22.0,
         21.0,
         21.0,
-        20.0,
-        20.0,
-        20.0,
-        20.0,
-        20.0,
-        20.0,
         21.0,
+        21.0,
+        21.0,
+        22.0,
+        22.0,
         23.0,
         23.0,
         22.0,
@@ -12105,11 +12104,10 @@
         25.0,
         23.0,
         20.0,
-        18.0
+        18.0,
+        17.0
        ],
        "liquid_in": [
-        0.002,
-        0.002,
         0.0,
         0.0,
         0.0,
@@ -12128,36 +12126,37 @@
         0.0,
         0.0,
         0.0,
-        0.013,
-        0.013,
-        0.013,
-        0.013,
-        0.013,
-        0.013,
+        0.0,
+        0.012,
+        0.012,
+        0.012,
+        0.012,
+        0.012,
+        0.012,
         0.007,
         0.007,
         0.007,
         0.007,
         0.007,
         0.007,
-        0.005,
-        0.005,
-        0.005,
-        0.005,
-        0.005,
-        0.005,
+        0.003,
+        0.003,
+        0.003,
+        0.003,
+        0.003,
+        0.003,
         0.002,
         0.002,
         0.002,
         0.002,
         0.002,
         0.002,
-        0.002,
-        0.002,
-        0.002,
-        0.002,
-        0.002,
-        0.002,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
         0.0,
         0.0,
         0.0,
@@ -12176,6 +12175,7 @@
         0.017,
         0.017,
         0.017,
+        0.0,
         0.0,
         0.0,
         0.0,
@@ -12230,8 +12230,6 @@
         0.0
        ],
        "snow_in": [
-        0.033,
-        0.033,
         0.0,
         0.0,
         0.0,
@@ -12250,36 +12248,37 @@
         0.0,
         0.0,
         0.0,
-        0.233,
-        0.233,
-        0.233,
-        0.233,
-        0.233,
-        0.233,
+        0.0,
+        0.217,
+        0.217,
+        0.217,
+        0.217,
+        0.217,
+        0.217,
         0.133,
         0.133,
         0.133,
         0.133,
         0.133,
         0.133,
-        0.083,
-        0.083,
-        0.083,
-        0.083,
-        0.083,
-        0.083,
+        0.067,
+        0.067,
+        0.067,
+        0.067,
+        0.067,
+        0.067,
         0.033,
         0.033,
         0.033,
         0.033,
         0.033,
         0.033,
-        0.033,
-        0.033,
-        0.033,
-        0.033,
-        0.033,
-        0.033,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
         0.0,
         0.0,
         0.0,
@@ -12298,6 +12297,7 @@
         0.233,
         0.233,
         0.233,
+        0.0,
         0.0,
         0.0,
         0.0,
@@ -12354,15 +12354,15 @@
       },
       "snow_by_day": {
        "2026-12-12": {
-        "in": 0.5,
-        "hours": 9
+        "in": 1.7,
+        "hours": 19
        },
        "2026-12-13": {
-        "in": 1.53,
+        "in": 1.43,
         "hours": 24
        },
        "2026-12-14": {
-        "in": 1.57,
+        "in": 1.27,
         "hours": 24
        },
        "2026-12-15": {
@@ -12398,7 +12398,7 @@
      "location": "Tony Grove",
      "url": "https://wcc.sc.egov.usda.gov/reportGenerator/view_csv/customSingleStationReport/daily/start_of_period/823:UT:SNTL%7Cid=%22%22%7Cname/-10,0/SNWD::value,WTEQ::value",
      "reported_name": "Tony Grove Lake",
-     "fetched_at": "2026-12-12T21:57-07:00",
+     "fetched_at": "2026-12-12T22:11-07:00",
      "latest_date": "2026-12-12",
      "days": {
       "2026-12-02": {
@@ -12453,7 +12453,7 @@
      "location": "Beaver Mountain",
      "url": "https://wcc.sc.egov.usda.gov/reportGenerator/view_csv/customSingleStationReport/daily/start_of_period/1098:UT:SNTL%7Cid=%22%22%7Cname/-10,0/SNWD::value,WTEQ::value",
      "reported_name": "Usu Doc Daniel",
-     "fetched_at": "2026-12-12T21:57-07:00",
+     "fetched_at": "2026-12-12T22:11-07:00",
      "latest_date": "2026-12-12",
      "days": {
       "2026-12-02": {
@@ -12508,7 +12508,7 @@
      "location": null,
      "url": "https://wcc.sc.egov.usda.gov/reportGenerator/view_csv/customSingleStationReport/daily/start_of_period/1114:UT:SNTL%7Cid=%22%22%7Cname/-10,0/SNWD::value,WTEQ::value",
      "reported_name": "Garden City Summit",
-     "fetched_at": "2026-12-12T21:57-07:00",
+     "fetched_at": "2026-12-12T22:11-07:00",
      "latest_date": "2026-12-12",
      "days": {
       "2026-12-02": {
@@ -12565,7 +12565,7 @@
      "location": "Logan",
      "url": "https://data.rcc-acis.org/StnData?sid=USC00425186&sdate=2026-11-28&edate=2026-12-12&elems=snow,snwd,pcpn&output=csv",
      "reported_name": "LOGAN UTAH ST U",
-     "fetched_at": "2026-12-12T21:57-07:00",
+     "fetched_at": "2026-12-12T22:11-07:00",
      "latest_snow_date": "2026-12-11",
      "days": {
       "2026-11-28": {
