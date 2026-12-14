@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T21:28-07:00",
+ "generated_at": "2026-12-13T21:29-07:00",
  "timezone": "America/Denver",
  "home": {
   "name": "Logan",
@@ -3292,8 +3292,8 @@
   "UAC detail (optional): HTTPError: HTTP Error 401: Unauthorized"
  ],
  "scorecard": {
-  "generated_at": "2026-12-13T21:28-07:00",
-  "generated_utc": "2026-12-14T04:28Z",
+  "generated_at": "2026-12-13T21:29-07:00",
+  "generated_utc": "2026-12-14T04:29Z",
   "timezone": "America/Denver",
   "dates": [
    "2026-12-13",
@@ -12392,7 +12392,7 @@
      "location": "Tony Grove",
      "url": "https://wcc.sc.egov.usda.gov/reportGenerator/view_csv/customSingleStationReport/daily/start_of_period/823:UT:SNTL%7Cid=%22%22%7Cname/-10,0/SNWD::value,WTEQ::value",
      "reported_name": "Tony Grove Lake",
-     "fetched_at": "2026-12-13T21:28-07:00",
+     "fetched_at": "2026-12-13T21:29-07:00",
      "latest_date": "2026-12-13",
      "days": {
       "2026-12-03": {
@@ -12447,7 +12447,7 @@
      "location": "Beaver Mountain",
      "url": "https://wcc.sc.egov.usda.gov/reportGenerator/view_csv/customSingleStationReport/daily/start_of_period/1098:UT:SNTL%7Cid=%22%22%7Cname/-10,0/SNWD::value,WTEQ::value",
      "reported_name": "Usu Doc Daniel",
-     "fetched_at": "2026-12-13T21:28-07:00",
+     "fetched_at": "2026-12-13T21:29-07:00",
      "latest_date": "2026-12-13",
      "days": {
       "2026-12-03": {
@@ -12502,7 +12502,7 @@
      "location": null,
      "url": "https://wcc.sc.egov.usda.gov/reportGenerator/view_csv/customSingleStationReport/daily/start_of_period/1114:UT:SNTL%7Cid=%22%22%7Cname/-10,0/SNWD::value,WTEQ::value",
      "reported_name": "Garden City Summit",
-     "fetched_at": "2026-12-13T21:28-07:00",
+     "fetched_at": "2026-12-13T21:29-07:00",
      "latest_date": "2026-12-13",
      "days": {
       "2026-12-03": {
@@ -12559,7 +12559,7 @@
      "location": "Logan",
      "url": "https://data.rcc-acis.org/StnData?sid=USC00425186&sdate=2026-11-29&edate=2026-12-13&elems=snow,snwd,pcpn&output=csv",
      "reported_name": "LOGAN UTAH ST U",
-     "fetched_at": "2026-12-13T21:28-07:00",
+     "fetched_at": "2026-12-13T21:29-07:00",
      "latest_snow_date": "2026-12-11",
      "days": {
       "2026-11-29": {
