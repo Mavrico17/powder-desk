@@ -4,10 +4,10 @@ Two scripts for the daily Bear River Range snow report. The daily scheduled task
 
 - `scorecard_rows.py` builds the day's rows for the Scorecard sheet (Forecast log and Observed) and the chart inputs, the same way every day. It never touches the sheet: the run checks the rows and writes them.
 - `bear_river_charts.py` draws the two charts:
-  - **7-day chart**: one bar per location per day (Logan, Tony Grove, Beaver Mtn), the scorecard-weighted mean of the sources, with low–high whiskers across every source.
+  - **14-day chart**: two panels on one scale, days 1–7 and days 8–14. One bar per location per day (Logan, Tony Grove, Beaver Mtn), the scorecard-weighted mean of the sources, with low–high whiskers across every source. Each week is headed by a confidence level.
   - **Hourly chart**: NWS hourly snow bars on top; running totals below, with every source as a thin dashed line and a thick weighted mean per location.
 
-The **Blend** logged to the sheet is the 7-day chart's bar: `scorecard_rows.py` calls the chart script's own weighted mean, so the number on the chart is the number that gets scored.
+The **Blend** logged to the sheet is the 14-day chart's bar for days 1–7: `scorecard_rows.py` calls the chart script's own weighted mean, so the number on the chart is the number that gets scored.
 
 ## Run
 
@@ -26,7 +26,7 @@ Both need `numpy` and `matplotlib` and must sit in the same folder. `--feed` is 
 | `rows.txt` | The same rows as a table, for reading through. |
 | `chart_inputs.json` | The inputs for `bear_river_charts.py`. |
 
-`bear_river_charts.py` writes `Bear River 7-day <date>.png`, `Bear River hourly <date>.png` and `summary.json` (the numbers behind both charts: daily means, totals, each source's daily values, the sources left out by the trim, hourly window, mean totals, weights, peak hours).
+`bear_river_charts.py` writes `Bear River 14-day <date>.png`, `Bear River hourly <date>.png` and `summary.json` (the numbers behind both charts). Under `fourteen_day`: `daily_mean` (14 values per location), `totals` and `totals_have_unknowns` (each split into `days_1_7` and `days_8_14`), `confidence` (per week: `label`, `level`, and `by_location` with the sources, their totals and the spread), `sources_by_day` and `left_out_by_day` (14 entries each). Under `hourly`: the window, mean totals, source totals, weights and peak hours.
 
 If the feed is missing, unreadable or more than 12 hours old, no model rows are built and the charts use OpenSnow and Snow-Forecast (plus NWS, if the run supplies `nws_hourly`).
 
@@ -35,6 +35,19 @@ If the feed is missing, unreadable or more than 12 hours old, no model rows are 
 Per location, every source with a number for a day is averaged with weight = 1/(3-day average miss + 0.5), from the Scorecard. A source with no 3-day miss of its own gets the median weight of the ones that have one (1 if none has).
 
 **Trim:** when five or more sources have a number for a day, the highest and the lowest of the sources *with no 3-day record of their own* are left out of the mean, provided at least three such sources report. A source with a record (today NWS everywhere, OpenSnow and Snow-Forecast at Beaver) is never dropped. As each model earns its own 3-day record it stops being a candidate, so the trim fades out without anyone switching it off. The hourly chart applies the same rule hour by hour to the running totals. Whiskers still span every source. `"trim_unscored": false` in the inputs turns it off.
+
+## Days 8–14 and the confidence labels
+
+Days 1–7 are the Blend, unchanged. Days 8–14 use the same weights (and the same trim) on whichever feed models have a number for the day: GFS and ECMWF reach all of week 2, GEM and NBM its first days, ICON at most day 8. NWS hourly, RRFS, OpenSnow and Snow-Forecast don't reach, and a day no source reaches is drawn as `?`, never 0. Week 2 is not logged to the sheet and not scored.
+
+Each week gets one confidence label, **High**, **Medium** or **Low**, from a fixed rule so it means the same thing every day:
+
+1. Take the sources that have a number for every day of the week and add up each one's week.
+2. Spread = their weighted standard deviation (scorecard weights) ÷ their weighted mean. The mean counts as at least 3 in, so a dry week isn't judged on tenths of an inch.
+3. Days 1–7 start at High and days 8–14 at Medium, because only the global models reach that far. A spread up to 25% costs nothing, up to 60% one level, wider two. Low is the floor.
+4. Fewer than two sources for the whole week: Low. No numbers at all: no label.
+
+The chart shows the lower of Tony Grove and Beaver Mountain; Logan's own level is in `summary.json`. The thresholds are `CONF_START`, `CONF_AGREE` and `CONF_FLOOR_IN` at the top of the script.
 
 ## readings.json (for scorecard_rows.py)
 
@@ -76,7 +89,7 @@ What the run read that the feed can't carry. Paste the sheet ranges exactly as t
 
 | Key | What it is |
 |---|---|
-| `run_date` | `YYYY-MM-DD`, Mountain Time. Day 1 of the 7-day chart. |
+| `run_date` | `YYYY-MM-DD`, Mountain Time. Day 1 of the 14-day chart. |
 | `scorecard_3day_miss` | `{location: {source: 3-day average miss}}` from the Scorecard tab, every source with a number (rated or not). |
 | `opensnow.days`, `snow_forecast.days` | As in the readings above. |
 | `beaver_sites_read` | Optional. When OpenSnow and Snow-Forecast were read, e.g. `"7 AM"`, for the footer. |
@@ -93,4 +106,4 @@ What the run read that the feed can't carry. Paste the sheet ranges exactly as t
 
 ## Tests
 
-`python3 charts/test_charts.py` checks both scripts against the saved feeds in `charts/tests/`. With the trim off, `example_inputs.json` on the Dec 9 feed must keep giving 6.0 / 19.9 / 14.7 on the 7-day chart (Logan / Tony Grove / Beaver) and 6.2 / 10.7 / 2.5 for the hourly means (Beaver / Tony Grove / Logan).
+`python3 charts/test_charts.py` checks both scripts against the saved feeds in `charts/tests/`. With the trim off, `example_inputs.json` on the Dec 9 feed must keep giving 6.0 / 19.9 / 14.7 for days 1–7 of the 14-day chart (Logan / Tony Grove / Beaver) and 6.2 / 10.7 / 2.5 for the hourly means (Beaver / Tony Grove / Logan).

@@ -10,6 +10,8 @@ Fixtures in charts/tests/:
   observed block.
 - inputs_2026-12-10.json, readings_2026-12-10.json: the Dec 10 chart inputs and run readings
   (sheet status as it stood before that morning's run).
+Both feeds were built when the feed carried 8 dates, so they also check that an older or
+shorter feed still draws: week 2 shows what it has and "?" for the rest.
 """
 import copy, datetime as dt, json, os, sys, tempfile
 
@@ -28,11 +30,18 @@ L3 = ('Logan', 'Tony Grove', 'Beaver Mountain')
 def charts(feed, inputs):
     D = bc.Data(feed, inputs)
     with tempfile.TemporaryDirectory() as tmp:
-        return D, bc.seven_day(D, os.path.join(tmp, '7.png')), bc.hourly(D, os.path.join(tmp, 'h.png'))
+        return D, bc.fourteen_day(D, os.path.join(tmp, '14.png')), bc.hourly(D, os.path.join(tmp, 'h.png'))
+
+
+def week1(res):
+    """Days 1-7 of a fourteen_day() result: the numbers the old 7-day chart gave, and the Blend."""
+    return {'totals': res['totals']['days_1_7'], 'daily_mean': {L: v[:7] for L, v in res['daily_mean'].items()},
+            'left_out_by_day': {L: v[:7] for L, v in res['left_out_by_day'].items()}}
 
 
 def test_dec9_baseline_without_trim():
-    _, seven, hourly = charts(FEED9, {**EX, 'trim_unscored': False})
+    _, res, hourly = charts(FEED9, {**EX, 'trim_unscored': False})
+    seven = week1(res)
     assert seven['totals'] == {'Logan': 6.0, 'Tony Grove': 19.9, 'Beaver Mountain': 14.7}, seven['totals']
     assert hourly['mean_totals'] == {'Beaver Mountain': 6.2, 'Tony Grove': 10.7, 'Logan': 2.5}, hourly['mean_totals']
     assert not any(c for L in L3 for c in seven['left_out_by_day'][L])
@@ -40,7 +49,8 @@ def test_dec9_baseline_without_trim():
 
 
 def test_dec9_with_trim():
-    D, seven, hourly = charts(FEED9, EX)
+    D, res, hourly = charts(FEED9, EX)
+    seven = week1(res)
     assert seven['totals'] == {'Logan': 5.6, 'Tony Grove': 17.3, 'Beaver Mountain': 14.6}, seven['totals']
     assert hourly['mean_totals'] == {'Beaver Mountain': 6.2, 'Tony Grove': 8.7, 'Logan': 2.5}, hourly['mean_totals']
     for L in L3:
@@ -64,11 +74,65 @@ def test_trim_rule():
 
 
 def test_hourly_model_curves():
-    _, seven, hourly = charts(FEED10, IN10)
+    _, res, hourly = charts(FEED10, IN10)
+    seven = week1(res)
     assert hourly['model_lines'] == {'hourly': ['GFS', 'ECMWF', 'ICON', 'GEM', 'NBM'], 'daily_totals': []}
     assert seven['totals'] == {'Logan': 3.0, 'Tony Grove': 11.5, 'Beaver Mountain': 9.3}, seven['totals']
     assert hourly['mean_totals'] == {'Beaver Mountain': 5.3, 'Tony Grove': 7.8, 'Logan': 1.7}, hourly['mean_totals']
     assert 'GEM' in hourly['left_out_at_end']['Tony Grove']                  # 28.5 in against 4 to 13 from the rest
+
+
+def synthetic(week1_totals, week2_totals, **per_location):
+    """A feed in which each model gives the listed total for each week (spread evenly over its
+    7 days; None = no numbers that week) at every location. per_location overrides one place."""
+    run = dt.date(2026, 12, 14); days = [(run + dt.timedelta(i)).isoformat() for i in range(14)]
+    def models(weeks):
+        return {m: {'ratio': "model's own", 'snow_in': {d: (None if weeks[i // 7].get(m) is None else weeks[i // 7][m] / 7)
+                                                         for i, d in enumerate(days)}} for m in bc.MODELS}
+    locs = {L: {'models': models(per_location.get(L.split()[0].lower(), (week1_totals, week2_totals))), 'nws': {}} for L in L3}
+    return {'scorecard': {'generated_at': '2026-12-14T07:00-07:00', 'dates': days, 'locations': locs}}
+
+
+def test_fourteen_day_keeps_the_blend_and_adds_week_two():
+    D, res, _ = charts(FEED10, IN10)
+    for L in L3:
+        blend = [None if v is None else round(v, 1) for v in D.wmean_daily(L)]
+        assert res['daily_mean'][L][:7] == blend, L                  # days 1-7 are the logged Blend, unchanged
+        assert len(res['daily_mean'][L]) == 14 and len(res['sources_by_day'][L]['GFS']) == 14
+    # this feed stops at day 8: one day of week 2 has numbers, the rest are unknown, never 0
+    assert res['daily_mean']['Tony Grove'][7] is not None and res['daily_mean']['Tony Grove'][8:] == [None] * 6
+    assert all(res['totals_have_unknowns']['days_8_14'].values())
+    assert res['confidence']['days_8_14']['label'] == 'Low'           # numbers for one day, no source for the whole week
+    assert set(res['sources_by_day']['Beaver Mountain']) >= {'NWS', 'OpenSnow', 'Snow-Forecast'}
+    assert all(v is None for s in ('NWS', 'RRFS', 'OpenSnow', 'Snow-Forecast') for v in res['sources_by_day']['Beaver Mountain'][s][7:])
+
+
+def test_confidence_rule():
+    run = {'run_date': '2026-12-14'}
+    agree = {'GFS': 10, 'ECMWF': 11, 'ICON': 9, 'GEM': 10, 'NBM': 10}
+    D = bc.Data(synthetic(agree, agree), run)
+    assert D.week_confidence(0)['label'] == 'High' and D.week_confidence(1)['label'] == 'Medium'   # week 2 starts a level lower
+    mixed, two = {'GFS': 10, 'ECMWF': 6, 'ICON': 15, 'GEM': 9, 'NBM': 5}, {'GFS': 14, 'ECMWF': 2, 'ICON': None, 'GEM': None, 'NBM': None}
+    D = bc.Data(synthetic(mixed, two), run)
+    c = D.confidence('Tony Grove', 0)
+    assert c['label'] == 'Medium' and c['spread'] == 0.39 and (c['low'], c['high']) == (5, 15) and len(c['sources']) == 5
+    c = D.confidence('Tony Grove', 1)
+    assert c['label'] == 'Low' and c['sources'] == ['GFS', 'ECMWF'] and c['spread'] == 0.75
+    dry = {'GFS': 0.2, 'ECMWF': 0.5, 'ICON': 1.0, 'GEM': 0, 'NBM': 0.3}
+    assert bc.Data(synthetic(dry, dry), run).week_confidence(0)['label'] == 'High'                  # a dry week isn't judged on tenths
+    one, none = {**{m: None for m in bc.MODELS}, 'GFS': 8}, {m: None for m in bc.MODELS}
+    D = bc.Data(synthetic(agree, one), run)
+    assert D.week_confidence(1)['label'] == 'Low' and 'fewer than two' in D.confidence('Beaver Mountain', 1)['why']
+    D = bc.Data(synthetic(agree, none), run)
+    assert D.week_confidence(1)['label'] is None and D.week_confidence(1)['level'] is None       # nothing reaches: no label, not "low"
+    # the week's label is the lower of the two mountain locations; Logan doesn't set it
+    D = bc.Data(synthetic(agree, agree, beaver=(mixed, agree)), run)
+    assert D.week_confidence(0)['label'] == 'Medium'
+    D = bc.Data(synthetic(agree, agree, logan=(mixed, two)), run)
+    assert D.week_confidence(0)['label'] == 'High' and D.week_confidence(1)['label'] == 'Medium'
+    with tempfile.TemporaryDirectory() as tmp:                         # and the chart draws from such a feed
+        res = bc.fourteen_day(D, os.path.join(tmp, '14.png'))
+    assert res['totals']['days_8_14']['Tony Grove'] == 9.8 and not any(res['totals_have_unknowns']['days_8_14'].values())
 
 
 def test_nws_phrases():
@@ -115,7 +179,8 @@ def test_rows_for_a_normal_morning():
     assert by[('Snow-Forecast', 'Beaver Mountain')] == [0.0, 2.4, 1.6, 0.8, 1.2, 0.0, '']
     assert by[('RRFS', 'Logan')][3:] == ['', '', '', '']                                  # RRFS stops after Day 3: empty, never 0
     # the logged Blend is the number the charts draw
-    D, seven, _ = charts(FEED10, inp)
+    D, fd, _ = charts(FEED10, inp)
+    seven = week1(fd)
     for L in L3:
         assert by[('Blend', L)] == seven['daily_mean'][L], (L, by[('Blend', L)], seven['daily_mean'][L])
     assert all(isinstance(v, float) or v == '' for r in fc['rows'] for v in r[3:10])      # numbers as numbers, unknown as empty

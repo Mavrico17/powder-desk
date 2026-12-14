@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Bear River Range snow charts: the 7-day chart and the hour-by-hour chart.
+"""Bear River Range snow charts: the 14-day chart and the hour-by-hour chart.
 
 Usage:
   python3 bear_river_charts.py --feed /tmp/powder.json --inputs inputs.json --out OUTDIR
@@ -40,6 +40,14 @@ MT = ZoneInfo('America/Denver')
 TRIM_MIN_SOURCES = 5
 TRIM_MIN_UNSCORED = 3
 
+# Confidence, one label per week on the 14-day chart: how closely the sources that cover every
+# day of the week agree on its total. The measure is their weighted spread (standard deviation,
+# scorecard weights) divided by their weighted mean total.
+CONF = {3: 'High', 2: 'Medium', 1: 'Low'}
+CONF_START = (3, 2)           # days 1-7 start at High; days 8-14 at Medium, since only the global models reach that far
+CONF_AGREE = (0.25, 0.60)     # spread up to 25% of the mean costs nothing, up to 60% one level, more than that two
+CONF_FLOOR_IN = 3.0           # the mean is treated as at least this, so a dry week isn't judged on tenths of an inch
+
 
 def ratio(t):
     return 10 if t >= 31 else 12 if t >= 28 else 14 if t >= 24 else 16
@@ -60,7 +68,8 @@ class Data:
     def __init__(self, feed, inp):
         self.inp = inp
         self.run = dt.date.fromisoformat(inp['run_date'])
-        self.days = [self.run + dt.timedelta(i) for i in range(7)]
+        self.days = [self.run + dt.timedelta(i) for i in range(7)]      # days 1-7: the Blend, the sheet rows, the hourly chart
+        self.days14 = [self.run + dt.timedelta(i) for i in range(14)]   # the 14-day chart
         self.feed = feed.get('scorecard') if feed else None
         self.feed_ok = bool(self.feed) and not inp.get('feed_stale', False)
         self.miss = inp.get('scorecard_3day_miss', {})
@@ -140,7 +149,7 @@ class Data:
         hi = max((s for s in un if s != lo), key=lambda s: vals[s])
         return {lo, hi}
 
-    # ---- daily values for the 7-day chart ----
+    # ---- daily values for days 1-7 (the Blend) ----
     def nws_daily(self, L):
         h = self.nws.get(L)
         if not h: return [None] * 7
@@ -171,6 +180,56 @@ class Data:
             cut.append([s for s in vals if s in drop])
         return (out, cut) if detail else out
 
+    # ---- the 14-day chart: days 1-7 exactly as above, days 8-14 from the models that run that far ----
+    def daily14(self, L):
+        """{source: 14 daily values}. Days 1-7 are daily(). Days 8-14 are the feed models' snow_in
+        for those dates; NWS hourly, RRFS, OpenSnow and Snow-Forecast don't reach that far."""
+        D = {s: list(v) + [None] * 7 for s, v in self.daily(L).items()}
+        for s in D:
+            if s in MODELS:
+                v = self.model(L, s)['snow_in']
+                D[s][7:] = [v.get(d.isoformat()) for d in self.days14[7:]]
+        return D
+
+    def wmean14(self, L, detail=False):
+        """The weighted mean for 14 days: wmean_daily() for days 1-7 (the logged Blend), then the
+        same weights and trim on whichever sources have a number for each of days 8-14."""
+        out, cut = self.wmean_daily(L, detail=True)
+        D = self.daily14(L); W = self.weights(L); un = self.unscored(L)
+        for i in range(7, 14):
+            vals = {s: D[s][i] for s in D if D[s][i] is not None}
+            drop = self.dropped(L, vals, un)
+            v = [(a, W[s]) for s, a in vals.items() if s not in drop]
+            out.append(None if not v else sum(a * w for a, w in v) / sum(w for _, w in v))
+            cut.append([s for s in vals if s in drop])
+        return (out, cut) if detail else out
+
+    def confidence(self, L, week):
+        """Confidence at one location for week 0 (days 1-7) or 1 (days 8-14): see CONF above.
+        level is 3, 2 or 1, or None when no source has a number for any day of the week."""
+        D = self.daily14(L); W = self.weights(L); sl = slice(week * 7, week * 7 + 7)
+        full = {s: sum(v[sl]) for s, v in D.items() if all(x is not None for x in v[sl])}
+        out = {'sources': list(full), 'totals': {s: round(t, 1) for s, t in full.items()}, 'spread': None}
+        if len(full) < 2:
+            some = any(x is not None for v in D.values() for x in v[sl])
+            out.update(level=1 if some else None, label=CONF[1] if some else None,
+                       why='fewer than two sources cover the whole week' if some else 'no source reaches these days')
+            return out
+        sw = sum(W[s] for s in full); mean = sum(t * W[s] for s, t in full.items()) / sw
+        sd = (sum(W[s] * (t - mean) ** 2 for s, t in full.items()) / sw) ** 0.5
+        spread = sd / max(mean, CONF_FLOOR_IN)
+        level = max(1, CONF_START[week] - (0 if spread <= CONF_AGREE[0] else 1 if spread <= CONF_AGREE[1] else 2))
+        out.update(level=level, label=CONF[level], spread=round(spread, 2), mean=round(mean, 1),
+                   low=round(min(full.values()), 1), high=round(max(full.values()), 1))
+        return out
+
+    def week_confidence(self, week):
+        """The label for a week of the chart: the lower of the two mountain locations."""
+        by = {L: self.confidence(L, week) for L in LOCS}
+        levels = [by[L]['level'] for L in MTN if by[L]['level'] is not None]
+        level = min(levels) if levels else None
+        return {'level': level, 'label': CONF.get(level), 'by_location': by}
+
     def nws_partial(self, L, i):
         h = self.nws.get(L)
         if not h: return None
@@ -179,65 +238,101 @@ class Data:
         return (sum(s for _, s in hrs), hrs[-1][0] + dt.timedelta(hours=1)) if hrs else None
 
 
-def seven_day(D, path):
+def fourteen_day(D, path):
+    """Two stacked panels on one scale: days 1-7, then days 8-14, each headed by its confidence."""
     cols = {L: COL[L]['mean'] for L in LOCS}
-    fig, ax = plt.subplots(figsize=(10.8, 6.4), dpi=100)
-    fig.subplots_adjust(top=0.84, bottom=0.17, left=0.07, right=0.98)
-    w = 0.26; x = np.arange(7); tot = {}; plus = {}; ymax = 8; any_partial = False; daily_out = {}; cut_out = {}
-    for j, L in enumerate(LOCS):
-        xs = x + (j - 1) * w; t = 0; p = False; M, cut_out[L] = D.wmean_daily(L, detail=True); S = D.daily(L); daily_out[L] = []
-        for i in range(7):
-            b = M[i]
-            if b is not None:
-                b = round(b, 1); t += b; daily_out[L].append(b)
-                ax.bar(xs[i], max(b, 0.03), w * 0.92, color=cols[L], alpha=BAR_ALPHA)
-                vals = [S[s][i] for s in S if S[s][i] is not None]
-                if len(vals) >= 2 and round(min(vals), 1) != round(max(vals), 1):
-                    ax.vlines(xs[i] - 0.07, min(vals), max(vals), color='#333', lw=1.1)
-                    ax.hlines([min(vals), max(vals)], xs[i] - 0.1, xs[i] - 0.04, color='#333', lw=1.1)
-                    ymax = max(ymax, max(vals) + 0.5)
-                if b >= 1:
-                    ax.text(xs[i] + 0.035, b - 0.12, f'{b:.1f}', ha='center', va='top', fontweight='bold', fontsize=8.5, color='white', zorder=6)
-            else:
-                pp = D.nws_partial(L, i)
-                if pp and pp[0] >= 0.05:
-                    a = round(pp[0], 1); t += a; p = True; any_partial = True; daily_out[L].append({'partial': a, 'to': pp[1].isoformat()})
-                    ax.bar(xs[i], a, w * 0.92, fill=False, hatch='///', edgecolor=cols[L], lw=1)
-                    ax.text(xs[i], a + 0.1, f"{a:g}+\nto\n{pp[1].strftime('%-I%p').lower()}", ha='center', va='bottom', fontsize=7.5, color=cols[L])
+    fig = plt.figure(figsize=(10.8, 9.6), dpi=100)
+    gs = fig.add_gridspec(2, 1, top=0.835, bottom=0.19, left=0.07, right=0.98, hspace=0.52)
+    axes = [fig.add_subplot(gs[0]), fig.add_subplot(gs[1])]
+    w = 0.26; x = np.arange(7); ymax = 8; any_partial = False
+    M = {}; cut = {}; S = {}
+    for L in LOCS:
+        M[L], cut[L] = D.wmean14(L, detail=True); S[L] = D.daily14(L)
+    daily_out = {L: [] for L in LOCS}; tot = [{}, {}]; plus = [{}, {}]
+    for wk, ax in enumerate(axes):
+        for j, L in enumerate(LOCS):
+            xs = x + (j - 1) * w; t = 0; p = False
+            for k in range(7):
+                i = wk * 7 + k; b = M[L][i]
+                if b is not None:
+                    b = round(b, 1); t += b; daily_out[L].append(b)
+                    ax.bar(xs[k], max(b, 0.03), w * 0.92, color=cols[L], alpha=BAR_ALPHA)
+                    vals = [v[i] for v in S[L].values() if v[i] is not None]
+                    if len(vals) >= 2 and round(min(vals), 1) != round(max(vals), 1):
+                        ax.vlines(xs[k] - 0.07, min(vals), max(vals), color='#333', lw=1.1)
+                        ax.hlines([min(vals), max(vals)], xs[k] - 0.1, xs[k] - 0.04, color='#333', lw=1.1)
+                        ymax = max(ymax, max(vals) + 0.5)
+                    if b >= 1:
+                        ax.text(xs[k] + 0.035, b - 0.12, f'{b:.1f}', ha='center', va='top', fontweight='bold', fontsize=8.5, color='white', zorder=6)
                 else:
-                    p = True; daily_out[L].append(None)
-                    ax.text(xs[i], 0.08, '?', ha='center', va='bottom', color='#999', fontsize=12, fontweight='bold')
-        tot[L] = round(t, 1); plus[L] = p
-    ax.set_ylim(0, ymax); ax.set_xlim(-0.6, 6.6)
-    ax.set_xticks(x); ax.set_xticklabels([d.strftime('%a') + '\n' + f'{d.month}/{d.day}' for d in D.days])
-    ax.set_ylabel('New snow (in)'); ax.grid(axis='y', color='#e5e5e5'); ax.set_axisbelow(True)
-    for s in ['top', 'right']: ax.spines[s].set_visible(False)
+                    pp = D.nws_partial(L, i) if wk == 0 else None
+                    if pp and pp[0] >= 0.05:
+                        a = round(pp[0], 1); t += a; p = True; any_partial = True; daily_out[L].append({'partial': a, 'to': pp[1].isoformat()})
+                        ax.bar(xs[k], a, w * 0.92, fill=False, hatch='///', edgecolor=cols[L], lw=1)
+                        ax.text(xs[k], a + 0.1, f"{a:g}+\nto\n{pp[1].strftime('%-I%p').lower()}", ha='center', va='bottom', fontsize=7.5, color=cols[L])
+                    else:
+                        p = True; daily_out[L].append(None)
+                        ax.text(xs[k], 0.08, '?', ha='center', va='bottom', color='#999', fontsize=12, fontweight='bold')
+            tot[wk][L] = round(t, 1); plus[wk][L] = p
+    conf = [D.week_confidence(0), D.week_confidence(1)]
+    place = lambda L: 'Tony Grove' if L == 'Tony Grove' else 'Beaver Mtn'
+    for wk, ax in enumerate(axes):
+        days = D.days14[wk * 7: wk * 7 + 7]
+        ax.set_ylim(0, ymax); ax.set_xlim(-0.6, 6.6)
+        ax.set_xticks(x); ax.set_xticklabels([d.strftime('%a') + '\n' + f'{d.month}/{d.day}' for d in days])
+        ax.set_ylabel('New snow (in)'); ax.grid(axis='y', color='#e5e5e5'); ax.set_axisbelow(True)
+        for sp in ['top', 'right']: ax.spines[sp].set_visible(False)
+        # header: which days, the confidence label with a three-step meter, and one line on why
+        c = conf[wk]; head = 'Days 1–7' if wk == 0 else 'Days 8–14'
+        ax.text(0, 1.17, head, transform=ax.transAxes, fontsize=12.5, fontweight='bold', ha='left', va='bottom', color='#222')
+        ax.text(0.092 if wk == 0 else 0.103, 1.172, f"{days[0].strftime('%a')} {days[0].month}/{days[0].day} to {days[-1].strftime('%a')} {days[-1].month}/{days[-1].day}",
+                transform=ax.transAxes, fontsize=10, ha='left', va='bottom', color='#777')
+        ax.text(0.955, 1.17, 'Confidence: ' + (c['label'] or 'none'), transform=ax.transAxes, fontsize=12.5, fontweight='bold', ha='right', va='bottom', color='#222')
+        for n in range(3):
+            ax.plot([0.969 + 0.0135 * n], [1.196], marker='o', ms=7, mew=1.2, mec='#333', mfc='#333' if n < (c['level'] or 0) else 'white',
+                    transform=ax.transAxes, clip_on=False, zorder=7)
+        by = c['by_location']; ok = [L for L in MTN if by[L].get('spread') is not None]
+        if ok:
+            srcs = by[ok[0]]['sources']
+            names = f"{len(srcs)} sources" if len(srcs) > 3 else ' and '.join(NAMES.get(n, n) for n in srcs)
+            why = f"{names} cover all 7 days. Their totals run " + ' and '.join(
+                f"{by[L]['low']:g} to {by[L]['high']:g} in at {place(L)}" for L in ok) + '.'
+        else:
+            w0 = next((by[L]['why'] for L in MTN if by[L].get('why')), 'no source reaches these days')
+            why = w0[0].upper() + w0[1:] + '.'
+        ax.text(0, 1.075, why, transform=ax.transAxes, fontsize=9.5, ha='left', va='bottom', color='#666')
     h = [Patch(color=cols[l], alpha=BAR_ALPHA, label=LAB[l]) for l in LOCS] + [Line2D([0], [0], color='#333', lw=1.2, label='low–high across sources')]
     if any_partial: h.append(Patch(fill=False, hatch='///', edgecolor='#666', label='partial (NWS hourly ends mid-day)'))
     else: h.append(Patch(color='none', label=' '))  # keeps the three locations in the first column
-    ax.legend(handles=h, loc='upper left', ncol=2, frameon=False, fontsize=9)
-    fig.text(0.07, 0.95, 'Next 7 days: best-guess new snow (in)', fontweight='bold', fontsize=15, ha='left')
-    f = lambda l: f"{tot[l]:.1f}" + ('+' if plus[l] else '')
-    fig.text(0.07, 0.905, f"7-day total: Logan {f('Logan')} · Tony Grove {f('Tony Grove')} · Beaver {f('Beaver Mountain')}", color='#666', fontsize=11, ha='left')
+    axes[0].legend(handles=h, loc='upper left', ncol=2, frameon=False, fontsize=9)
+    fig.text(0.07, 0.962, 'Next 14 days: best-guess new snow (in)', fontweight='bold', fontsize=15, ha='left')
+    f = lambda wk, l: f"{tot[wk][l]:.1f}" + ('+' if plus[wk][l] else '')
+    line = lambda wk: f"Logan {f(wk, 'Logan')} · Tony Grove {f(wk, 'Tony Grove')} · Beaver {f(wk, 'Beaver Mountain')}"
+    fig.text(0.07, 0.932, f"Days 1–7: {line(0)}      Days 8–14: {line(1)}", color='#666', fontsize=11, ha='left')
     used = []
     short = lambda t: naive(P(t)).strftime('%-I:%M %p')
     if D.nws: used.append(f"NWS (hourly liquid × ratio, {short(next(iter(D.nws_issued.values())))})")
     feed_models = [m for m in ['RRFS'] + MODELS if any(D.model(L, m) for L in LOCS)]
     if feed_models: used.append(', '.join(feed_models) + f" (feed {short(D.feed['generated_at'])})")
     beav = [n for n, ok in (('OpenSnow', D.os_per), ('Snow-Forecast', D.sf_per)) if ok]
-    line1 = "Bars = scorecard-weighted mean, same sources and weights as the hourly chart: " + ', '.join(used)
-    line2 = (f"plus {' and '.join(beav)} at Beaver (read {D.inp.get('beaver_sites_read','this morning')}). " if beav else '') + \
-            "Weight = 1/(3-day miss + 0.5). ? = no source gave an amount. + = total has unknown days."
-    lines = [line1 + ',', line2]
+    late = [m for m in MODELS if any(S[L].get(m) and any(v is not None for v in S[L][m][7:]) for L in LOCS)]
+    lines = ["Bars = scorecard-weighted mean, same sources and weights as the hourly chart: " + ', '.join(used) + ',',
+             (f"plus {' and '.join(beav)} at Beaver (read {D.inp.get('beaver_sites_read','this morning')}). " if beav else '') +
+             "Weight = 1/(3-day miss + 0.5). ? = no source gave an amount. + = total has unknown days.",
+             ("Days 8–14 use the models that run that far (" + ', '.join(late) + "), each for as many days as it reaches. " if late else
+              "No source reaches days 8–14. ") + "Whiskers show every source."]
     if D.trim:
         lines.append(f"With {TRIM_MIN_SOURCES}+ sources on a day, the highest and lowest of the sources with no 3-day record of their own "
-                     "are left out of the bar. Whiskers still show every source.")
-    y0 = 0.055 if len(lines) == 2 else 0.062
-    for i, tx in enumerate(lines): fig.text(0.07, y0 - 0.025 * i, tx, color='#777', fontsize=8.5, ha='left')
+                     "are left out of the bar.")
+    lines.append(f"Confidence = how closely the sources that cover the whole week agree on its total: weighted spread within "
+                 f"{CONF_AGREE[0]:.0%} of their mean is high,")
+    lines.append(f"within {CONF_AGREE[1]:.0%} medium, wider low. Days 8–14 start one level lower. The label is the lower of Tony Grove and Beaver.")
+    for i, tx in enumerate(lines): fig.text(0.07, 0.118 - 0.0185 * i, tx, color='#777', fontsize=8.5, ha='left')
     fig.savefig(path); plt.close(fig)
-    return {'daily_mean': daily_out, 'totals': tot, 'totals_have_unknowns': plus,
-            'sources_by_day': {L: {s: v for s, v in D.daily(L).items()} for L in LOCS},
-            'trim': D.trim, 'left_out_by_day': cut_out}
+    wk_tot = lambda d: {'days_1_7': d[0], 'days_8_14': d[1]}
+    return {'daily_mean': daily_out, 'totals': wk_tot(tot), 'totals_have_unknowns': wk_tot(plus),
+            'confidence': {'days_1_7': conf[0], 'days_8_14': conf[1]},
+            'sources_by_day': S, 'trim': D.trim, 'left_out_by_day': cut}
 
 
 def hourly(D, path):
@@ -405,13 +500,15 @@ def main():
         except Exception as e: print('feed unreadable:', e)
     D = Data(feed, json.load(open(a.inputs)))
     import os; os.makedirs(a.out, exist_ok=True)
-    p7 = os.path.join(a.out, f'Bear River 7-day {D.run}.png'); ph = os.path.join(a.out, f'Bear River hourly {D.run}.png')
-    s = {'run_date': str(D.run), 'feed_used': D.feed_ok, 'seven_day': seven_day(D, p7), 'seven_day_png': p7,
+    p14 = os.path.join(a.out, f'Bear River 14-day {D.run}.png'); ph = os.path.join(a.out, f'Bear River hourly {D.run}.png')
+    s = {'run_date': str(D.run), 'feed_used': D.feed_ok, 'fourteen_day': fourteen_day(D, p14), 'fourteen_day_png': p14,
          'weights': {L: D.weights(L) for L in LOCS}}
     hres = hourly(D, ph)
     s['hourly'] = hres; s['hourly_png'] = ph if hres else None
     json.dump(s, open(os.path.join(a.out, 'summary.json'), 'w'), indent=1, default=str)
-    print(json.dumps({'seven_day_png': p7, 'hourly_png': s['hourly_png'], 'totals': s['seven_day']['totals'],
+    c = s['fourteen_day']['confidence']
+    print(json.dumps({'fourteen_day_png': p14, 'hourly_png': s['hourly_png'], 'totals': s['fourteen_day']['totals'],
+                      'confidence': {k: v['label'] for k, v in c.items()},
                       'hourly_means': hres and hres['mean_totals']}, default=str))
 
 
