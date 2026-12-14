@@ -5,7 +5,8 @@ Builds the "scorecard" block of docs/data.json: the raw numbers the morning
 report logs to the Bear River Range snow scorecard.
 
 - Daily new snow per weather model (GFS, ECMWF, ICON, GEM, NBM and RRFS) at the
-  report's three fixed points, straight from Open-Meteo with no rescaling.
+  report's three fixed points, straight from Open-Meteo with no rescaling, for
+  fifteen dates (as far as each model runs) so the report can chart 14 days.
 - Every model hour by hour for the report's hourly chart (RRFS also carries its
   liquid and temperature).
 - The NWS point forecast text for the same three points, plus NWS hourly
@@ -51,7 +52,7 @@ DEFAULTS = {
     # hourly snow is the temperature-rule snow, so a day's hours add up to its snow_in.
     "hourly_for": ["RRFS", "GFS", "ECMWF", "ICON", "GEM", "NBM"],
     "hourly_full": ["RRFS"],      # of those, the ones whose hourly series also carries liquid and temperature
-    "hourly_hours": 169,          # longest hourly series published: 7 days plus the closing midnight
+    "hourly_hours": 169,          # longest hourly series published: 7 days plus the closing midnight (the daily totals run further)
     # Open-Meteo turns these models' snow-phase liquid into snow at a flat 7:1, which runs
     # light for Utah snow. For them the feed converts that liquid again, hour by hour, with
     # the report's own temperature rule. NBM and RRFS publish their own snow amounts (RRFS
@@ -61,7 +62,11 @@ DEFAULTS = {
     # The same rule the report's hourly chart uses for NWS liquid.
     "ratio_rule": [[31, 10], [28, 12], [24, 14], [None, 16]],
     "open_meteo_ratio": 7.0,      # the flat ratio Open-Meteo applies
-    "forecast_days": 9,           # nine requested = eight full dates, so an evening file still covers Day 7
+    # Sixteen requested (Open-Meteo's most) = fifteen full dates, so an evening file still covers
+    # Day 14 of the report's 14-day chart. Each model simply stops where its run ends: RRFS after
+    # about 3.5 days, ICON about 7.5, GEM about 10, NBM about 11, ECMWF 15, GFS 16. A date past a
+    # model's last full day is null, like any other date it has no number for.
+    "forecast_days": 16,
     "nws_hours": 120,             # length of the NWS hourly series
     "time_budget_s": 150,         # hard cap on the models and NWS part of the feed
     # What fell. "location" is the sheet location a station is logged under (None = context only).
