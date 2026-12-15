@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T03:19-07:00",
+ "generated_at": "2026-12-15T03:23-07:00",
  "timezone": "America/Denver",
  "home": {
   "name": "Logan",
@@ -3292,8 +3292,8 @@
   "UAC detail (optional): HTTPError: HTTP Error 401: Unauthorized"
  ],
  "scorecard": {
-  "generated_at": "2026-12-15T03:19-07:00",
-  "generated_utc": "2026-12-15T10:19Z",
+  "generated_at": "2026-12-15T03:23-07:00",
+  "generated_utc": "2026-12-15T10:23Z",
   "timezone": "America/Denver",
   "dates": [
    "2026-12-15",
@@ -3313,7 +3313,7 @@
    "2026-12-29"
   ],
   "model_ids": {
-   "GFS": "gfs_global",
+   "GFS": "ncep_gfs_global",
    "ECMWF": "ecmwf_ifs025",
    "ICON": "icon_seamless",
    "GEM": "gem_seamless",
@@ -3326,7 +3326,7 @@
     "lon": -111.8338,
     "models": {
      "GFS": {
-      "model_id": "gfs_global",
+      "model_id": "ncep_gfs_global",
       "grid_elevation_m": 1381.0,
       "snow_in": {
        "2026-12-15": 1.65,
@@ -5785,11 +5785,11 @@
       "periods": [
        {
         "name": "Overnight",
-        "start": "2026-12-15T01:00:00-07:00",
+        "start": "2026-12-15T02:00:00-07:00",
         "end": "2026-12-15T06:00:00-07:00",
         "daytime": false,
-        "short": "Cloudy",
-        "detailed": "Cloudy. Low around 30, with temperatures rising to around 33 overnight. South southeast wind around 2 mph."
+        "short": "Mostly Cloudy",
+        "detailed": "Mostly cloudy. Low around 30, with temperatures rising to around 33 overnight. South southeast wind around 2 mph."
        },
        {
         "name": "Tuesday",
@@ -6438,7 +6438,7 @@
     "lon": -111.6296,
     "models": {
      "GFS": {
-      "model_id": "gfs_global",
+      "model_id": "ncep_gfs_global",
       "grid_elevation_m": 2586.0,
       "snow_in": {
        "2026-12-15": 5.93,
@@ -8897,11 +8897,11 @@
       "periods": [
        {
         "name": "Overnight",
-        "start": "2026-12-15T01:00:00-07:00",
+        "start": "2026-12-15T03:00:00-07:00",
         "end": "2026-12-15T06:00:00-07:00",
         "daytime": false,
         "short": "Mostly Cloudy",
-        "detailed": "Mostly cloudy. Low around 21, with temperatures rising to around 23 overnight. West wind 7 to 12 mph."
+        "detailed": "Mostly cloudy. Low around 21, with temperatures rising to around 23 overnight. West wind around 12 mph."
        },
        {
         "name": "Tuesday",
@@ -9550,7 +9550,7 @@
     "lon": -111.544,
     "models": {
      "GFS": {
-      "model_id": "gfs_global",
+      "model_id": "ncep_gfs_global",
       "grid_elevation_m": 2263.0,
       "snow_in": {
        "2026-12-15": 5.7,
@@ -12661,18 +12661,220 @@
   "observed": {
    "snotel": {
     "823": {
-     "error": "URLError: <urlopen error timed out>"
+     "station": "823:UT:SNTL",
+     "name": "Tony Grove Lake",
+     "location": "Tony Grove",
+     "url": "https://wcc.sc.egov.usda.gov/reportGenerator/view_csv/customSingleStationReport/daily/start_of_period/823:UT:SNTL%7Cid=%22%22%7Cname/-10,0/SNWD::value,WTEQ::value",
+     "reported_name": "Tony Grove Lake",
+     "fetched_at": "2026-12-15T03:23-07:00",
+     "latest_date": "2026-12-15",
+     "days": {
+      "2026-12-05": {
+       "depth_in": 29.0,
+       "swe_in": 5.2
+      },
+      "2026-12-06": {
+       "depth_in": 29.0,
+       "swe_in": 5.2
+      },
+      "2026-12-07": {
+       "depth_in": 27.0,
+       "swe_in": 5.2
+      },
+      "2026-12-08": {
+       "depth_in": 25.0,
+       "swe_in": 5.2
+      },
+      "2026-12-09": {
+       "depth_in": 25.0,
+       "swe_in": 5.2
+      },
+      "2026-12-10": {
+       "depth_in": 24.0,
+       "swe_in": 5.2
+      },
+      "2026-12-11": {
+       "depth_in": 23.0,
+       "swe_in": 5.2
+      },
+      "2026-12-12": {
+       "depth_in": 34.0,
+       "swe_in": 6.0
+      },
+      "2026-12-13": {
+       "depth_in": 37.0,
+       "swe_in": 6.6
+      },
+      "2026-12-14": {
+       "depth_in": 38.0,
+       "swe_in": 6.8
+      },
+      "2026-12-15": {
+       "depth_in": 36.0,
+       "swe_in": 6.9
+      }
+     }
     },
     "1098": {
-     "error": "URLError: <urlopen error timed out>"
+     "station": "1098:UT:SNTL",
+     "name": "USU Doc Daniel",
+     "location": "Beaver Mountain",
+     "url": "https://wcc.sc.egov.usda.gov/reportGenerator/view_csv/customSingleStationReport/daily/start_of_period/1098:UT:SNTL%7Cid=%22%22%7Cname/-10,0/SNWD::value,WTEQ::value",
+     "reported_name": "Usu Doc Daniel",
+     "fetched_at": "2026-12-15T03:23-07:00",
+     "latest_date": "2026-12-15",
+     "days": {
+      "2026-12-05": {
+       "depth_in": 32.0,
+       "swe_in": 5.6
+      },
+      "2026-12-06": {
+       "depth_in": 34.0,
+       "swe_in": 6.1
+      },
+      "2026-12-07": {
+       "depth_in": 33.0,
+       "swe_in": 6.1
+      },
+      "2026-12-08": {
+       "depth_in": 31.0,
+       "swe_in": 6.1
+      },
+      "2026-12-09": {
+       "depth_in": 30.0,
+       "swe_in": 6.1
+      },
+      "2026-12-10": {
+       "depth_in": 30.0,
+       "swe_in": 6.1
+      },
+      "2026-12-11": {
+       "depth_in": 29.0,
+       "swe_in": 6.1
+      },
+      "2026-12-12": {
+       "depth_in": 35.0,
+       "swe_in": 6.7
+      },
+      "2026-12-13": {
+       "depth_in": 38.0,
+       "swe_in": 7.0
+      },
+      "2026-12-14": {
+       "depth_in": 38.0,
+       "swe_in": 7.0
+      },
+      "2026-12-15": {
+       "depth_in": 37.0,
+       "swe_in": 7.5
+      }
+     }
     },
     "1114": {
-     "error": "skipped: the observed block's time budget ran out"
+     "error": "RuntimeError: HTTP 500"
     }
    },
    "acis": {
     "USC00425186": {
-     "error": "skipped: the observed block's time budget ran out"
+     "sid": "USC00425186",
+     "name": "Logan Utah State University",
+     "location": "Logan",
+     "url": "https://data.rcc-acis.org/StnData?sid=USC00425186&sdate=2026-12-01&edate=2026-12-15&elems=snow,snwd,pcpn&output=csv",
+     "reported_name": "LOGAN UTAH ST U",
+     "fetched_at": "2026-12-15T03:23-07:00",
+     "latest_snow_date": "2026-12-14",
+     "days": {
+      "2026-12-01": {
+       "snow_in": 0.0,
+       "depth_in": 0.0,
+       "precip_in": 0.0,
+       "raw": "0.0,0,0.00"
+      },
+      "2026-12-02": {
+       "snow_in": 0.0,
+       "depth_in": 0.0,
+       "precip_in": 0.0,
+       "raw": "0.0,0,T"
+      },
+      "2026-12-03": {
+       "snow_in": 0.0,
+       "depth_in": 0.0,
+       "precip_in": 0.0,
+       "raw": "0.0,0,0.00"
+      },
+      "2026-12-04": {
+       "snow_in": 0.0,
+       "depth_in": 0.0,
+       "precip_in": 0.05,
+       "raw": "0.0,0,0.05"
+      },
+      "2026-12-05": {
+       "snow_in": 3.5,
+       "depth_in": 4.0,
+       "precip_in": 0.95,
+       "raw": "3.5,4,0.95"
+      },
+      "2026-12-06": {
+       "snow_in": 2.0,
+       "depth_in": 6.0,
+       "precip_in": 0.2,
+       "raw": "2.0,6,0.20"
+      },
+      "2026-12-07": {
+       "snow_in": 0.0,
+       "depth_in": 0.0,
+       "precip_in": 0.0,
+       "raw": "0.0,0,0.00"
+      },
+      "2026-12-08": {
+       "snow_in": 0.0,
+       "depth_in": 5.0,
+       "precip_in": 0.0,
+       "raw": "0.0,5,0.00"
+      },
+      "2026-12-09": {
+       "snow_in": 0.0,
+       "depth_in": 4.0,
+       "precip_in": 0.0,
+       "raw": "0.0,4,0.00"
+      },
+      "2026-12-10": {
+       "snow_in": 0.0,
+       "depth_in": 2.0,
+       "precip_in": 0.0,
+       "raw": "0.0,2,0.00"
+      },
+      "2026-12-11": {
+       "snow_in": 0.0,
+       "depth_in": 0.0,
+       "precip_in": 0.0,
+       "raw": "T,T,T"
+      },
+      "2026-12-12": {
+       "snow_in": 0.7,
+       "depth_in": 1.0,
+       "precip_in": 0.06,
+       "raw": "0.7,1,0.06"
+      },
+      "2026-12-13": {
+       "snow_in": 0.8,
+       "depth_in": 2.0,
+       "precip_in": 0.05,
+       "raw": "0.8,2,0.05"
+      },
+      "2026-12-14": {
+       "snow_in": 0.8,
+       "depth_in": 3.0,
+       "precip_in": 0.07,
+       "raw": "0.8,3,0.07"
+      },
+      "2026-12-15": {
+       "snow_in": null,
+       "depth_in": null,
+       "precip_in": null,
+       "raw": "M,M,M"
+      }
+     }
     }
    }
   },
@@ -12688,10 +12890,7 @@
    "Each observed station carries fetched_at. A station that could not be read has error and no days."
   ],
   "errors": [
-   "SNOTEL 823: URLError: <urlopen error timed out>",
-   "SNOTEL 1098: URLError: <urlopen error timed out>",
-   "SNOTEL 1114: skipped, the observed block's 60 s time budget ran out",
-   "ACIS USC00425186: skipped, the observed block's 60 s time budget ran out"
+   "SNOTEL 1114: RuntimeError: HTTP 500"
   ]
  }
 }
