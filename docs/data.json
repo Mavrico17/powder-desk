@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T23:28-07:00",
+ "generated_at": "2026-12-15T23:39-07:00",
  "timezone": "America/Denver",
  "home": {
   "name": "Logan",
@@ -10,7 +10,7 @@
     "short": "Partly Cloudy",
     "lo": 16,
     "night_short": "Partly Cloudy",
-    "pop_night": 4
+    "pop_night": 1
    },
    {
     "date": "2026-12-16",
@@ -130,7 +130,7 @@
       "gem_seamless": 0.0
      },
      "hi": 21,
-     "lo": 3
+     "lo": 5
     },
     {
      "date": "2026-12-17",
@@ -504,7 +504,7 @@
       "gem_seamless": 0.0
      },
      "hi": 21,
-     "lo": 6
+     "lo": 7
     },
     {
      "date": "2026-12-17",
@@ -675,7 +675,7 @@
       "gem_seamless": 2.4
      },
      "hi": 30,
-     "lo": 13
+     "lo": 14
     },
     {
      "date": "2026-12-16",
@@ -1036,7 +1036,7 @@
       "icon_seamless": 0.0,
       "gem_seamless": 0.0
      },
-     "hi": 20,
+     "hi": 19,
      "lo": 5
     },
     {
@@ -1209,7 +1209,7 @@
       "icon_seamless": 0.1,
       "gem_seamless": 0.0
      },
-     "hi": 21,
+     "hi": 20,
      "lo": 7
     },
     {
@@ -1367,7 +1367,7 @@
       "gem_seamless": 2.6
      },
      "hi": 25,
-     "lo": 13
+     "lo": 14
     },
     {
      "date": "2026-12-16",
@@ -1887,7 +1887,7 @@
       "icon_seamless": 0.1,
       "gem_seamless": 0.0
      },
-     "hi": 24,
+     "hi": 23,
      "lo": 5
     },
     {
@@ -2060,7 +2060,7 @@
       "icon_seamless": 0.1,
       "gem_seamless": 0.0
      },
-     "hi": 24,
+     "hi": 23,
      "lo": 5
     },
     {
@@ -3292,8 +3292,8 @@
   "UAC detail (optional): HTTPError: HTTP Error 401: Unauthorized"
  ],
  "scorecard": {
-  "generated_at": "2026-12-15T23:28-07:00",
-  "generated_utc": "2026-12-16T06:28Z",
+  "generated_at": "2026-12-15T23:39-07:00",
+  "generated_utc": "2026-12-16T06:39Z",
   "timezone": "America/Denver",
   "dates": [
    "2026-12-15",
@@ -5881,11 +5881,11 @@
       "periods": [
        {
         "name": "Tonight",
-        "start": "2026-12-15T22:00:00-07:00",
+        "start": "2026-12-15T23:00:00-07:00",
         "end": "2026-12-16T06:00:00-07:00",
         "daytime": false,
         "short": "Partly Cloudy",
-        "detailed": "Partly cloudy. Low around 16, with temperatures rising to around 19 overnight. Southeast wind 2 to 7 mph. New snow accumulation of less than half an inch possible."
+        "detailed": "Partly cloudy. Low around 16, with temperatures rising to around 19 overnight. Southeast wind 2 to 6 mph."
        },
        {
         "name": "Wednesday",
@@ -9089,11 +9089,11 @@
       "periods": [
        {
         "name": "Tonight",
-        "start": "2026-12-15T22:00:00-07:00",
+        "start": "2026-12-15T23:00:00-07:00",
         "end": "2026-12-16T06:00:00-07:00",
         "daytime": false,
         "short": "Partly Cloudy",
-        "detailed": "Partly cloudy. Low around 4, with temperatures rising to around 6 overnight. Wind chill values as low as -9. Northwest wind 2 to 23 mph, with gusts as high as 40 mph. New snow accumulation of less than half an inch possible."
+        "detailed": "Partly cloudy. Low around 4, with temperatures rising to around 6 overnight. Wind chill values as low as -9. Northwest wind 2 to 17 mph, with gusts as high as 35 mph."
        },
        {
         "name": "Wednesday",
@@ -12297,11 +12297,11 @@
       "periods": [
        {
         "name": "Tonight",
-        "start": "2026-12-15T22:00:00-07:00",
+        "start": "2026-12-15T23:00:00-07:00",
         "end": "2026-12-16T06:00:00-07:00",
         "daytime": false,
         "short": "Partly Cloudy",
-        "detailed": "Partly cloudy. Low around 4, with temperatures rising to around 6 overnight. Wind chill values as low as -7. West wind 0 to 15 mph, with gusts as high as 36 mph. New snow accumulation of less than half an inch possible."
+        "detailed": "Partly cloudy. Low around 4, with temperatures rising to around 6 overnight. Wind chill values as low as -7. Southwest wind 0 to 13 mph, with gusts as high as 36 mph."
        },
        {
         "name": "Wednesday",
@@ -12954,7 +12954,7 @@
      "location": "Tony Grove",
      "url": "https://wcc.sc.egov.usda.gov/reportGenerator/view_csv/customSingleStationReport/daily/start_of_period/823:UT:SNTL%7Cid=%22%22%7Cname/-10,0/SNWD::value,WTEQ::value",
      "reported_name": "Tony Grove Lake",
-     "fetched_at": "2026-12-15T23:28-07:00",
+     "fetched_at": "2026-12-15T23:39-07:00",
      "latest_date": "2026-12-15",
      "days": {
       "2026-12-05": {
@@ -13009,7 +13009,7 @@
      "location": "Beaver Mountain",
      "url": "https://wcc.sc.egov.usda.gov/reportGenerator/view_csv/customSingleStationReport/daily/start_of_period/1098:UT:SNTL%7Cid=%22%22%7Cname/-10,0/SNWD::value,WTEQ::value",
      "reported_name": "Usu Doc Daniel",
-     "fetched_at": "2026-12-15T23:28-07:00",
+     "fetched_at": "2026-12-15T23:39-07:00",
      "latest_date": "2026-12-15",
      "days": {
       "2026-12-05": {
@@ -13064,7 +13064,7 @@
      "location": null,
      "url": "https://wcc.sc.egov.usda.gov/reportGenerator/view_csv/customSingleStationReport/daily/start_of_period/1114:UT:SNTL%7Cid=%22%22%7Cname/-10,0/SNWD::value,WTEQ::value",
      "reported_name": "Garden City Summit",
-     "fetched_at": "2026-12-15T23:28-07:00",
+     "fetched_at": "2026-12-15T23:39-07:00",
      "latest_date": "2026-12-15",
      "days": {
       "2026-12-05": {
@@ -13121,7 +13121,7 @@
      "location": "Logan",
      "url": "https://data.rcc-acis.org/StnData?sid=USC00425186&sdate=2026-12-01&edate=2026-12-15&elems=snow,snwd,pcpn&output=csv",
      "reported_name": "LOGAN UTAH ST U",
-     "fetched_at": "2026-12-15T23:28-07:00",
+     "fetched_at": "2026-12-15T23:39-07:00",
      "latest_snow_date": "2026-12-15",
      "days": {
       "2026-12-01": {
