@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T14:51-07:00",
+ "generated_at": "2026-12-16T14:55-07:00",
  "timezone": "America/Denver",
  "home": {
   "name": "Logan",
@@ -3295,8 +3295,8 @@
   "UAC detail (optional): HTTPError: HTTP Error 401: Unauthorized"
  ],
  "scorecard": {
-  "generated_at": "2026-12-16T14:51-07:00",
-  "generated_utc": "2026-12-16T21:51Z",
+  "generated_at": "2026-12-16T14:55-07:00",
+  "generated_utc": "2026-12-16T21:55Z",
   "timezone": "America/Denver",
   "dates": [
    "2026-12-16",
@@ -12808,272 +12808,18 @@
   "observed": {
    "snotel": {
     "823": {
-     "station": "823:UT:SNTL",
-     "name": "Tony Grove Lake",
-     "location": "Tony Grove",
-     "url": "https://wcc.sc.egov.usda.gov/reportGenerator/view_csv/customSingleStationReport/daily/start_of_period/823:UT:SNTL%7Cid=%22%22%7Cname/-10,0/SNWD::value,WTEQ::value",
-     "reported_name": "Tony Grove Lake",
-     "fetched_at": "2026-12-16T14:51-07:00",
-     "latest_date": "2026-12-16",
-     "days": {
-      "2026-12-06": {
-       "depth_in": 29.0,
-       "swe_in": 5.2
-      },
-      "2026-12-07": {
-       "depth_in": 27.0,
-       "swe_in": 5.2
-      },
-      "2026-12-08": {
-       "depth_in": 25.0,
-       "swe_in": 5.2
-      },
-      "2026-12-09": {
-       "depth_in": 25.0,
-       "swe_in": 5.2
-      },
-      "2026-12-10": {
-       "depth_in": 24.0,
-       "swe_in": 5.2
-      },
-      "2026-12-11": {
-       "depth_in": 23.0,
-       "swe_in": 5.2
-      },
-      "2026-12-12": {
-       "depth_in": 34.0,
-       "swe_in": 6.0
-      },
-      "2026-12-13": {
-       "depth_in": 37.0,
-       "swe_in": 6.6
-      },
-      "2026-12-14": {
-       "depth_in": 38.0,
-       "swe_in": 6.9
-      },
-      "2026-12-15": {
-       "depth_in": 36.0,
-       "swe_in": 6.9
-      },
-      "2026-12-16": {
-       "depth_in": 40.0,
-       "swe_in": 7.6
-      }
-     }
+     "error": "URLError: <urlopen error timed out>"
     },
     "1098": {
-     "station": "1098:UT:SNTL",
-     "name": "USU Doc Daniel",
-     "location": "Beaver Mountain",
-     "url": "https://wcc.sc.egov.usda.gov/reportGenerator/view_csv/customSingleStationReport/daily/start_of_period/1098:UT:SNTL%7Cid=%22%22%7Cname/-10,0/SNWD::value,WTEQ::value",
-     "reported_name": "Usu Doc Daniel",
-     "fetched_at": "2026-12-16T14:51-07:00",
-     "latest_date": "2026-12-16",
-     "days": {
-      "2026-12-06": {
-       "depth_in": 34.0,
-       "swe_in": 6.3
-      },
-      "2026-12-07": {
-       "depth_in": 33.0,
-       "swe_in": 6.3
-      },
-      "2026-12-08": {
-       "depth_in": 31.0,
-       "swe_in": 6.3
-      },
-      "2026-12-09": {
-       "depth_in": 30.0,
-       "swe_in": 6.3
-      },
-      "2026-12-10": {
-       "depth_in": 30.0,
-       "swe_in": 6.3
-      },
-      "2026-12-11": {
-       "depth_in": 29.0,
-       "swe_in": 6.3
-      },
-      "2026-12-12": {
-       "depth_in": 35.0,
-       "swe_in": 6.9
-      },
-      "2026-12-13": {
-       "depth_in": 38.0,
-       "swe_in": 7.3
-      },
-      "2026-12-14": {
-       "depth_in": 38.0,
-       "swe_in": 7.3
-      },
-      "2026-12-15": {
-       "depth_in": 37.0,
-       "swe_in": 7.3
-      },
-      "2026-12-16": {
-       "depth_in": 40.0,
-       "swe_in": 8.0
-      }
-     }
+     "error": "URLError: <urlopen error timed out>"
     },
     "1114": {
-     "station": "1114:UT:SNTL",
-     "name": "Garden City Summit",
-     "location": null,
-     "url": "https://wcc.sc.egov.usda.gov/reportGenerator/view_csv/customSingleStationReport/daily/start_of_period/1114:UT:SNTL%7Cid=%22%22%7Cname/-10,0/SNWD::value,WTEQ::value",
-     "reported_name": "Garden City Summit",
-     "fetched_at": "2026-12-16T14:51-07:00",
-     "latest_date": "2026-12-16",
-     "days": {
-      "2026-12-06": {
-       "depth_in": 21.0,
-       "swe_in": 3.9
-      },
-      "2026-12-07": {
-       "depth_in": 20.0,
-       "swe_in": 3.9
-      },
-      "2026-12-08": {
-       "depth_in": 18.0,
-       "swe_in": 3.9
-      },
-      "2026-12-09": {
-       "depth_in": 18.0,
-       "swe_in": 3.9
-      },
-      "2026-12-10": {
-       "depth_in": 18.0,
-       "swe_in": 3.9
-      },
-      "2026-12-11": {
-       "depth_in": 18.0,
-       "swe_in": 3.9
-      },
-      "2026-12-12": {
-       "depth_in": 20.0,
-       "swe_in": 4.2
-      },
-      "2026-12-13": {
-       "depth_in": 20.0,
-       "swe_in": 4.2
-      },
-      "2026-12-14": {
-       "depth_in": 21.0,
-       "swe_in": 4.4
-      },
-      "2026-12-15": {
-       "depth_in": 20.0,
-       "swe_in": 4.4
-      },
-      "2026-12-16": {
-       "depth_in": 24.0,
-       "swe_in": 4.8
-      }
-     }
+     "error": "skipped: the observed block's time budget ran out"
     }
    },
    "acis": {
     "USC00425186": {
-     "sid": "USC00425186",
-     "name": "Logan Utah State University",
-     "location": "Logan",
-     "url": "https://data.rcc-acis.org/StnData?sid=USC00425186&sdate=2026-12-02&edate=2026-12-16&elems=snow,snwd,pcpn&output=csv",
-     "reported_name": "LOGAN UTAH ST U",
-     "fetched_at": "2026-12-16T14:51-07:00",
-     "latest_snow_date": "2026-12-15",
-     "days": {
-      "2026-12-02": {
-       "snow_in": 0.0,
-       "depth_in": 0.0,
-       "precip_in": 0.0,
-       "raw": "0.0,0,T"
-      },
-      "2026-12-03": {
-       "snow_in": 0.0,
-       "depth_in": 0.0,
-       "precip_in": 0.0,
-       "raw": "0.0,0,0.00"
-      },
-      "2026-12-04": {
-       "snow_in": 0.0,
-       "depth_in": 0.0,
-       "precip_in": 0.05,
-       "raw": "0.0,0,0.05"
-      },
-      "2026-12-05": {
-       "snow_in": 3.5,
-       "depth_in": 4.0,
-       "precip_in": 0.95,
-       "raw": "3.5,4,0.95"
-      },
-      "2026-12-06": {
-       "snow_in": 2.0,
-       "depth_in": 6.0,
-       "precip_in": 0.2,
-       "raw": "2.0,6,0.20"
-      },
-      "2026-12-07": {
-       "snow_in": 0.0,
-       "depth_in": 0.0,
-       "precip_in": 0.0,
-       "raw": "0.0,0,0.00"
-      },
-      "2026-12-08": {
-       "snow_in": 0.0,
-       "depth_in": 5.0,
-       "precip_in": 0.0,
-       "raw": "0.0,5,0.00"
-      },
-      "2026-12-09": {
-       "snow_in": 0.0,
-       "depth_in": 4.0,
-       "precip_in": 0.0,
-       "raw": "0.0,4,0.00"
-      },
-      "2026-12-10": {
-       "snow_in": 0.0,
-       "depth_in": 2.0,
-       "precip_in": 0.0,
-       "raw": "0.0,2,0.00"
-      },
-      "2026-12-11": {
-       "snow_in": 0.0,
-       "depth_in": 0.0,
-       "precip_in": 0.0,
-       "raw": "T,T,T"
-      },
-      "2026-12-12": {
-       "snow_in": 0.7,
-       "depth_in": 1.0,
-       "precip_in": 0.06,
-       "raw": "0.7,1,0.06"
-      },
-      "2026-12-13": {
-       "snow_in": 0.8,
-       "depth_in": 2.0,
-       "precip_in": 0.05,
-       "raw": "0.8,2,0.05"
-      },
-      "2026-12-14": {
-       "snow_in": 0.8,
-       "depth_in": 3.0,
-       "precip_in": 0.07,
-       "raw": "0.8,3,0.07"
-      },
-      "2026-12-15": {
-       "snow_in": 0.2,
-       "depth_in": 3.0,
-       "precip_in": 0.07,
-       "raw": "0.2,3,0.07"
-      },
-      "2026-12-16": {
-       "snow_in": null,
-       "depth_in": null,
-       "precip_in": null,
-       "raw": "M,M,M"
-      }
-     }
+     "error": "skipped: the observed block's time budget ran out"
     }
    }
   },
@@ -13088,6 +12834,11 @@
    "observed.acis: the cooperative observer's daily snowfall, snow depth and precipitation, inches, by station id. raw keeps ACIS's own values: M is missing (null here), T is a trace (0 here), S and a number ending in A are parts of a multi-day total (null here).",
    "Each observed station carries fetched_at. A station that could not be read has error and no days."
   ],
-  "errors": []
+  "errors": [
+   "SNOTEL 823: URLError: <urlopen error timed out>",
+   "SNOTEL 1098: URLError: <urlopen error timed out>",
+   "SNOTEL 1114: skipped, the observed block's 60 s time budget ran out",
+   "ACIS USC00425186: skipped, the observed block's 60 s time budget ran out"
+  ]
  }
 }
