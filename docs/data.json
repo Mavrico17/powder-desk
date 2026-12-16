@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T13:59-07:00",
+ "generated_at": "2026-12-16T14:22-07:00",
  "timezone": "America/Denver",
  "home": {
   "name": "Logan",
@@ -8,8 +8,8 @@
     "date": "2026-12-16",
     "name": "This Afternoon",
     "hi": 32,
-    "short": "Sunny",
-    "detailed": "Sunny. High near 32, with temperatures falling to around 28 in the afternoon. South southwest wind around 3 mph.",
+    "short": "Mostly Sunny",
+    "detailed": "Mostly sunny. High near 32, with temperatures falling to around 28 in the afternoon. South southwest wind around 3 mph.",
     "pop": 0,
     "lo": 21,
     "night_short": "Partly Cloudy",
@@ -219,7 +219,7 @@
    "h72": {
     "median": 0.6,
     "min": 0.0,
-    "max": 3.0,
+    "max": 3.1,
     "n": 5
    },
    "d7": {
@@ -242,7 +242,7 @@
      "d7": 4.5
     },
     "icon_seamless": {
-     "h72": 3.0,
+     "h72": 3.1,
      "d7": 12.2
     },
     "gem_seamless": {
@@ -593,7 +593,7 @@
    "h72": {
     "median": 0.6,
     "min": 0.0,
-    "max": 3.0,
+    "max": 3.1,
     "n": 5
    },
    "d7": {
@@ -616,7 +616,7 @@
      "d7": 4.5
     },
     "icon_seamless": {
-     "h72": 3.0,
+     "h72": 3.1,
      "d7": 12.2
     },
     "gem_seamless": {
@@ -2826,9 +2826,9 @@
     }
    ],
    "h72": {
-    "median": 8.4,
+    "median": 8.8,
     "min": 0.9,
-    "max": 37.2,
+    "max": 40.7,
     "n": 5
    },
    "d7": {
@@ -2843,7 +2843,7 @@
      "d7": 4.5
     },
     "ncep_nbm_conus": {
-     "h72": 11.3,
+     "h72": 11.9,
      "d7": 29.4
     },
     "ecmwf_ifs025": {
@@ -2851,11 +2851,11 @@
      "d7": 7.3
     },
     "icon_seamless": {
-     "h72": 8.4,
+     "h72": 8.8,
      "d7": 20.0
     },
     "gem_seamless": {
-     "h72": 37.2,
+     "h72": 40.7,
      "d7": 70.5
     }
    },
@@ -3000,8 +3000,8 @@
    ],
    "h72": {
     "median": 1.5,
-    "min": 1.1,
-    "max": 3.4,
+    "min": 1.2,
+    "max": 3.5,
     "n": 5
    },
    "d7": {
@@ -3012,11 +3012,11 @@
    },
    "by_model": {
     "gfs_seamless": {
-     "h72": 1.1,
+     "h72": 1.2,
      "d7": 4.7
     },
     "ncep_nbm_conus": {
-     "h72": 3.4,
+     "h72": 3.5,
      "d7": 15.5
     },
     "ecmwf_ifs025": {
@@ -3173,8 +3173,8 @@
    ],
    "h72": {
     "median": 3.5,
-    "min": 1.8,
-    "max": 5.9,
+    "min": 1.9,
+    "max": 6.4,
     "n": 5
    },
    "d7": {
@@ -3185,11 +3185,11 @@
    },
    "by_model": {
     "gfs_seamless": {
-     "h72": 1.8,
+     "h72": 1.9,
      "d7": 4.8
     },
     "ncep_nbm_conus": {
-     "h72": 3.7,
+     "h72": 3.9,
      "d7": 14.7
     },
     "ecmwf_ifs025": {
@@ -3201,7 +3201,7 @@
      "d7": 11.9
     },
     "gem_seamless": {
-     "h72": 5.9,
+     "h72": 6.4,
      "d7": 11.2
     }
    },
@@ -3295,8 +3295,8 @@
   "UAC detail (optional): HTTPError: HTTP Error 401: Unauthorized"
  ],
  "scorecard": {
-  "generated_at": "2026-12-16T13:59-07:00",
-  "generated_utc": "2026-12-16T20:59Z",
+  "generated_at": "2026-12-16T14:22-07:00",
+  "generated_utc": "2026-12-16T21:22Z",
   "timezone": "America/Denver",
   "dates": [
    "2026-12-16",
@@ -5836,11 +5836,11 @@
       "periods": [
        {
         "name": "This Afternoon",
-        "start": "2026-12-16T13:00:00-07:00",
+        "start": "2026-12-16T14:00:00-07:00",
         "end": "2026-12-16T18:00:00-07:00",
         "daytime": true,
-        "short": "Sunny",
-        "detailed": "Sunny. High near 32, with temperatures falling to around 28 in the afternoon. South southwest wind around 3 mph."
+        "short": "Mostly Sunny",
+        "detailed": "Mostly sunny. High near 32, with temperatures falling to around 28 in the afternoon. South southwest wind around 3 mph."
        },
        {
         "name": "Tonight",
@@ -5952,7 +5952,6 @@
       "updated": "2026-12-16T18:31:23+00:00",
       "hourly": {
        "time": [
-        "2026-12-16T13:00",
         "2026-12-16T14:00",
         "2026-12-16T15:00",
         "2026-12-16T16:00",
@@ -6071,10 +6070,10 @@
         "2026-12-21T09:00",
         "2026-12-21T10:00",
         "2026-12-21T11:00",
-        "2026-12-21T12:00"
+        "2026-12-21T12:00",
+        "2026-12-21T13:00"
        ],
        "temp_f": [
-        30.0,
         31.0,
         30.0,
         29.0,
@@ -6193,10 +6192,10 @@
         29.0,
         29.0,
         30.0,
+        30.0,
         30.0
        ],
        "liquid_in": [
-        0.0,
         0.0,
         0.0,
         0.0,
@@ -6315,6 +6314,7 @@
         0.015,
         0.015,
         0.003,
+        0.003,
         0.003
        ],
        "snow_in": [
@@ -6429,13 +6429,13 @@
         0.0,
         0.0,
         0.0,
-        0.0,
         0.2,
         0.2,
         0.2,
         0.2,
         0.2,
         0.2,
+        0.05,
         0.05,
         0.05
        ]
@@ -9112,7 +9112,6 @@
       "updated": "2026-12-16T18:31:23+00:00",
       "hourly": {
        "time": [
-        "2026-12-16T13:00",
         "2026-12-16T14:00",
         "2026-12-16T15:00",
         "2026-12-16T16:00",
@@ -9231,10 +9230,10 @@
         "2026-12-21T09:00",
         "2026-12-21T10:00",
         "2026-12-21T11:00",
-        "2026-12-21T12:00"
+        "2026-12-21T12:00",
+        "2026-12-21T13:00"
        ],
        "temp_f": [
-        19.0,
         19.0,
         20.0,
         17.0,
@@ -9353,10 +9352,10 @@
         19.0,
         19.0,
         19.0,
-        19.0
+        19.0,
+        18.0
        ],
        "liquid_in": [
-        0.0,
         0.0,
         0.0,
         0.0,
@@ -9475,6 +9474,7 @@
         0.033,
         0.033,
         0.008,
+        0.008,
         0.008
        ],
        "snow_in": [
@@ -9577,7 +9577,6 @@
         0.0,
         0.0,
         0.0,
-        0.0,
         0.017,
         0.017,
         0.017,
@@ -9596,6 +9595,7 @@
         0.533,
         0.533,
         0.533,
+        0.133,
         0.133,
         0.133
        ]
@@ -12272,7 +12272,6 @@
       "updated": "2026-12-16T18:31:23+00:00",
       "hourly": {
        "time": [
-        "2026-12-16T13:00",
         "2026-12-16T14:00",
         "2026-12-16T15:00",
         "2026-12-16T16:00",
@@ -12391,10 +12390,10 @@
         "2026-12-21T09:00",
         "2026-12-21T10:00",
         "2026-12-21T11:00",
-        "2026-12-21T12:00"
+        "2026-12-21T12:00",
+        "2026-12-21T13:00"
        ],
        "temp_f": [
-        21.0,
         23.0,
         21.0,
         20.0,
@@ -12513,10 +12512,10 @@
         19.0,
         19.0,
         20.0,
-        20.0
+        20.0,
+        21.0
        ],
        "liquid_in": [
-        0.0,
         0.0,
         0.0,
         0.0,
@@ -12635,10 +12634,10 @@
         0.037,
         0.037,
         0.008,
+        0.008,
         0.008
        ],
        "snow_in": [
-        0.0,
         0.0,
         0.0,
         0.0,
@@ -12757,6 +12756,7 @@
         0.6,
         0.6,
         0.133,
+        0.133,
         0.133
        ]
       },
@@ -12813,7 +12813,7 @@
      "location": "Tony Grove",
      "url": "https://wcc.sc.egov.usda.gov/reportGenerator/view_csv/customSingleStationReport/daily/start_of_period/823:UT:SNTL%7Cid=%22%22%7Cname/-10,0/SNWD::value,WTEQ::value",
      "reported_name": "Tony Grove Lake",
-     "fetched_at": "2026-12-16T14:01-07:00",
+     "fetched_at": "2026-12-16T14:24-07:00",
      "latest_date": "2026-12-16",
      "days": {
       "2026-12-06": {
@@ -12868,7 +12868,7 @@
      "location": "Beaver Mountain",
      "url": "https://wcc.sc.egov.usda.gov/reportGenerator/view_csv/customSingleStationReport/daily/start_of_period/1098:UT:SNTL%7Cid=%22%22%7Cname/-10,0/SNWD::value,WTEQ::value",
      "reported_name": "Usu Doc Daniel",
-     "fetched_at": "2026-12-16T14:01-07:00",
+     "fetched_at": "2026-12-16T14:24-07:00",
      "latest_date": "2026-12-16",
      "days": {
       "2026-12-06": {
@@ -12923,7 +12923,7 @@
      "location": null,
      "url": "https://wcc.sc.egov.usda.gov/reportGenerator/view_csv/customSingleStationReport/daily/start_of_period/1114:UT:SNTL%7Cid=%22%22%7Cname/-10,0/SNWD::value,WTEQ::value",
      "reported_name": "Garden City Summit",
-     "fetched_at": "2026-12-16T14:01-07:00",
+     "fetched_at": "2026-12-16T14:24-07:00",
      "latest_date": "2026-12-16",
      "days": {
       "2026-12-06": {
@@ -12980,7 +12980,7 @@
      "location": "Logan",
      "url": "https://data.rcc-acis.org/StnData?sid=USC00425186&sdate=2026-12-02&edate=2026-12-16&elems=snow,snwd,pcpn&output=csv",
      "reported_name": "LOGAN UTAH ST U",
-     "fetched_at": "2026-12-16T14:01-07:00",
+     "fetched_at": "2026-12-16T14:24-07:00",
      "latest_snow_date": "2026-12-15",
      "days": {
       "2026-12-02": {
