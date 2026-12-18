@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T11:12-07:00",
+ "generated_at": "2026-12-18T11:14-07:00",
  "timezone": "America/Denver",
  "home": {
   "name": "Logan",
@@ -3301,8 +3301,8 @@
   "UAC detail (optional): HTTPError: HTTP Error 401: Unauthorized"
  ],
  "scorecard": {
-  "generated_at": "2026-12-18T11:12-07:00",
-  "generated_utc": "2026-12-18T18:12Z",
+  "generated_at": "2026-12-18T11:14-07:00",
+  "generated_utc": "2026-12-18T18:14Z",
   "timezone": "America/Denver",
   "dates": [
    "2026-12-18",
@@ -12814,7 +12814,59 @@
   "observed": {
    "snotel": {
     "823": {
-     "error": "RuntimeError: HTTP 500"
+     "station": "823:UT:SNTL",
+     "name": "Tony Grove Lake",
+     "location": "Tony Grove",
+     "url": "https://wcc.sc.egov.usda.gov/reportGenerator/view_csv/customSingleStationReport/daily/start_of_period/823:UT:SNTL%7Cid=%22%22%7Cname/-10,0/SNWD::value,WTEQ::value",
+     "reported_name": "Tony Grove Lake",
+     "fetched_at": "2026-12-18T11:14-07:00",
+     "latest_date": "2026-12-18",
+     "days": {
+      "2026-12-08": {
+       "depth_in": 25.0,
+       "swe_in": 5.2
+      },
+      "2026-12-09": {
+       "depth_in": 25.0,
+       "swe_in": 5.2
+      },
+      "2026-12-10": {
+       "depth_in": 24.0,
+       "swe_in": 5.2
+      },
+      "2026-12-11": {
+       "depth_in": 23.0,
+       "swe_in": 5.2
+      },
+      "2026-12-12": {
+       "depth_in": 34.0,
+       "swe_in": 6.0
+      },
+      "2026-12-13": {
+       "depth_in": 37.0,
+       "swe_in": 6.6
+      },
+      "2026-12-14": {
+       "depth_in": 38.0,
+       "swe_in": 6.9
+      },
+      "2026-12-15": {
+       "depth_in": 36.0,
+       "swe_in": 6.9
+      },
+      "2026-12-16": {
+       "depth_in": 40.0,
+       "swe_in": 7.6
+      },
+      "2026-12-17": {
+       "depth_in": 37.0,
+       "swe_in": 7.6
+      },
+      "2026-12-18": {
+       "depth_in": 34.0,
+       "swe_in": 7.6
+      }
+     }
     },
     "1098": {
      "station": "1098:UT:SNTL",
@@ -12822,7 +12874,7 @@
      "location": "Beaver Mountain",
      "url": "https://wcc.sc.egov.usda.gov/reportGenerator/view_csv/customSingleStationReport/daily/start_of_period/1098:UT:SNTL%7Cid=%22%22%7Cname/-10,0/SNWD::value,WTEQ::value",
      "reported_name": "Usu Doc Daniel",
-     "fetched_at": "2026-12-18T11:13-07:00",
+     "fetched_at": "2026-12-18T11:14-07:00",
      "latest_date": "2026-12-18",
      "days": {
       "2026-12-08": {
@@ -12877,7 +12929,7 @@
      "location": null,
      "url": "https://wcc.sc.egov.usda.gov/reportGenerator/view_csv/customSingleStationReport/daily/start_of_period/1114:UT:SNTL%7Cid=%22%22%7Cname/-10,0/SNWD::value,WTEQ::value",
      "reported_name": "Garden City Summit",
-     "fetched_at": "2026-12-18T11:13-07:00",
+     "fetched_at": "2026-12-18T11:14-07:00",
      "latest_date": "2026-12-18",
      "days": {
       "2026-12-08": {
@@ -12934,7 +12986,7 @@
      "location": "Logan",
      "url": "https://data.rcc-acis.org/StnData?sid=USC00425186&sdate=2026-12-04&edate=2026-12-18&elems=snow,snwd,pcpn&output=csv",
      "reported_name": "LOGAN UTAH ST U",
-     "fetched_at": "2026-12-18T11:13-07:00",
+     "fetched_at": "2026-12-18T11:14-07:00",
      "latest_snow_date": "2026-12-16",
      "days": {
       "2026-12-04": {
@@ -13042,8 +13094,6 @@
    "observed.acis: the cooperative observer's daily snowfall, snow depth and precipitation, inches, by station id. raw keeps ACIS's own values: M is missing (null here), T is a trace (0 here), S and a number ending in A are parts of a multi-day total (null here).",
    "Each observed station carries fetched_at. A station that could not be read has error and no days."
   ],
-  "errors": [
-   "SNOTEL 823: RuntimeError: HTTP 500"
-  ]
+  "errors": []
  }
 }
