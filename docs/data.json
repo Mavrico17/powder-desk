@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T11:23-07:00",
+ "generated_at": "2026-12-18T11:54-07:00",
  "timezone": "America/Denver",
  "home": {
   "name": "Logan",
@@ -8,10 +8,10 @@
     "date": "2026-12-18",
     "name": "Today",
     "hi": 37,
-    "short": "Partly Sunny",
-    "detailed": "Partly sunny. High near 37, with temperatures falling to around 35 in the afternoon. South southeast wind around 3 mph.",
-    "pop": 4,
-    "lo": 29,
+    "short": "Mostly Sunny",
+    "detailed": "Mostly sunny. High near 37, with temperatures falling to around 35 in the afternoon. South southwest wind around 2 mph.",
+    "pop": 1,
+    "lo": 30,
     "night_short": "Mostly Cloudy",
     "pop_night": 4
    },
@@ -19,67 +19,67 @@
     "date": "2026-12-19",
     "name": "Saturday",
     "hi": 43,
-    "short": "Mostly Sunny",
-    "detailed": "Mostly sunny. High near 43, with temperatures falling to around 40 in the afternoon. South wind around 3 mph.",
-    "pop": 0,
-    "lo": 33,
+    "short": "Partly Sunny",
+    "detailed": "Partly sunny. High near 43, with temperatures falling to around 40 in the afternoon. South southeast wind around 5 mph.",
+    "pop": 4,
+    "lo": 34,
     "night_short": "Mostly Cloudy",
     "pop_night": 0
    },
    {
     "date": "2026-12-20",
     "name": "Sunday",
-    "hi": 49,
+    "hi": 50,
     "short": "Mostly Cloudy",
-    "detailed": "Mostly cloudy, with a high near 49. South southeast wind 1 to 5 mph.",
+    "detailed": "Mostly cloudy, with a high near 50. South southeast wind 1 to 5 mph.",
     "pop": 0,
-    "lo": 30,
-    "night_short": "Chance Light Rain then Rain And Snow",
-    "pop_night": 91
+    "lo": 29,
+    "night_short": "Rain And Snow",
+    "pop_night": 89
    },
    {
     "date": "2026-12-21",
     "name": "Monday",
     "hi": 36,
     "short": "Rain And Snow",
-    "detailed": "Rain and snow. Mostly cloudy, with a high near 36. New snow accumulation of 1 to 2 inches possible.",
-    "pop": 91,
+    "detailed": "Rain and snow. Mostly cloudy, with a high near 36. New snow accumulation of 1 to 3 inches possible.",
+    "pop": 89,
     "lo": 18,
-    "night_short": "Chance Light Snow",
-    "pop_night": 41
+    "night_short": "Light Snow Likely",
+    "pop_night": 56
    },
    {
     "date": "2026-12-22",
     "name": "Tuesday",
-    "hi": 22,
-    "short": "Chance Light Snow",
-    "detailed": "A chance of snow. Partly sunny, with a high near 22. New snow accumulation of less than one inch possible.",
-    "pop": 45,
+    "hi": 25,
+    "short": "Light Snow Likely",
+    "detailed": "Snow likely. Mostly cloudy, with a high near 25. New snow accumulation of less than one inch possible.",
+    "pop": 56,
     "lo": 10,
-    "night_short": "Slight Chance Light Snow",
+    "night_short": "Slight Chance Light Snow then Mostly Cloudy",
     "pop_night": 17
    },
    {
     "date": "2026-12-23",
     "name": "Wednesday",
-    "hi": 21,
+    "hi": 22,
     "short": "Mostly Sunny",
-    "detailed": "Mostly sunny, with a high near 21.",
-    "pop": 9,
+    "detailed": "Mostly sunny, with a high near 22.",
+    "pop": 5,
     "lo": 13,
     "night_short": "Partly Cloudy",
-    "pop_night": 11
+    "pop_night": 7
    },
    {
     "date": "2026-12-24",
     "name": "Thursday",
-    "hi": 27,
-    "short": "Partly Sunny then Slight Chance Light Snow",
-    "detailed": "A slight chance of snow after 5pm. Partly sunny, with a high near 27.",
-    "pop": 15,
-    "lo": 20,
+    "hi": 29,
+    "short": "Partly Sunny",
+    "detailed": "Partly sunny, with a high near 29.",
+    "pop": 14,
+    "lo": 21,
     "night_short": "Chance Light Snow",
-    "pop_night": 32
+    "pop_night": 34
    }
   ]
  },
@@ -270,13 +270,13 @@
      "2026-12-18": 0,
      "2026-12-19": 0,
      "2026-12-20": 0.1,
-     "2026-12-21": 5.1,
-     "2026-12-22": 1.4,
+     "2026-12-21": 8.1,
+     "2026-12-22": 2.0,
      "2026-12-23": 0,
-     "2026-12-24": 0.0
+     "2026-12-24": 0.4
     },
-    "h72": 4.1,
-    "d7": 6.5,
+    "h72": 6.7,
+    "d7": 10.5,
     "days_covered": 4
    }
   },
@@ -294,10 +294,10 @@
      "date": "2026-12-18",
      "median": 0.0,
      "min": 0.0,
-     "max": 0.2,
+     "max": 0.0,
      "n": 5,
      "models": {
-      "gfs_seamless": 0.2,
+      "gfs_seamless": 0.0,
       "ncep_nbm_conus": 0.0,
       "ecmwf_ifs025": 0.0,
       "icon_seamless": 0.0,
@@ -417,8 +417,8 @@
    },
    "by_model": {
     "gfs_seamless": {
-     "h72": 3.8,
-     "d7": 8.5
+     "h72": 3.7,
+     "d7": 8.3
     },
     "ncep_nbm_conus": {
      "h72": 6.8,
@@ -457,13 +457,13 @@
      "2026-12-18": 0,
      "2026-12-19": 0,
      "2026-12-20": 0.1,
-     "2026-12-21": 6.3,
+     "2026-12-21": 8.0,
      "2026-12-22": 2.5,
-     "2026-12-23": 0.3,
-     "2026-12-24": 0.2
+     "2026-12-23": 0.2,
+     "2026-12-24": 0.1
     },
-    "h72": 4.9,
-    "d7": 9.4,
+    "h72": 6.6,
+    "d7": 10.8,
     "days_covered": 5
    }
   },
@@ -644,14 +644,14 @@
      "2026-12-18": 0,
      "2026-12-19": 0,
      "2026-12-20": 0.1,
-     "2026-12-21": 6.1,
-     "2026-12-22": 1.9,
-     "2026-12-23": 0,
-     "2026-12-24": 0.2
+     "2026-12-21": 8.8,
+     "2026-12-22": 2.1,
+     "2026-12-23": 0.2,
+     "2026-12-24": 0.5
     },
-    "h72": 5.5,
-    "d7": 8.4,
-    "days_covered": 4
+    "h72": 7.4,
+    "d7": 11.6,
+    "days_covered": 5
    }
   },
   {
@@ -1874,7 +1874,7 @@
       "icon_seamless": 0.0,
       "gem_seamless": 0.0
      },
-     "hi": 33,
+     "hi": 32,
      "lo": 13
     },
     {
@@ -2237,7 +2237,7 @@
       "gem_seamless": 0.0
      },
      "hi": 38,
-     "lo": 26
+     "lo": 27
     },
     {
      "date": "2026-12-20",
@@ -2892,7 +2892,7 @@
      "max": 1.6,
      "n": 5,
      "models": {
-      "gfs_seamless": 1.1,
+      "gfs_seamless": 0.7,
       "ncep_nbm_conus": 1.6,
       "ecmwf_ifs025": 0.2,
       "icon_seamless": 0.0,
@@ -2903,19 +2903,19 @@
     },
     {
      "date": "2026-12-19",
-     "median": 3.2,
+     "median": 2.6,
      "min": 1.0,
      "max": 7.7,
      "n": 5,
      "models": {
-      "gfs_seamless": 3.2,
+      "gfs_seamless": 2.6,
       "ncep_nbm_conus": 7.7,
       "ecmwf_ifs025": 1.0,
       "icon_seamless": 1.5,
       "gem_seamless": 5.4
      },
      "hi": 29,
-     "lo": 24
+     "lo": 25
     },
     {
      "date": "2026-12-20",
@@ -2999,21 +2999,21 @@
     }
    ],
    "h72": {
-    "median": 6.8,
+    "median": 5.8,
     "min": 3.5,
     "max": 16.8,
     "n": 5
    },
    "d7": {
-    "median": 11.6,
+    "median": 11.3,
     "min": 10.1,
     "max": 24.7,
     "n": 5
    },
    "by_model": {
     "gfs_seamless": {
-     "h72": 6.8,
-     "d7": 12.3
+     "h72": 5.8,
+     "d7": 11.3
     },
     "ncep_nbm_conus": {
      "h72": 16.8,
@@ -3062,16 +3062,16 @@
      "date": "2026-12-18",
      "median": 0.4,
      "min": 0.0,
-     "max": 1.7,
+     "max": 1.6,
      "n": 5,
      "models": {
-      "gfs_seamless": 1.7,
+      "gfs_seamless": 0.9,
       "ncep_nbm_conus": 1.6,
       "ecmwf_ifs025": 0.3,
       "icon_seamless": 0.0,
       "gem_seamless": 0.4
      },
-     "hi": 26,
+     "hi": 27,
      "lo": 11
     },
     {
@@ -3081,7 +3081,7 @@
      "max": 9.0,
      "n": 5,
      "models": {
-      "gfs_seamless": 6.0,
+      "gfs_seamless": 6.8,
       "ncep_nbm_conus": 9.0,
       "ecmwf_ifs025": 1.4,
       "icon_seamless": 4.3,
@@ -3240,19 +3240,19 @@
  "nws_alerts": [],
  "discussion": {
   "office": "SLC",
-  "issued": "2026-12-18T12:02:00+00:00",
-  "key_messages": "- Temperatures warm gradually through the weekend with forecast highs into the 50s by Sunday, assuming inversion conditions remain limited. - A cold winter storm arrives on Monday bringing a band of snow along the cold front Monday morning through the afternoon for most of Utah, aside from lower desert elevations. - Post-frontal snow remains uncertain, but highest chances currently south and east of the Great Salt Lake. - Dangerous cold that we have not seen in a couple of years settles into the area with a reinforcing cold air mass possible by the middle of next week with wind chills as low at -30F in the mountains.",
+  "issued": "2026-12-18T18:34:00+00:00",
+  "key_messages": "*Dangerously cold temperatures that we have not seen in a couple of years will arrive behind the strong cold front ushered in by Monday's storm, with wind chills as low as -30F in the mountains. Temperatures look to warm rapidly by Thursday afternoon. *A winter storm on Monday will bring a band of snow along a well- organized cold front beginning early morning and last through late afternoon, affecting the majority of the forecast area aside from the lower desert elevations and far southern Utah. *Post-frontal snow, lingering through Tuesday afternoon, remains uncertain with highest chances currently south and east of the Great Salt Lake with the potential development of lake effect bands.",
   "synopsis": null,
   "short_term": null,
   "long_term": null,
-  "discussion": "A predominantly zonal flow extending across the Pacific Northwest and northern Great Basin will overspread the forecast area over the next couple of days. The resultant gradual warming trend will allow daytime temperatures to climb a few degrees above normal Friday, with additional warming continuing into Saturday. This flow will begin to buckle Sunday in response to an amplifying trough off the Pacific Northwest coast, which will result in a mild southwesterly flow across the Great Basin. This will boost daytime temperatures into the 50s across most western valleys, and low 60s in the low deserts of southwest Utah, roughly 15F above normal. Confidence remains very high in a transition to a much colder pattern early next week, as the aforementioned upstream trough deepens across the Interior West. The initial cold front will sweep through northern Utah Monday morning, then cross central and southern Utah Monday afternoon. A band of snow will accompany the trailing baroclinic zone, likely impacting the Monday morning commute across northern Utah. 1-3\" of snow looks likely with this band across most western valleys including the Wasatch Front, with higher totals on the benches. The coldest air of the season thus far will follow this front, with 700mb temperatures forecast to approach -20C by Tuesday night. This will keep daytime temperatures confined to the 20s both Tuesday and Wednesday across all but the low deserts of southern Utah. Overnight lows Tuesday night will likely fall into the teens, and depending on snow cover and cloud cover, could reach the single digits along portions of the Wasatch Front, but more likely in outlying areas such as the Cache Valley. While confidence is very high in the cold temperatures, confidence is lower regarding snowfall potential later Monday through Tuesday as the upper trough settles over the region. Snow potential in the post-frontal environment later Monday through Tuesday will be driven by the evolution of the upper trough and embedded shortwave features, as well as the potential for lake enhancement downwind of the Great Salt Lake and other un-frozen bodies of water, and it won't take much to squeeze very low- density snowfall out of a very cold airmass.",
+  "discussion": "Expecting generally quiescent conditions over the next few days under zonal flow aloft and gradually warming upper level temperatures. As zonal flow turns southwest on Saturday ahead of an amplifying upstream trough, surface temperatures will begin to edge above normal into the weekend. Temperatures are expected to peak well above average (+10-15F) Sunday, climbing into the mid 50s along the Wasatch Front and low 60s in far southern Utah. A transition to a much colder pattern will occur early next week, as the aforementioned upstream trough deepens across the Interior West and shifts eastward. One element to watch in the prefrontal environment will be the strengthening 700 mb flow across much of the western half of the state late Sunday into early Monday. Winds approaching 70 kts aloft in some ensemble representations could translate into strong wind gusts approaching or exceeding advisory criteria at the surface if the boundary layer remains well mixed and unable to decouple overnight. Wind gusts along I-80 in the West Desert and portions of the Tooele and Rush valleys could approach or exceed 55 mph at times late Sunday overnight into Monday morning, if the surface stays well-mixed. The initial cold front will sweep through northern Utah Monday morning, then cross central and southern Utah Monday afternoon. A band of snow will accompany the trailing baroclinic zone, likely impacting the Monday morning commute across northern Utah. With the front becoming increasingly well-organized in recent model runs, confidence is increasing in a brief period of moderate to heavy snowfall followed by much lighter snowfall and more terrain- constrained precipitation late Monday into Tuesday. Amounts of 1-3\" cover most likely scenarios with this band across the western valleys, including the Wasatch Front, with higher totals on the benches and orographically favored areas. The coldest air of the season thus far will follow this front, with 700mb temperatures forecast to approach -20C by Tuesday night and little to no uncertainty/spread in the ensembles. This will keep daytime temperatures confined to the 20s area-wide both Tuesday and Wednesday across all but the low deserts of southern Utah. Overnight lows Tuesday night will likely fall into the teens, and depending on snow cover and cloud cover, could reach the single digits along portions of the Wasatch Front, but more likely in outlying areas such as the Cache Valley. In the post-frontal environment, confidence is lower regarding snowfall potential later Monday through Tuesday as the upper level trough axis settles in over the region. The potential for follow-on snowfall will be driven by the evolution of the upper level trough and embedded shortwave features, as well as the potential for lake enhancement downwind of the Great Salt Lake and other open bodies of water, and given the temperature differentials, it won't take much to squeeze some amount of very low-density snowfall out of the very cold airmass. Looking late into next week, ridging quickly builds in overhead, and 700 mb temps surge back to -7C to -3C by late Thursday, with surface temperatures quickly rebounding in kind.",
   "headings": [
-   "KEY MESSAGES, ISSUED 948 PM MST THU DEC 17 2026",
-   "DISCUSSION, ISSUED 948 PM MST THU DEC 17 2026",
+   "KEY MESSAGES",
+   "DISCUSSION",
    "AVIATION",
    "SLC WATCHES/WARNINGS/ADVISORIES"
   ],
-  "text": "000\nFXUS65 KSLC 181202\nAFDSLC\n\nArea Forecast Discussion\nNational Weather Service Salt Lake City UT\n502 AM MST Fri Dec 18 2026\n\n.KEY MESSAGES, Issued 948 PM MST Thu Dec 17 2026...\n\n\n- Temperatures warm gradually through the weekend with forecast\n  highs into the 50s by Sunday, assuming inversion conditions\n  remain limited.\n\n- A cold winter storm arrives on Monday bringing a band of snow\n  along the cold front Monday morning through the afternoon for\n  most of Utah, aside from lower desert elevations. \n\n- Post-frontal snow remains uncertain, but highest chances \n  currently south and east of the Great Salt Lake.\n\n- Dangerous cold that we have not seen in a couple of years\n  settles into the area with a reinforcing cold air mass possible\n  by the middle of next week with wind chills as low at -30F in\n  the mountains.\n\n&&\n\n.DISCUSSION, Issued 948 PM MST Thu Dec 17 2026...\nA predominantly zonal flow extending across the\nPacific Northwest and northern Great Basin will overspread the\nforecast area over the next couple of days. The resultant gradual\nwarming trend will allow daytime temperatures to climb a few\ndegrees above normal Friday, with additional warming continuing\ninto Saturday. This flow will begin to buckle Sunday in response \nto an amplifying trough off the Pacific Northwest coast, which \nwill result in a mild southwesterly flow across the Great Basin. \nThis will boost daytime temperatures into the 50s across most \nwestern valleys, and low 60s in the low deserts of southwest\nUtah, roughly 15F above normal.\n\nConfidence remains very high in a transition to a much colder\npattern early next week, as the aforementioned upstream trough \ndeepens across the Interior West. The initial cold front will \nsweep through northern Utah Monday morning, then cross central \nand southern Utah Monday afternoon. A band of snow will accompany\nthe trailing baroclinic zone, likely impacting the Monday morning\ncommute across northern Utah. 1-3\" of snow looks likely with this\nband across most western valleys including the Wasatch Front, \nwith higher totals on the benches. \n\nThe coldest air of the season thus far will follow this front,\nwith 700mb temperatures forecast to approach -20C by Tuesday\nnight. This will keep daytime temperatures confined to the 20s\nboth Tuesday and Wednesday across all but the low deserts of \nsouthern Utah. Overnight lows Tuesday night will likely fall into \nthe teens, and depending on snow cover and cloud cover, could \nreach the single digits along portions of the Wasatch Front, but \nmore likely in outlying areas such as the Cache Valley. \n\nWhile confidence is very high in the cold temperatures, confidence\nis lower regarding snowfall potential later Monday through Tuesday\nas the upper trough settles over the region. Snow potential in \nthe post-frontal environment later Monday through Tuesday will be \ndriven by the evolution of the upper trough and embedded shortwave\nfeatures, as well as the potential for lake enhancement downwind \nof the Great Salt Lake and other un-frozen bodies of water, and it\nwon't take much to squeeze very low- density snowfall out of a \nvery cold airmass.\n\n\n\n&&\n\n.AVIATION...\nKSLC...VFR conditions with southerly winds and mid and high \nclouds will prevail through the valid TAF period.\n\nREST OF UTAH AND SOUTHWEST WYOMING...VFR conditions with light, \nterrain-driven winds will prevail at all TAF sites through the \nperiod. SCT-BKN mid and high clouds can be expected across northern \nUtah terminals.\n\n&&\n\n.SLC WATCHES/WARNINGS/ADVISORIES...\nUT...None.\nWY...None.\n&&\n\n$$\n\nPUBLIC...\nAVIATION...Cheng\n\nFor more information from NOAA's National Weather Service visit...\nhttp://weather.gov/saltlakecity",
+  "text": "000\nFXUS65 KSLC 181834\nAFDSLC\n\nArea Forecast Discussion\nNational Weather Service Salt Lake City UT\n1133 AM MST Fri Dec 18 2026\n\n.KEY MESSAGES...\n\n*Dangerously cold temperatures that we have not seen in a couple\n of years will arrive behind the strong cold front ushered in by\n Monday's storm, with wind chills as low as -30F in the mountains.\n Temperatures look to warm rapidly by Thursday afternoon.\n\n*A winter storm on Monday will bring a band of snow along a well-\n organized cold front beginning early morning and last through\n late afternoon, affecting the majority of the forecast area aside\n from the lower desert elevations and far southern Utah.\n\n*Post-frontal snow, lingering through Tuesday afternoon, remains\n uncertain with highest chances currently south and east of the\n Great Salt Lake with the potential development of lake effect\n bands.\n\n&&\n\n.DISCUSSION...Expecting generally quiescent conditions \nover the next few days under zonal flow aloft and gradually warming \nupper level temperatures. As zonal flow turns southwest on Saturday \nahead of an amplifying upstream trough, surface temperatures will \nbegin to edge above normal into the weekend. Temperatures are \nexpected to peak well above average (+10-15F) Sunday, climbing into \nthe mid 50s along the Wasatch Front and low 60s in far southern Utah.\n\nA transition to a much colder pattern will occur early next week, as \nthe aforementioned upstream trough deepens across the Interior West \nand shifts eastward. One element to watch in the prefrontal \nenvironment will be the strengthening 700 mb flow across much of the \nwestern half of the state late Sunday into early Monday. Winds \napproaching 70 kts aloft in some ensemble representations could \ntranslate into strong wind gusts approaching or exceeding advisory \ncriteria at the surface if the boundary layer remains well mixed and \nunable to decouple overnight. Wind gusts along I-80 in the West \nDesert and portions of the Tooele and Rush valleys could approach or \nexceed 55 mph at times late Sunday overnight into Monday morning, if \nthe surface stays well-mixed.\n\nThe initial cold front will sweep through northern Utah Monday \nmorning, then cross central and southern Utah Monday afternoon. A \nband of snow will accompany the trailing baroclinic zone, likely \nimpacting the Monday morning commute across northern Utah. With the \nfront becoming increasingly well-organized in recent model runs, \nconfidence is increasing in a brief period of moderate to heavy \nsnowfall followed by much lighter snowfall and more terrain-\nconstrained precipitation late Monday into Tuesday. Amounts of 1-3\" \ncover most likely scenarios with this band across the western \nvalleys, including the Wasatch Front, with higher totals on the \nbenches and orographically favored areas.\n\nThe coldest air of the season thus far will follow this front, with \n700mb temperatures forecast to approach -20C by Tuesday night and \nlittle to no uncertainty/spread in the ensembles. This will keep \ndaytime temperatures confined to the 20s area-wide both Tuesday and \nWednesday across all but the low deserts of southern Utah. Overnight \nlows Tuesday night will likely fall into the teens, and depending on \nsnow cover and cloud cover, could reach the single digits along \nportions of the Wasatch Front, but more likely in outlying areas \nsuch as the Cache Valley.\n\nIn the post-frontal environment, confidence is lower regarding \nsnowfall potential later Monday through Tuesday as the upper level \ntrough axis settles in over the region. The potential for follow-on \nsnowfall will be driven by the evolution of the upper level trough \nand embedded shortwave features, as well as the potential for lake \nenhancement downwind of the Great Salt Lake and other open bodies of \nwater, and given the temperature differentials, it won't take much \nto squeeze some amount of very low-density snowfall out of the very \ncold airmass.\n\nLooking late into next week, ridging quickly builds in overhead, and \n700 mb temps surge back to -7C to -3C by late Thursday, with surface \ntemperatures quickly rebounding in kind.\n\n&&\n\n.AVIATION...KSLC...Light southerly winds will prevail through the\nvalid TAF period, becoming light and variable at times. VFR \nconditions will prevail with SCT-BKN mid-level clouds.\n\nREST OF UTAH AND SOUTHWEST WYOMING...Light, terrain-driven winds \nwill prevail with VFR conditions. Expect SCT-BKN mid-level clouds \nacross primarily northern UT and southwest WY.\n\n&&\n\n.SLC WATCHES/WARNINGS/ADVISORIES...\nUT...None.\nWY...None.\n&&\n\n$$\n\nPUBLIC...Wessler\nAVIATION...Cunningham\n\nFor more information from NOAA's National Weather Service visit...\nhttp://weather.gov/saltlakecity",
   "url": "https://forecast.weather.gov/product.php?site=SLC&issuedby=SLC&product=AFD"
  },
  "posts": [
@@ -3274,7 +3274,7 @@
   }
  ],
  "take": null,
- "rules_take": "Beaver Mountain: the forecasts put 6\u201314 in. over the next 7 days (middle 9 in.), and they roughly agree. About 4 in. of that lands in the next 72 hours. The NWS forecasters have 6 in. for the week.",
+ "rules_take": "Beaver Mountain: the forecasts put 6\u201314 in. over the next 7 days (middle 9 in.), and they roughly agree. About 4 in. of that lands in the next 72 hours. The NWS forecasters have 10 in. for the week.",
  "alerts_active": [
   {
    "kind": "local",
@@ -3301,8 +3301,8 @@
   "UAC detail (optional): HTTPError: HTTP Error 401: Unauthorized"
  ],
  "scorecard": {
-  "generated_at": "2026-12-18T11:23-07:00",
-  "generated_utc": "2026-12-18T18:23Z",
+  "generated_at": "2026-12-18T11:54-07:00",
+  "generated_utc": "2026-12-18T18:54Z",
   "timezone": "America/Denver",
   "dates": [
    "2026-12-18",
@@ -3322,7 +3322,7 @@
    "2027-01-01"
   ],
   "model_ids": {
-   "GFS": "ncep_gfs_global",
+   "GFS": "gfs_global",
    "ECMWF": "ecmwf_ifs025",
    "ICON": "icon_seamless",
    "GEM": "gem_seamless",
@@ -3335,7 +3335,7 @@
     "lon": -111.8338,
     "models": {
      "GFS": {
-      "model_id": "ncep_gfs_global",
+      "model_id": "gfs_global",
       "grid_elevation_m": 1381.0,
       "snow_in": {
        "2026-12-18": 0.0,
@@ -5837,16 +5837,16 @@
     },
     "nws": {
      "text": {
-      "updated": "2026-12-18T06:31:27+00:00",
+      "updated": "2026-12-18T18:31:27+00:00",
       "elevation_m": 1398.1176,
       "periods": [
        {
         "name": "Today",
-        "start": "2026-12-18T07:00:00-07:00",
+        "start": "2026-12-18T11:00:00-07:00",
         "end": "2026-12-18T18:00:00-07:00",
         "daytime": true,
-        "short": "Partly Sunny",
-        "detailed": "Partly sunny. High near 37, with temperatures falling to around 35 in the afternoon. South southeast wind around 3 mph."
+        "short": "Mostly Sunny",
+        "detailed": "Mostly sunny. High near 37, with temperatures falling to around 35 in the afternoon. South southwest wind around 2 mph."
        },
        {
         "name": "Tonight",
@@ -5854,15 +5854,15 @@
         "end": "2026-12-19T06:00:00-07:00",
         "daytime": false,
         "short": "Mostly Cloudy",
-        "detailed": "Mostly cloudy. Low around 29, with temperatures rising to around 31 overnight. East southeast wind around 3 mph."
+        "detailed": "Mostly cloudy. Low around 30, with temperatures rising to around 32 overnight. South southeast wind around 3 mph."
        },
        {
         "name": "Saturday",
         "start": "2026-12-19T06:00:00-07:00",
         "end": "2026-12-19T18:00:00-07:00",
         "daytime": true,
-        "short": "Mostly Sunny",
-        "detailed": "Mostly sunny. High near 43, with temperatures falling to around 40 in the afternoon. South wind around 3 mph."
+        "short": "Partly Sunny",
+        "detailed": "Partly sunny. High near 43, with temperatures falling to around 40 in the afternoon. South southeast wind around 5 mph."
        },
        {
         "name": "Saturday Night",
@@ -5870,7 +5870,7 @@
         "end": "2026-12-20T06:00:00-07:00",
         "daytime": false,
         "short": "Mostly Cloudy",
-        "detailed": "Mostly cloudy, with a low around 33. Southeast wind around 5 mph."
+        "detailed": "Mostly cloudy, with a low around 34. Southeast wind around 5 mph."
        },
        {
         "name": "Sunday",
@@ -5878,15 +5878,15 @@
         "end": "2026-12-20T18:00:00-07:00",
         "daytime": true,
         "short": "Mostly Cloudy",
-        "detailed": "Mostly cloudy, with a high near 49. South southeast wind 1 to 5 mph."
+        "detailed": "Mostly cloudy, with a high near 50. South southeast wind 1 to 5 mph."
        },
        {
         "name": "Sunday Night",
         "start": "2026-12-20T18:00:00-07:00",
         "end": "2026-12-21T06:00:00-07:00",
         "daytime": false,
-        "short": "Chance Light Rain then Rain And Snow",
-        "detailed": "A chance of rain between 11pm and 2am, then rain and snow. Mostly cloudy, with a low around 30. Chance of precipitation is 90%. New snow accumulation of around one inch possible."
+        "short": "Rain And Snow",
+        "detailed": "Rain and snow after 11pm. Mostly cloudy, with a low around 29. Chance of precipitation is 90%. New snow accumulation of 1 to 2 inches possible."
        },
        {
         "name": "Monday",
@@ -5894,31 +5894,31 @@
         "end": "2026-12-21T18:00:00-07:00",
         "daytime": true,
         "short": "Rain And Snow",
-        "detailed": "Rain and snow. Mostly cloudy, with a high near 36. New snow accumulation of 1 to 2 inches possible."
+        "detailed": "Rain and snow. Mostly cloudy, with a high near 36. New snow accumulation of 1 to 3 inches possible."
        },
        {
         "name": "Monday Night",
         "start": "2026-12-21T18:00:00-07:00",
         "end": "2026-12-22T06:00:00-07:00",
         "daytime": false,
-        "short": "Chance Light Snow",
-        "detailed": "A chance of snow. Mostly cloudy, with a low around 18. New snow accumulation of around one inch possible."
+        "short": "Light Snow Likely",
+        "detailed": "Snow likely. Mostly cloudy, with a low around 18. New snow accumulation of less than one inch possible."
        },
        {
         "name": "Tuesday",
         "start": "2026-12-22T06:00:00-07:00",
         "end": "2026-12-22T18:00:00-07:00",
         "daytime": true,
-        "short": "Chance Light Snow",
-        "detailed": "A chance of snow. Partly sunny, with a high near 22. New snow accumulation of less than one inch possible."
+        "short": "Light Snow Likely",
+        "detailed": "Snow likely. Mostly cloudy, with a high near 25. New snow accumulation of less than one inch possible."
        },
        {
         "name": "Tuesday Night",
         "start": "2026-12-22T18:00:00-07:00",
         "end": "2026-12-23T06:00:00-07:00",
         "daytime": false,
-        "short": "Slight Chance Light Snow",
-        "detailed": "A slight chance of snow before 5am. Mostly cloudy, with a low around 10. New snow accumulation of less than half an inch possible."
+        "short": "Slight Chance Light Snow then Mostly Cloudy",
+        "detailed": "A slight chance of snow before 11pm. Mostly cloudy, with a low around 10."
        },
        {
         "name": "Wednesday",
@@ -5926,7 +5926,7 @@
         "end": "2026-12-23T18:00:00-07:00",
         "daytime": true,
         "short": "Mostly Sunny",
-        "detailed": "Mostly sunny, with a high near 21."
+        "detailed": "Mostly sunny, with a high near 22."
        },
        {
         "name": "Wednesday Night",
@@ -5941,8 +5941,8 @@
         "start": "2026-12-24T06:00:00-07:00",
         "end": "2026-12-24T18:00:00-07:00",
         "daytime": true,
-        "short": "Partly Sunny then Slight Chance Light Snow",
-        "detailed": "A slight chance of snow after 5pm. Partly sunny, with a high near 27."
+        "short": "Partly Sunny",
+        "detailed": "Partly sunny, with a high near 29."
        },
        {
         "name": "Thursday Night",
@@ -5950,7 +5950,7 @@
         "end": "2026-12-25T06:00:00-07:00",
         "daytime": false,
         "short": "Chance Light Snow",
-        "detailed": "A chance of snow. Mostly cloudy, with a low around 20. New snow accumulation of less than half an inch possible."
+        "detailed": "A chance of snow after 11pm. Mostly cloudy, with a low around 21. New snow accumulation of less than half an inch possible."
        }
       ]
      },
@@ -6495,7 +6495,7 @@
     "lon": -111.6296,
     "models": {
      "GFS": {
-      "model_id": "ncep_gfs_global",
+      "model_id": "gfs_global",
       "grid_elevation_m": 2586.0,
       "snow_in": {
        "2026-12-18": 0.0,
@@ -8997,16 +8997,16 @@
     },
     "nws": {
      "text": {
-      "updated": "2026-12-18T06:31:27+00:00",
+      "updated": "2026-12-18T18:31:27+00:00",
       "elevation_m": 2499.0552,
       "periods": [
        {
         "name": "Today",
-        "start": "2026-12-18T07:00:00-07:00",
+        "start": "2026-12-18T11:00:00-07:00",
         "end": "2026-12-18T18:00:00-07:00",
         "daytime": true,
         "short": "Mostly Sunny",
-        "detailed": "Mostly sunny. High near 28, with temperatures falling to around 24 in the afternoon. Wind chill values as low as 5. West wind 3 to 10 mph."
+        "detailed": "Mostly sunny. High near 28, with temperatures falling to around 24 in the afternoon. West wind around 12 mph."
        },
        {
         "name": "Tonight",
@@ -9014,15 +9014,15 @@
         "end": "2026-12-19T06:00:00-07:00",
         "daytime": false,
         "short": "Partly Cloudy",
-        "detailed": "Partly cloudy. Low around 21, with temperatures rising to around 24 overnight. West wind 9 to 13 mph."
+        "detailed": "Partly cloudy. Low around 22, with temperatures rising to around 24 overnight. Wind chill values as low as 10. West wind around 14 mph."
        },
        {
         "name": "Saturday",
         "start": "2026-12-19T06:00:00-07:00",
         "end": "2026-12-19T18:00:00-07:00",
         "daytime": true,
-        "short": "Sunny",
-        "detailed": "Sunny. High near 33, with temperatures falling to around 28 in the afternoon. West southwest wind 9 to 14 mph."
+        "short": "Mostly Sunny",
+        "detailed": "Mostly sunny. High near 33, with temperatures falling to around 28 in the afternoon. West southwest wind 12 to 22 mph, with gusts as high as 40 mph."
        },
        {
         "name": "Saturday Night",
@@ -9030,7 +9030,7 @@
         "end": "2026-12-20T06:00:00-07:00",
         "daytime": false,
         "short": "Partly Cloudy",
-        "detailed": "Partly cloudy, with a low around 26. Southwest wind 10 to 16 mph, with gusts as high as 32 mph."
+        "detailed": "Partly cloudy, with a low around 27. Southwest wind 13 to 23 mph, with gusts as high as 40 mph."
        },
        {
         "name": "Sunday",
@@ -9038,71 +9038,71 @@
         "end": "2026-12-20T18:00:00-07:00",
         "daytime": true,
         "short": "Partly Sunny",
-        "detailed": "Partly sunny, with a high near 39. Southwest wind around 12 mph."
+        "detailed": "Partly sunny, with a high near 39. South southwest wind 9 to 13 mph."
        },
        {
         "name": "Sunday Night",
         "start": "2026-12-20T18:00:00-07:00",
         "end": "2026-12-21T06:00:00-07:00",
         "daytime": false,
-        "short": "Snow",
-        "detailed": "Snow after 11pm. Mostly cloudy, with a low around 19. Chance of precipitation is 90%. New snow accumulation of 3 to 5 inches possible."
+        "short": "Heavy Snow",
+        "detailed": "Snow after 11pm. Mostly cloudy, with a low around 17. Chance of precipitation is 90%. New snow accumulation of 4 to 8 inches possible."
        },
        {
         "name": "Monday",
         "start": "2026-12-21T06:00:00-07:00",
         "end": "2026-12-21T18:00:00-07:00",
         "daytime": true,
-        "short": "Snow",
-        "detailed": "Snow. Mostly cloudy, with a high near 25. New snow accumulation of 3 to 7 inches possible."
+        "short": "Heavy Snow",
+        "detailed": "Snow. Mostly cloudy, with a high near 24. New snow accumulation of 5 to 9 inches possible."
        },
        {
         "name": "Monday Night",
         "start": "2026-12-21T18:00:00-07:00",
         "end": "2026-12-22T06:00:00-07:00",
         "daytime": false,
-        "short": "Chance Light Snow",
-        "detailed": "A chance of snow. Mostly cloudy, with a low around 4. New snow accumulation of 1 to 2 inches possible."
+        "short": "Light Snow Likely",
+        "detailed": "Snow likely. Mostly cloudy, with a low around 6. New snow accumulation of 1 to 2 inches possible."
        },
        {
         "name": "Tuesday",
         "start": "2026-12-22T06:00:00-07:00",
         "end": "2026-12-22T18:00:00-07:00",
         "daytime": true,
-        "short": "Chance Light Snow",
-        "detailed": "A chance of snow. Partly sunny, with a high near 10. New snow accumulation of 1 to 2 inches possible."
+        "short": "Light Snow Likely",
+        "detailed": "Snow likely. Partly sunny, with a high near 12. New snow accumulation of 1 to 3 inches possible."
        },
        {
         "name": "Tuesday Night",
         "start": "2026-12-22T18:00:00-07:00",
         "end": "2026-12-23T06:00:00-07:00",
         "daytime": false,
-        "short": "Slight Chance Light Snow",
-        "detailed": "A slight chance of snow before 5am. Partly cloudy, with a low around -2. New snow accumulation of less than one inch possible."
+        "short": "Slight Chance Light Snow then Partly Cloudy",
+        "detailed": "A slight chance of snow before 11pm. Partly cloudy, with a low around -2. New snow accumulation of less than half an inch possible."
        },
        {
         "name": "Wednesday",
         "start": "2026-12-23T06:00:00-07:00",
         "end": "2026-12-23T18:00:00-07:00",
         "daytime": true,
-        "short": "Mostly Sunny then Slight Chance Light Snow",
-        "detailed": "A slight chance of snow after 5pm. Mostly sunny, with a high near 9."
+        "short": "Slight Chance Light Snow",
+        "detailed": "A slight chance of snow between 11am and 5pm. Mostly sunny, with a high near 10. New snow accumulation of less than half an inch possible."
        },
        {
         "name": "Wednesday Night",
         "start": "2026-12-23T18:00:00-07:00",
         "end": "2026-12-24T06:00:00-07:00",
         "daytime": false,
-        "short": "Slight Chance Light Snow",
-        "detailed": "A slight chance of snow. Partly cloudy, with a low around 1."
+        "short": "Partly Cloudy",
+        "detailed": "Partly cloudy, with a low around 2."
        },
        {
         "name": "Thursday",
         "start": "2026-12-24T06:00:00-07:00",
         "end": "2026-12-24T18:00:00-07:00",
         "daytime": true,
-        "short": "Slight Chance Light Snow",
-        "detailed": "A slight chance of snow. Mostly sunny, with a high near 17. New snow accumulation of less than half an inch possible."
+        "short": "Mostly Sunny then Slight Chance Light Snow",
+        "detailed": "A slight chance of snow after 5pm. Mostly sunny, with a high near 18."
        },
        {
         "name": "Thursday Night",
@@ -9110,12 +9110,12 @@
         "end": "2026-12-25T06:00:00-07:00",
         "daytime": false,
         "short": "Chance Light Snow",
-        "detailed": "A chance of snow. Partly cloudy, with a low around 10. New snow accumulation of 1 to 2 inches possible."
+        "detailed": "A chance of snow. Mostly cloudy, with a low around 11. New snow accumulation of 1 to 3 inches possible."
        }
       ]
      },
      "grid": {
-      "updated": "2026-12-18T06:31:27+00:00",
+      "updated": "2026-12-18T18:31:27+00:00",
       "hourly": {
        "time": [
         "2026-12-18T11:00",
@@ -9240,32 +9240,32 @@
         "2026-12-23T10:00"
        ],
        "temp_f": [
+        24.0,
         25.0,
+        26.0,
         26.0,
         27.0,
-        28.0,
-        26.0,
-        26.0,
+        25.0,
         24.0,
         23.0,
-        23.0,
+        22.0,
         23.0,
         23.0,
         23.0,
         24.0,
         24.0,
-        24.0,
+        25.0,
         25.0,
         24.0,
         24.0,
         24.0,
-        22.0,
+        23.0,
         24.0,
         24.0,
         26.0,
         30.0,
         31.0,
-        32.0,
+        31.0,
         33.0,
         31.0,
         31.0,
@@ -9277,71 +9277,71 @@
         28.0,
         28.0,
         28.0,
-        28.0,
         29.0,
         29.0,
         29.0,
-        28.0,
-        28.0,
+        29.0,
+        29.0,
+        29.0,
         28.0,
         28.0,
         29.0,
         31.0,
-        35.0,
+        34.0,
         37.0,
         38.0,
+        39.0,
+        39.0,
         38.0,
-        38.0,
-        37.0,
+        36.0,
         35.0,
-        34.0,
-        34.0,
-        34.0,
-        34.0,
-        34.0,
+        35.0,
+        35.0,
+        35.0,
+        35.0,
         34.0,
         34.0,
         34.0,
         33.0,
         32.0,
         30.0,
-        28.0,
-        26.0,
-        24.0,
+        27.0,
+        25.0,
+        23.0,
         21.0,
         20.0,
-        21.0,
-        22.0,
-        23.0,
-        22.0,
         19.0,
+        18.0,
+        18.0,
+        18.0,
+        18.0,
         17.0,
-        15.0,
+        16.0,
+        14.0,
+        14.0,
         13.0,
-        12.0,
         11.0,
         10.0,
         9.0,
         8.0,
         8.0,
+        8.0,
         7.0,
-        6.0,
-        5.0,
-        5.0,
-        5.0,
-        6.0,
-        6.0,
-        6.0,
-        6.0,
-        6.0,
+        7.0,
+        7.0,
+        7.0,
+        7.0,
+        7.0,
+        7.0,
         7.0,
         8.0,
         9.0,
         10.0,
-        10.0,
+        11.0,
+        11.0,
+        11.0,
         10.0,
         9.0,
-        8.0,
         7.0,
         6.0,
         5.0,
@@ -9349,15 +9349,15 @@
         3.0,
         2.0,
         1.0,
-        0.0,
-        0.0,
-        0.0,
+        1.0,
         0.0,
         0.0,
         0.0,
         -1.0,
         -1.0,
-        -1.0,
+        -2.0,
+        -2.0,
+        -2.0,
         1.0,
         4.0
        ],
@@ -9422,60 +9422,60 @@
         0.0,
         0.0,
         0.0,
-        0.013,
-        0.013,
-        0.013,
-        0.013,
-        0.013,
-        0.013,
-        0.033,
-        0.033,
-        0.033,
-        0.033,
-        0.033,
-        0.033,
         0.007,
         0.007,
         0.007,
         0.007,
         0.007,
         0.007,
-        0.003,
-        0.003,
-        0.003,
-        0.003,
-        0.003,
-        0.003,
-        0.003,
-        0.003,
-        0.003,
-        0.003,
-        0.003,
-        0.003,
+        0.058,
+        0.058,
+        0.058,
+        0.058,
+        0.058,
+        0.058,
+        0.013,
+        0.013,
+        0.013,
+        0.013,
+        0.013,
+        0.013,
+        0.002,
+        0.002,
+        0.002,
+        0.002,
+        0.002,
+        0.002,
+        0.002,
+        0.002,
+        0.002,
+        0.002,
+        0.002,
+        0.002,
         0.008,
         0.008,
         0.008,
         0.008,
         0.008,
         0.008,
-        0.005,
-        0.005,
-        0.005,
-        0.005,
-        0.005,
-        0.005,
-        0.003,
-        0.003,
-        0.003,
-        0.003,
-        0.003,
-        0.003,
-        0.003,
-        0.003,
-        0.003,
-        0.003,
-        0.003,
-        0.003,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.002,
+        0.002,
+        0.002,
+        0.002,
+        0.002,
+        0.002,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
         0.0,
         0.0,
         0.0,
@@ -9544,60 +9544,60 @@
         0.0,
         0.0,
         0.0,
-        0.067,
-        0.067,
-        0.067,
-        0.067,
-        0.067,
-        0.067,
-        0.6,
-        0.6,
-        0.6,
-        0.6,
-        0.6,
-        0.6,
-        0.15,
-        0.15,
-        0.15,
-        0.15,
-        0.15,
-        0.15,
         0.05,
         0.05,
         0.05,
         0.05,
         0.05,
         0.05,
-        0.05,
-        0.05,
-        0.05,
-        0.05,
-        0.05,
-        0.05,
+        0.933,
+        0.933,
+        0.933,
+        0.933,
+        0.933,
+        0.933,
+        0.217,
+        0.217,
+        0.217,
+        0.217,
+        0.217,
+        0.217,
+        0.033,
+        0.033,
+        0.033,
+        0.033,
+        0.033,
+        0.033,
+        0.033,
+        0.033,
+        0.033,
+        0.033,
+        0.033,
+        0.033,
         0.133,
         0.133,
         0.133,
         0.133,
         0.133,
         0.133,
-        0.083,
-        0.083,
-        0.083,
-        0.083,
-        0.083,
-        0.083,
-        0.05,
-        0.05,
-        0.05,
-        0.05,
-        0.05,
-        0.05,
-        0.05,
-        0.05,
-        0.05,
-        0.05,
-        0.05,
-        0.05,
+        0.15,
+        0.15,
+        0.15,
+        0.15,
+        0.15,
+        0.15,
+        0.033,
+        0.033,
+        0.033,
+        0.033,
+        0.033,
+        0.033,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
         0.0,
         0.0,
         0.0,
@@ -9609,34 +9609,34 @@
       "snow_by_day": {
        "2026-12-18": {
         "in": 0.0,
-        "hours": 24
+        "hours": 19
        },
        "2026-12-19": {
         "in": 0.0,
         "hours": 24
        },
        "2026-12-20": {
-        "in": 0.07,
+        "in": 0.05,
         "hours": 24
        },
        "2026-12-21": {
-        "in": 5.18,
+        "in": 7.38,
         "hours": 24
        },
        "2026-12-22": {
-        "in": 1.9,
+        "in": 2.07,
         "hours": 24
        },
        "2026-12-23": {
-        "in": 0.25,
+        "in": 0.2,
         "hours": 24
        },
        "2026-12-24": {
-        "in": 0.25,
+        "in": 0.1,
         "hours": 24
        },
        "2026-12-25": {
-        "in": 1.75,
+        "in": 2.9,
         "hours": 17
        },
        "2026-12-26": null,
@@ -9655,7 +9655,7 @@
     "lon": -111.544,
     "models": {
      "GFS": {
-      "model_id": "ncep_gfs_global",
+      "model_id": "gfs_global",
       "grid_elevation_m": 2263.0,
       "snow_in": {
        "2026-12-18": 0.0,
@@ -12157,16 +12157,16 @@
     },
     "nws": {
      "text": {
-      "updated": "2026-12-18T06:31:27+00:00",
+      "updated": "2026-12-18T18:31:27+00:00",
       "elevation_m": 2314.956,
       "periods": [
        {
         "name": "Today",
-        "start": "2026-12-18T07:00:00-07:00",
+        "start": "2026-12-18T11:00:00-07:00",
         "end": "2026-12-18T18:00:00-07:00",
         "daytime": true,
-        "short": "Partly Sunny",
-        "detailed": "Partly sunny. High near 31, with temperatures falling to around 27 in the afternoon. West northwest wind 0 to 7 mph."
+        "short": "Mostly Sunny",
+        "detailed": "Mostly sunny. High near 31, with temperatures falling to around 27 in the afternoon. West wind around 7 mph."
        },
        {
         "name": "Tonight",
@@ -12174,15 +12174,15 @@
         "end": "2026-12-19T06:00:00-07:00",
         "daytime": false,
         "short": "Partly Cloudy",
-        "detailed": "Partly cloudy. Low around 21, with temperatures rising to around 25 overnight. West southwest wind 2 to 6 mph."
+        "detailed": "Partly cloudy. Low around 23, with temperatures rising to around 25 overnight. West wind around 6 mph."
        },
        {
         "name": "Saturday",
         "start": "2026-12-19T06:00:00-07:00",
         "end": "2026-12-19T18:00:00-07:00",
         "daytime": true,
-        "short": "Sunny",
-        "detailed": "Sunny. High near 36, with temperatures falling to around 32 in the afternoon. West southwest wind 3 to 10 mph."
+        "short": "Mostly Sunny",
+        "detailed": "Mostly sunny. High near 36, with temperatures falling to around 32 in the afternoon. West wind 5 to 16 mph, with gusts as high as 39 mph."
        },
        {
         "name": "Saturday Night",
@@ -12190,7 +12190,7 @@
         "end": "2026-12-20T06:00:00-07:00",
         "daytime": false,
         "short": "Partly Cloudy",
-        "detailed": "Partly cloudy, with a low around 27. Southwest wind 5 to 12 mph, with gusts as high as 31 mph."
+        "detailed": "Partly cloudy, with a low around 28. Southwest wind 6 to 16 mph, with gusts as high as 39 mph."
        },
        {
         "name": "Sunday",
@@ -12198,39 +12198,39 @@
         "end": "2026-12-20T18:00:00-07:00",
         "daytime": true,
         "short": "Partly Sunny",
-        "detailed": "Partly sunny, with a high near 42. Southwest wind 5 to 8 mph."
+        "detailed": "Partly sunny, with a high near 43. Southwest wind around 8 mph."
        },
        {
         "name": "Sunday Night",
         "start": "2026-12-20T18:00:00-07:00",
         "end": "2026-12-21T06:00:00-07:00",
         "daytime": false,
-        "short": "Snow",
-        "detailed": "Snow after 11pm. Mostly cloudy, with a low around 20. Chance of precipitation is 90%. New snow accumulation of 3 to 5 inches possible."
+        "short": "Heavy Snow",
+        "detailed": "Snow after 11pm. Mostly cloudy, with a low around 17. Chance of precipitation is 90%. New snow accumulation of 5 to 9 inches possible."
        },
        {
         "name": "Monday",
         "start": "2026-12-21T06:00:00-07:00",
         "end": "2026-12-21T18:00:00-07:00",
         "daytime": true,
-        "short": "Snow",
-        "detailed": "Snow. Mostly cloudy, with a high near 28. New snow accumulation of 3 to 7 inches possible."
+        "short": "Heavy Snow",
+        "detailed": "Snow. Mostly cloudy, with a high near 27. New snow accumulation of 6 to 10 inches possible."
        },
        {
         "name": "Monday Night",
         "start": "2026-12-21T18:00:00-07:00",
         "end": "2026-12-22T06:00:00-07:00",
         "daytime": false,
-        "short": "Chance Light Snow",
-        "detailed": "A chance of snow. Mostly cloudy, with a low around 3. New snow accumulation of 1 to 2 inches possible."
+        "short": "Light Snow Likely",
+        "detailed": "Snow likely. Mostly cloudy, with a low around 5. New snow accumulation of around one inch possible."
        },
        {
         "name": "Tuesday",
         "start": "2026-12-22T06:00:00-07:00",
         "end": "2026-12-22T18:00:00-07:00",
         "daytime": true,
-        "short": "Chance Light Snow",
-        "detailed": "A chance of snow. Partly sunny, with a high near 13. New snow accumulation of around one inch possible."
+        "short": "Light Snow Likely",
+        "detailed": "Snow likely. Partly sunny, with a high near 14. New snow accumulation of 1 to 3 inches possible."
        },
        {
         "name": "Tuesday Night",
@@ -12245,24 +12245,24 @@
         "start": "2026-12-23T06:00:00-07:00",
         "end": "2026-12-23T18:00:00-07:00",
         "daytime": true,
-        "short": "Mostly Sunny then Slight Chance Light Snow",
-        "detailed": "A slight chance of snow after 5pm. Mostly sunny, with a high near 12."
+        "short": "Mostly Sunny",
+        "detailed": "Mostly sunny, with a high near 13."
        },
        {
         "name": "Wednesday Night",
         "start": "2026-12-23T18:00:00-07:00",
         "end": "2026-12-24T06:00:00-07:00",
         "daytime": false,
-        "short": "Slight Chance Light Snow",
-        "detailed": "A slight chance of snow. Partly cloudy, with a low around 0."
+        "short": "Partly Cloudy",
+        "detailed": "Partly cloudy, with a low around 1."
        },
        {
         "name": "Thursday",
         "start": "2026-12-24T06:00:00-07:00",
         "end": "2026-12-24T18:00:00-07:00",
         "daytime": true,
-        "short": "Slight Chance Light Snow",
-        "detailed": "A slight chance of snow. Mostly sunny, with a high near 19."
+        "short": "Partly Sunny then Slight Chance Light Snow",
+        "detailed": "A slight chance of snow after 5pm. Partly sunny, with a high near 20. New snow accumulation of less than half an inch possible."
        },
        {
         "name": "Thursday Night",
@@ -12270,12 +12270,12 @@
         "end": "2026-12-25T06:00:00-07:00",
         "daytime": false,
         "short": "Chance Light Snow",
-        "detailed": "A chance of snow. Mostly cloudy, with a low around 9. New snow accumulation of 1 to 2 inches possible."
+        "detailed": "A chance of snow. Mostly cloudy, with a low around 9. New snow accumulation of 1 to 3 inches possible."
        }
       ]
      },
      "grid": {
-      "updated": "2026-12-18T06:31:27+00:00",
+      "updated": "2026-12-18T18:31:27+00:00",
       "hourly": {
        "time": [
         "2026-12-18T11:00",
@@ -12402,124 +12402,124 @@
        "temp_f": [
         25.0,
         28.0,
-        30.0,
-        30.0,
+        29.0,
         31.0,
         29.0,
+        29.0,
         27.0,
+        25.0,
+        24.0,
+        24.0,
+        23.0,
+        24.0,
+        24.0,
+        25.0,
         26.0,
-        24.0,
-        23.0,
-        23.0,
-        23.0,
-        24.0,
-        25.0,
-        25.0,
-        25.0,
-        25.0,
-        25.0,
-        25.0,
-        23.0,
+        26.0,
+        26.0,
+        26.0,
         25.0,
         24.0,
+        25.0,
+        25.0,
         27.0,
-        31.0,
+        30.0,
+        32.0,
         33.0,
         34.0,
+        34.0,
         35.0,
-        36.0,
-        34.0,
         34.0,
         32.0,
+        31.0,
         30.0,
-        29.0,
-        29.0,
-        29.0,
         29.0,
         29.0,
         29.0,
         30.0,
         30.0,
         30.0,
+        31.0,
         30.0,
         30.0,
+        30.0,
         29.0,
         29.0,
-        29.0,
-        32.0,
+        30.0,
+        33.0,
         36.0,
         39.0,
         41.0,
         42.0,
         42.0,
         41.0,
-        39.0,
+        40.0,
+        38.0,
         37.0,
         36.0,
+        36.0,
+        36.0,
         35.0,
         35.0,
         35.0,
-        34.0,
-        34.0,
-        34.0,
-        34.0,
+        35.0,
         34.0,
         32.0,
-        30.0,
-        27.0,
-        24.0,
-        22.0,
+        29.0,
+        26.0,
+        23.0,
         21.0,
-        22.0,
-        24.0,
-        25.0,
-        24.0,
-        22.0,
-        20.0,
+        19.0,
+        18.0,
+        19.0,
+        19.0,
+        19.0,
+        19.0,
+        19.0,
         18.0,
         16.0,
-        14.0,
-        12.0,
+        15.0,
+        13.0,
+        11.0,
         10.0,
         9.0,
-        8.0,
-        8.0,
-        7.0,
-        6.0,
-        5.0,
-        5.0,
-        5.0,
-        6.0,
-        6.0,
-        6.0,
-        6.0,
-        6.0,
-        7.0,
         9.0,
+        9.0,
+        8.0,
+        8.0,
+        7.0,
+        7.0,
+        7.0,
+        7.0,
+        6.0,
+        5.0,
+        5.0,
+        6.0,
+        8.0,
         10.0,
         11.0,
-        12.0,
-        12.0,
-        12.0,
+        13.0,
+        13.0,
+        13.0,
+        11.0,
         10.0,
-        9.0,
+        8.0,
         7.0,
-        6.0,
+        5.0,
         4.0,
         3.0,
+        2.0,
         2.0,
         1.0,
         1.0,
         1.0,
-        1.0,
-        1.0,
-        1.0,
-        1.0,
         0.0,
         0.0,
+        -2.0,
+        -3.0,
+        -3.0,
         0.0,
-        3.0,
-        6.0
+        4.0
        ],
        "liquid_in": [
         0.0,
@@ -12582,48 +12582,48 @@
         0.0,
         0.0,
         0.0,
-        0.017,
-        0.017,
-        0.017,
-        0.017,
-        0.017,
-        0.017,
-        0.033,
-        0.033,
-        0.033,
-        0.033,
-        0.033,
-        0.033,
-        0.005,
-        0.005,
-        0.005,
-        0.005,
-        0.005,
-        0.005,
-        0.003,
-        0.003,
-        0.003,
-        0.003,
-        0.003,
-        0.003,
-        0.003,
-        0.003,
-        0.003,
-        0.003,
-        0.003,
-        0.003,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.065,
+        0.065,
+        0.065,
+        0.065,
+        0.065,
+        0.065,
+        0.013,
+        0.013,
+        0.013,
+        0.013,
+        0.013,
+        0.013,
+        0.002,
+        0.002,
+        0.002,
+        0.002,
+        0.002,
+        0.002,
+        0.002,
+        0.002,
+        0.002,
+        0.002,
+        0.002,
+        0.002,
         0.007,
         0.007,
         0.007,
         0.007,
         0.007,
         0.007,
-        0.003,
-        0.003,
-        0.003,
-        0.003,
-        0.003,
-        0.003,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
         0.002,
         0.002,
         0.002,
@@ -12710,42 +12710,42 @@
         0.067,
         0.067,
         0.067,
-        0.583,
-        0.583,
-        0.583,
-        0.583,
-        0.583,
-        0.583,
-        0.15,
-        0.15,
-        0.15,
-        0.15,
-        0.15,
-        0.15,
-        0.05,
-        0.05,
-        0.05,
-        0.05,
-        0.05,
-        0.05,
-        0.05,
-        0.05,
-        0.05,
-        0.05,
-        0.05,
-        0.05,
+        1.017,
+        1.017,
+        1.017,
+        1.017,
+        1.017,
+        1.017,
+        0.233,
+        0.233,
+        0.233,
+        0.233,
+        0.233,
+        0.233,
+        0.033,
+        0.033,
+        0.033,
+        0.033,
+        0.033,
+        0.033,
+        0.033,
+        0.033,
+        0.033,
+        0.033,
+        0.033,
+        0.033,
         0.1,
         0.1,
         0.1,
         0.1,
         0.1,
         0.1,
-        0.05,
-        0.05,
-        0.05,
-        0.05,
-        0.05,
-        0.05,
+        0.167,
+        0.167,
+        0.167,
+        0.167,
+        0.167,
+        0.167,
         0.033,
         0.033,
         0.033,
@@ -12769,7 +12769,7 @@
       "snow_by_day": {
        "2026-12-18": {
         "in": 0.0,
-        "hours": 24
+        "hours": 19
        },
        "2026-12-19": {
         "in": 0.0,
@@ -12780,11 +12780,11 @@
         "hours": 24
        },
        "2026-12-21": {
-        "in": 5.08,
+        "in": 8.07,
         "hours": 24
        },
        "2026-12-22": {
-        "in": 1.35,
+        "in": 1.97,
         "hours": 24
        },
        "2026-12-23": {
@@ -12792,11 +12792,11 @@
         "hours": 24
        },
        "2026-12-24": {
-        "in": 0.03,
+        "in": 0.42,
         "hours": 24
        },
        "2026-12-25": {
-        "in": 1.77,
+        "in": 3.08,
         "hours": 17
        },
        "2026-12-26": null,
@@ -12819,7 +12819,7 @@
      "location": "Tony Grove",
      "url": "https://wcc.sc.egov.usda.gov/reportGenerator/view_csv/customSingleStationReport/daily/start_of_period/823:UT:SNTL%7Cid=%22%22%7Cname/-10,0/SNWD::value,WTEQ::value",
      "reported_name": "Tony Grove Lake",
-     "fetched_at": "2026-12-18T11:23-07:00",
+     "fetched_at": "2026-12-18T11:54-07:00",
      "latest_date": "2026-12-18",
      "days": {
       "2026-12-08": {
@@ -12874,7 +12874,7 @@
      "location": "Beaver Mountain",
      "url": "https://wcc.sc.egov.usda.gov/reportGenerator/view_csv/customSingleStationReport/daily/start_of_period/1098:UT:SNTL%7Cid=%22%22%7Cname/-10,0/SNWD::value,WTEQ::value",
      "reported_name": "Usu Doc Daniel",
-     "fetched_at": "2026-12-18T11:23-07:00",
+     "fetched_at": "2026-12-18T11:54-07:00",
      "latest_date": "2026-12-18",
      "days": {
       "2026-12-08": {
@@ -12929,7 +12929,7 @@
      "location": null,
      "url": "https://wcc.sc.egov.usda.gov/reportGenerator/view_csv/customSingleStationReport/daily/start_of_period/1114:UT:SNTL%7Cid=%22%22%7Cname/-10,0/SNWD::value,WTEQ::value",
      "reported_name": "Garden City Summit",
-     "fetched_at": "2026-12-18T11:23-07:00",
+     "fetched_at": "2026-12-18T11:54-07:00",
      "latest_date": "2026-12-18",
      "days": {
       "2026-12-08": {
@@ -12986,7 +12986,7 @@
      "location": "Logan",
      "url": "https://data.rcc-acis.org/StnData?sid=USC00425186&sdate=2026-12-04&edate=2026-12-18&elems=snow,snwd,pcpn&output=csv",
      "reported_name": "LOGAN UTAH ST U",
-     "fetched_at": "2026-12-18T11:23-07:00",
+     "fetched_at": "2026-12-18T11:54-07:00",
      "latest_snow_date": "2026-12-16",
      "days": {
       "2026-12-04": {
