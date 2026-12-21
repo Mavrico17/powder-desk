@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T14:17-07:00",
+ "generated_at": "2026-12-21T14:19-07:00",
  "timezone": "America/Denver",
  "home": {
   "name": "Logan",
@@ -454,7 +454,7 @@
    },
    "nws": {
     "days": {
-     "2026-12-21": 4.5,
+     "2026-12-21": 8.3,
      "2026-12-22": 0.2,
      "2026-12-23": 0,
      "2026-12-24": 0.3,
@@ -463,7 +463,7 @@
      "2026-12-27": 1.4
     },
     "h72": 0.4,
-    "d7": 10.8,
+    "d7": 14.6,
     "days_covered": 6
    }
   },
@@ -3316,8 +3316,8 @@
   "UAC detail (optional): HTTPError: HTTP Error 401: Unauthorized"
  ],
  "scorecard": {
-  "generated_at": "2026-12-21T14:17-07:00",
-  "generated_utc": "2026-12-21T21:17Z",
+  "generated_at": "2026-12-21T14:19-07:00",
+  "generated_utc": "2026-12-21T21:19Z",
   "timezone": "America/Denver",
   "dates": [
    "2026-12-21",
@@ -5852,7 +5852,7 @@
     },
     "nws": {
      "text": {
-      "updated": "2026-12-21T21:01:44+00:00",
+      "updated": "2026-12-21T18:31:08+00:00",
       "elevation_m": 1398.1176,
       "periods": [
        {
@@ -5970,7 +5970,7 @@
       ]
      },
      "grid": {
-      "updated": "2026-12-21T21:01:44+00:00",
+      "updated": "2026-12-21T18:31:08+00:00",
       "hourly": {
        "time": [
         "2026-12-21T14:00",
@@ -6463,8 +6463,8 @@
       },
       "snow_by_day": {
        "2026-12-21": {
-        "in": 0.9,
-        "hours": 16
+        "in": 1.5,
+        "hours": 19
        },
        "2026-12-22": {
         "in": 0.0,
@@ -9130,7 +9130,7 @@
       ]
      },
      "grid": {
-      "updated": "2026-12-21T21:01:44+00:00",
+      "updated": "2026-12-21T18:31:08+00:00",
       "hourly": {
        "time": [
         "2026-12-21T14:00",
@@ -9623,8 +9623,8 @@
       },
       "snow_by_day": {
        "2026-12-21": {
-        "in": 4.1,
-        "hours": 16
+        "in": 7.5,
+        "hours": 19
        },
        "2026-12-22": {
         "in": 0.2,
@@ -12172,7 +12172,7 @@
     },
     "nws": {
      "text": {
-      "updated": "2026-12-21T21:01:44+00:00",
+      "updated": "2026-12-21T18:31:08+00:00",
       "elevation_m": 2314.956,
       "periods": [
        {
@@ -12834,7 +12834,7 @@
      "location": "Tony Grove",
      "url": "https://wcc.sc.egov.usda.gov/reportGenerator/view_csv/customSingleStationReport/daily/start_of_period/823:UT:SNTL%7Cid=%22%22%7Cname/-10,0/SNWD::value,WTEQ::value",
      "reported_name": "Tony Grove Lake",
-     "fetched_at": "2026-12-21T14:17-07:00",
+     "fetched_at": "2026-12-21T14:20-07:00",
      "latest_date": "2026-12-21",
      "days": {
       "2026-12-11": {
@@ -12889,7 +12889,7 @@
      "location": "Beaver Mountain",
      "url": "https://wcc.sc.egov.usda.gov/reportGenerator/view_csv/customSingleStationReport/daily/start_of_period/1098:UT:SNTL%7Cid=%22%22%7Cname/-10,0/SNWD::value,WTEQ::value",
      "reported_name": "Usu Doc Daniel",
-     "fetched_at": "2026-12-21T14:17-07:00",
+     "fetched_at": "2026-12-21T14:20-07:00",
      "latest_date": "2026-12-21",
      "days": {
       "2026-12-11": {
@@ -12944,7 +12944,7 @@
      "location": null,
      "url": "https://wcc.sc.egov.usda.gov/reportGenerator/view_csv/customSingleStationReport/daily/start_of_period/1114:UT:SNTL%7Cid=%22%22%7Cname/-10,0/SNWD::value,WTEQ::value",
      "reported_name": "Garden City Summit",
-     "fetched_at": "2026-12-21T14:17-07:00",
+     "fetched_at": "2026-12-21T14:20-07:00",
      "latest_date": "2026-12-21",
      "days": {
       "2026-12-11": {
@@ -13001,7 +13001,7 @@
      "location": "Logan",
      "url": "https://data.rcc-acis.org/StnData?sid=USC00425186&sdate=2026-12-07&edate=2026-12-21&elems=snow,snwd,pcpn&output=csv",
      "reported_name": "LOGAN UTAH ST U",
-     "fetched_at": "2026-12-21T14:17-07:00",
+     "fetched_at": "2026-12-21T14:20-07:00",
      "latest_snow_date": "2026-12-16",
      "days": {
       "2026-12-07": {
