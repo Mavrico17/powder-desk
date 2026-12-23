@@ -6,7 +6,7 @@
   "week": [
    {
     "date": "2026-12-23",
-    "name": "Today",
+    "name": "This Afternoon",
     "hi": 22,
     "short": "Sunny",
     "detailed": "Sunny. High near 22, with temperatures falling to around 19 in the afternoon. West southwest wind around 3 mph.",
@@ -5835,8 +5835,8 @@
       "elevation_m": 1398.1176,
       "periods": [
        {
-        "name": "Today",
-        "start": "2026-12-23T11:00:00-07:00",
+        "name": "This Afternoon",
+        "start": "2026-12-23T12:00:00-07:00",
         "end": "2026-12-23T18:00:00-07:00",
         "daytime": true,
         "short": "Sunny",
@@ -8995,8 +8995,8 @@
       "elevation_m": 2499.0552,
       "periods": [
        {
-        "name": "Today",
-        "start": "2026-12-23T11:00:00-07:00",
+        "name": "This Afternoon",
+        "start": "2026-12-23T12:00:00-07:00",
         "end": "2026-12-23T18:00:00-07:00",
         "daytime": true,
         "short": "Sunny",
@@ -12155,12 +12155,12 @@
       "elevation_m": 2314.956,
       "periods": [
        {
-        "name": "Today",
-        "start": "2026-12-23T11:00:00-07:00",
+        "name": "This Afternoon",
+        "start": "2026-12-23T12:00:00-07:00",
         "end": "2026-12-23T18:00:00-07:00",
         "daytime": true,
         "short": "Sunny",
-        "detailed": "Sunny. High near 11, with temperatures falling to around 6 in the afternoon. Wind chill values as low as -6. West wind around 8 mph."
+        "detailed": "Sunny. High near 11, with temperatures falling to around 6 in the afternoon. Wind chill values as low as -4. West wind around 8 mph."
        },
        {
         "name": "Tonight",
