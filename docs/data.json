@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-23T12:22-07:00",
+ "generated_at": "2026-12-23T12:33-07:00",
  "timezone": "America/Denver",
  "home": {
   "name": "Logan",
   "week": [
    {
     "date": "2026-12-23",
-    "name": "This Afternoon",
+    "name": "Today",
     "hi": 22,
     "short": "Sunny",
     "detailed": "Sunny. High near 22, with temperatures falling to around 19 in the afternoon. West southwest wind around 3 mph.",
@@ -3295,8 +3295,8 @@
   "UAC detail (optional): HTTPError: HTTP Error 401: Unauthorized"
  ],
  "scorecard": {
-  "generated_at": "2026-12-23T12:22-07:00",
-  "generated_utc": "2026-12-23T19:22Z",
+  "generated_at": "2026-12-23T12:33-07:00",
+  "generated_utc": "2026-12-23T19:33Z",
   "timezone": "America/Denver",
   "dates": [
    "2026-12-23",
@@ -3316,7 +3316,7 @@
    "2027-01-06"
   ],
   "model_ids": {
-   "GFS": "gfs_global",
+   "GFS": "ncep_gfs_global",
    "ECMWF": "ecmwf_ifs025",
    "ICON": "icon_seamless",
    "GEM": "gem_seamless",
@@ -3329,7 +3329,7 @@
     "lon": -111.8338,
     "models": {
      "GFS": {
-      "model_id": "gfs_global",
+      "model_id": "ncep_gfs_global",
       "grid_elevation_m": 1381.0,
       "snow_in": {
        "2026-12-23": 0.0,
@@ -5835,8 +5835,8 @@
       "elevation_m": 1398.1176,
       "periods": [
        {
-        "name": "This Afternoon",
-        "start": "2026-12-23T12:00:00-07:00",
+        "name": "Today",
+        "start": "2026-12-23T11:00:00-07:00",
         "end": "2026-12-23T18:00:00-07:00",
         "daytime": true,
         "short": "Sunny",
@@ -6489,7 +6489,7 @@
     "lon": -111.6296,
     "models": {
      "GFS": {
-      "model_id": "gfs_global",
+      "model_id": "ncep_gfs_global",
       "grid_elevation_m": 2586.0,
       "snow_in": {
        "2026-12-23": 0.0,
@@ -8995,8 +8995,8 @@
       "elevation_m": 2499.0552,
       "periods": [
        {
-        "name": "This Afternoon",
-        "start": "2026-12-23T12:00:00-07:00",
+        "name": "Today",
+        "start": "2026-12-23T11:00:00-07:00",
         "end": "2026-12-23T18:00:00-07:00",
         "daytime": true,
         "short": "Sunny",
@@ -9649,7 +9649,7 @@
     "lon": -111.544,
     "models": {
      "GFS": {
-      "model_id": "gfs_global",
+      "model_id": "ncep_gfs_global",
       "grid_elevation_m": 2263.0,
       "snow_in": {
        "2026-12-23": 0.0,
@@ -12155,12 +12155,12 @@
       "elevation_m": 2314.956,
       "periods": [
        {
-        "name": "This Afternoon",
-        "start": "2026-12-23T12:00:00-07:00",
+        "name": "Today",
+        "start": "2026-12-23T11:00:00-07:00",
         "end": "2026-12-23T18:00:00-07:00",
         "daytime": true,
         "short": "Sunny",
-        "detailed": "Sunny. High near 11, with temperatures falling to around 6 in the afternoon. Wind chill values as low as -4. West wind around 8 mph."
+        "detailed": "Sunny. High near 11, with temperatures falling to around 6 in the afternoon. Wind chill values as low as -6. West wind around 8 mph."
        },
        {
         "name": "Tonight",
@@ -12813,7 +12813,7 @@
      "location": "Tony Grove",
      "url": "https://wcc.sc.egov.usda.gov/reportGenerator/view_csv/customSingleStationReport/daily/start_of_period/823:UT:SNTL%7Cid=%22%22%7Cname/-10,0/SNWD::value,WTEQ::value",
      "reported_name": "Tony Grove Lake",
-     "fetched_at": "2026-12-23T12:22-07:00",
+     "fetched_at": "2026-12-23T12:33-07:00",
      "latest_date": "2026-12-23",
      "days": {
       "2026-12-13": {
@@ -12868,7 +12868,7 @@
      "location": "Beaver Mountain",
      "url": "https://wcc.sc.egov.usda.gov/reportGenerator/view_csv/customSingleStationReport/daily/start_of_period/1098:UT:SNTL%7Cid=%22%22%7Cname/-10,0/SNWD::value,WTEQ::value",
      "reported_name": "Usu Doc Daniel",
-     "fetched_at": "2026-12-23T12:22-07:00",
+     "fetched_at": "2026-12-23T12:33-07:00",
      "latest_date": "2026-12-23",
      "days": {
       "2026-12-13": {
@@ -12923,7 +12923,7 @@
      "location": null,
      "url": "https://wcc.sc.egov.usda.gov/reportGenerator/view_csv/customSingleStationReport/daily/start_of_period/1114:UT:SNTL%7Cid=%22%22%7Cname/-10,0/SNWD::value,WTEQ::value",
      "reported_name": "Garden City Summit",
-     "fetched_at": "2026-12-23T12:22-07:00",
+     "fetched_at": "2026-12-23T12:33-07:00",
      "latest_date": "2026-12-23",
      "days": {
       "2026-12-13": {
@@ -12980,7 +12980,7 @@
      "location": "Logan",
      "url": "https://data.rcc-acis.org/StnData?sid=USC00425186&sdate=2026-12-09&edate=2026-12-23&elems=snow,snwd,pcpn&output=csv",
      "reported_name": "LOGAN UTAH ST U",
-     "fetched_at": "2026-12-23T12:22-07:00",
+     "fetched_at": "2026-12-23T12:33-07:00",
      "latest_snow_date": "2026-12-22",
      "days": {
       "2026-12-09": {
