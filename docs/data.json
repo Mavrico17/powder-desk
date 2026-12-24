@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T10:15-07:00",
+ "generated_at": "2026-12-24T10:28-07:00",
  "timezone": "America/Denver",
  "home": {
   "name": "Logan",
@@ -9,7 +9,7 @@
     "name": "Today",
     "hi": 30,
     "short": "Mostly Sunny",
-    "detailed": "Mostly sunny. High near 30, with temperatures falling to around 28 in the afternoon. Wind chill values as low as 7. South southeast wind around 3 mph.",
+    "detailed": "Mostly sunny. High near 30, with temperatures falling to around 28 in the afternoon. South wind around 3 mph.",
     "pop": 3,
     "lo": 23,
     "night_short": "Mostly Cloudy",
@@ -3301,8 +3301,8 @@
   "UAC detail (optional): HTTPError: HTTP Error 401: Unauthorized"
  ],
  "scorecard": {
-  "generated_at": "2026-12-24T10:15-07:00",
-  "generated_utc": "2026-12-24T17:15Z",
+  "generated_at": "2026-12-24T10:28-07:00",
+  "generated_utc": "2026-12-24T17:28Z",
   "timezone": "America/Denver",
   "dates": [
    "2026-12-24",
@@ -5804,11 +5804,11 @@
       "periods": [
        {
         "name": "Today",
-        "start": "2026-12-24T06:00:00-07:00",
+        "start": "2026-12-24T10:00:00-07:00",
         "end": "2026-12-24T18:00:00-07:00",
         "daytime": true,
         "short": "Mostly Sunny",
-        "detailed": "Mostly sunny. High near 30, with temperatures falling to around 28 in the afternoon. Wind chill values as low as 7. South southeast wind around 3 mph."
+        "detailed": "Mostly sunny. High near 30, with temperatures falling to around 28 in the afternoon. South wind around 3 mph."
        },
        {
         "name": "Tonight",
@@ -12048,11 +12048,11 @@
       "periods": [
        {
         "name": "Today",
-        "start": "2026-12-24T07:00:00-07:00",
+        "start": "2026-12-24T10:00:00-07:00",
         "end": "2026-12-24T18:00:00-07:00",
         "daytime": true,
         "short": "Mostly Sunny",
-        "detailed": "Mostly sunny. High near 23, with temperatures falling to around 19 in the afternoon. Wind chill values as low as -4. West wind 2 to 8 mph."
+        "detailed": "Mostly sunny. High near 23, with temperatures falling to around 19 in the afternoon. Wind chill values as low as 4. West wind 3 to 8 mph."
        },
        {
         "name": "Tonight",
@@ -12705,7 +12705,7 @@
      "location": "Tony Grove",
      "url": "https://wcc.sc.egov.usda.gov/reportGenerator/view_csv/customSingleStationReport/daily/start_of_period/823:UT:SNTL%7Cid=%22%22%7Cname/-10,0/SNWD::value,WTEQ::value",
      "reported_name": "Tony Grove Lake",
-     "fetched_at": "2026-12-24T10:16-07:00",
+     "fetched_at": "2026-12-24T10:28-07:00",
      "latest_date": "2026-12-24",
      "days": {
       "2026-12-14": {
@@ -12760,7 +12760,7 @@
      "location": "Beaver Mountain",
      "url": "https://wcc.sc.egov.usda.gov/reportGenerator/view_csv/customSingleStationReport/daily/start_of_period/1098:UT:SNTL%7Cid=%22%22%7Cname/-10,0/SNWD::value,WTEQ::value",
      "reported_name": "Usu Doc Daniel",
-     "fetched_at": "2026-12-24T10:16-07:00",
+     "fetched_at": "2026-12-24T10:28-07:00",
      "latest_date": "2026-12-24",
      "days": {
       "2026-12-14": {
@@ -12815,7 +12815,7 @@
      "location": null,
      "url": "https://wcc.sc.egov.usda.gov/reportGenerator/view_csv/customSingleStationReport/daily/start_of_period/1114:UT:SNTL%7Cid=%22%22%7Cname/-10,0/SNWD::value,WTEQ::value",
      "reported_name": "Garden City Summit",
-     "fetched_at": "2026-12-24T10:16-07:00",
+     "fetched_at": "2026-12-24T10:28-07:00",
      "latest_date": "2026-12-24",
      "days": {
       "2026-12-14": {
@@ -12872,7 +12872,7 @@
      "location": "Logan",
      "url": "https://data.rcc-acis.org/StnData?sid=USC00425186&sdate=2026-12-10&edate=2026-12-24&elems=snow,snwd,pcpn&output=csv",
      "reported_name": "LOGAN UTAH ST U",
-     "fetched_at": "2026-12-24T10:16-07:00",
+     "fetched_at": "2026-12-24T10:28-07:00",
      "latest_snow_date": "2026-12-22",
      "days": {
       "2026-12-10": {
