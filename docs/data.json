@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-24T12:17-07:00",
+ "generated_at": "2026-12-24T12:29-07:00",
  "timezone": "America/Denver",
  "home": {
   "name": "Logan",
   "week": [
    {
     "date": "2026-12-24",
-    "name": "Today",
+    "name": "This Afternoon",
     "hi": 30,
     "short": "Mostly Sunny",
     "detailed": "Mostly sunny. High near 30, with temperatures falling to around 28 in the afternoon. South wind around 3 mph.",
@@ -219,13 +219,13 @@
    "h72": {
     "median": 6.4,
     "min": 2.5,
-    "max": 11.3,
+    "max": 11.4,
     "n": 5
    },
    "d7": {
     "median": 7.2,
     "min": 5.3,
-    "max": 14.7,
+    "max": 14.8,
     "n": 4
    },
    "by_model": {
@@ -234,8 +234,8 @@
      "d7": 7.2
     },
     "ncep_nbm_conus": {
-     "h72": 11.3,
-     "d7": 14.7
+     "h72": 11.4,
+     "d7": 14.8
     },
     "ecmwf_ifs025": {
      "h72": 3.3,
@@ -310,11 +310,11 @@
      "date": "2026-12-25",
      "median": 2.8,
      "min": 1.3,
-     "max": 7.7,
+     "max": 7.8,
      "n": 5,
      "models": {
       "gfs_seamless": 5.4,
-      "ncep_nbm_conus": 7.7,
+      "ncep_nbm_conus": 7.8,
       "ecmwf_ifs025": 1.3,
       "icon_seamless": 1.6,
       "gem_seamless": 2.8
@@ -406,13 +406,13 @@
    "h72": {
     "median": 9.8,
     "min": 2.5,
-    "max": 14.4,
+    "max": 14.5,
     "n": 5
    },
    "d7": {
     "median": 12.6,
     "min": 5.3,
-    "max": 17.6,
+    "max": 17.7,
     "n": 4
    },
    "by_model": {
@@ -421,8 +421,8 @@
      "d7": 10.7
     },
     "ncep_nbm_conus": {
-     "h72": 14.4,
-     "d7": 17.6
+     "h72": 14.5,
+     "d7": 17.7
     },
     "ecmwf_ifs025": {
      "h72": 2.5,
@@ -497,11 +497,11 @@
      "date": "2026-12-25",
      "median": 2.2,
      "min": 1.4,
-     "max": 6.9,
+     "max": 7.0,
      "n": 5,
      "models": {
       "gfs_seamless": 4.1,
-      "ncep_nbm_conus": 6.9,
+      "ncep_nbm_conus": 7.0,
       "ecmwf_ifs025": 1.4,
       "icon_seamless": 1.5,
       "gem_seamless": 2.2
@@ -593,13 +593,13 @@
    "h72": {
     "median": 7.1,
     "min": 3.3,
-    "max": 13.8,
+    "max": 13.9,
     "n": 5
    },
    "d7": {
     "median": 8.9,
     "min": 7.1,
-    "max": 17.7,
+    "max": 17.8,
     "n": 4
    },
    "by_model": {
@@ -608,8 +608,8 @@
      "d7": 8.3
     },
     "ncep_nbm_conus": {
-     "h72": 13.8,
-     "d7": 17.7
+     "h72": 13.9,
+     "d7": 17.8
     },
     "ecmwf_ifs025": {
      "h72": 3.3,
@@ -641,7 +641,7 @@
    },
    "nws": {
     "days": {
-     "2026-12-24": 0,
+     "2026-12-24": 0.2,
      "2026-12-25": 3.1,
      "2026-12-26": 2.1,
      "2026-12-27": 3.3,
@@ -649,9 +649,9 @@
      "2026-12-29": 0,
      "2026-12-30": 3.9
     },
-    "h72": 8.5,
-    "d7": 12.4,
-    "days_covered": 4
+    "h72": 8.7,
+    "d7": 12.6,
+    "days_covered": 5
    }
   },
   {
@@ -684,11 +684,11 @@
      "date": "2026-12-25",
      "median": 2.3,
      "min": 1.3,
-     "max": 4.8,
+     "max": 5.0,
      "n": 5,
      "models": {
       "gfs_seamless": 3.0,
-      "ncep_nbm_conus": 4.8,
+      "ncep_nbm_conus": 5.0,
       "ecmwf_ifs025": 1.3,
       "icon_seamless": 1.6,
       "gem_seamless": 2.3
@@ -780,13 +780,13 @@
    "h72": {
     "median": 6.1,
     "min": 2.5,
-    "max": 8.0,
+    "max": 8.1,
     "n": 5
    },
    "d7": {
     "median": 6.0,
     "min": 5.3,
-    "max": 9.5,
+    "max": 9.6,
     "n": 4
    },
    "by_model": {
@@ -795,8 +795,8 @@
      "d7": 5.6
     },
     "ncep_nbm_conus": {
-     "h72": 8.0,
-     "d7": 9.5
+     "h72": 8.1,
+     "d7": 9.6
     },
     "ecmwf_ifs025": {
      "h72": 2.5,
@@ -857,11 +857,11 @@
      "date": "2026-12-25",
      "median": 3.3,
      "min": 0.6,
-     "max": 5.6,
+     "max": 5.7,
      "n": 5,
      "models": {
       "gfs_seamless": 3.3,
-      "ncep_nbm_conus": 5.6,
+      "ncep_nbm_conus": 5.7,
       "ecmwf_ifs025": 0.6,
       "icon_seamless": 1.2,
       "gem_seamless": 4.0
@@ -953,13 +953,13 @@
    "h72": {
     "median": 6.0,
     "min": 1.0,
-    "max": 8.4,
+    "max": 8.5,
     "n": 5
    },
    "d7": {
     "median": 6.2,
     "min": 1.2,
-    "max": 10.1,
+    "max": 10.2,
     "n": 4
    },
    "by_model": {
@@ -968,8 +968,8 @@
      "d7": 6.0
     },
     "ncep_nbm_conus": {
-     "h72": 8.4,
-     "d7": 10.1
+     "h72": 8.5,
+     "d7": 10.2
     },
     "ecmwf_ifs025": {
      "h72": 1.0,
@@ -1030,11 +1030,11 @@
      "date": "2026-12-25",
      "median": 2.2,
      "min": 1.2,
-     "max": 4.7,
+     "max": 4.8,
      "n": 5,
      "models": {
       "gfs_seamless": 2.8,
-      "ncep_nbm_conus": 4.7,
+      "ncep_nbm_conus": 4.8,
       "ecmwf_ifs025": 1.5,
       "icon_seamless": 1.2,
       "gem_seamless": 2.2
@@ -1126,13 +1126,13 @@
    "h72": {
     "median": 5.4,
     "min": 2.9,
-    "max": 8.9,
+    "max": 9.1,
     "n": 5
    },
    "d7": {
     "median": 5.9,
     "min": 5.1,
-    "max": 12.8,
+    "max": 12.9,
     "n": 4
    },
    "by_model": {
@@ -1141,8 +1141,8 @@
      "d7": 6.7
     },
     "ncep_nbm_conus": {
-     "h72": 8.9,
-     "d7": 12.8
+     "h72": 9.1,
+     "d7": 12.9
     },
     "ecmwf_ifs025": {
      "h72": 2.9,
@@ -1203,11 +1203,11 @@
      "date": "2026-12-25",
      "median": 2.7,
      "min": 1.2,
-     "max": 4.9,
+     "max": 5.0,
      "n": 5,
      "models": {
       "gfs_seamless": 2.8,
-      "ncep_nbm_conus": 4.9,
+      "ncep_nbm_conus": 5.0,
       "ecmwf_ifs025": 1.2,
       "icon_seamless": 1.5,
       "gem_seamless": 2.7
@@ -1305,7 +1305,7 @@
    "d7": {
     "median": 4.6,
     "min": 3.8,
-    "max": 11.1,
+    "max": 11.2,
     "n": 4
    },
    "by_model": {
@@ -1314,8 +1314,8 @@
      "d7": 4.6
     },
     "ncep_nbm_conus": {
-     "h72": 8.7,
-     "d7": 11.1
+     "h72": 8.8,
+     "d7": 11.2
     },
     "ecmwf_ifs025": {
      "h72": 2.4,
@@ -1376,11 +1376,11 @@
      "date": "2026-12-25",
      "median": 1.6,
      "min": 1.1,
-     "max": 4.7,
+     "max": 4.8,
      "n": 5,
      "models": {
       "gfs_seamless": 1.6,
-      "ncep_nbm_conus": 4.7,
+      "ncep_nbm_conus": 4.8,
       "ecmwf_ifs025": 1.1,
       "icon_seamless": 1.1,
       "gem_seamless": 3.2
@@ -1472,13 +1472,13 @@
    "h72": {
     "median": 5.4,
     "min": 2.3,
-    "max": 9.6,
+    "max": 9.7,
     "n": 5
    },
    "d7": {
     "median": 7.8,
     "min": 7.0,
-    "max": 13.1,
+    "max": 13.2,
     "n": 4
    },
    "by_model": {
@@ -1487,8 +1487,8 @@
      "d7": 8.6
     },
     "ncep_nbm_conus": {
-     "h72": 9.6,
-     "d7": 13.1
+     "h72": 9.7,
+     "d7": 13.2
     },
     "ecmwf_ifs025": {
      "h72": 2.3,
@@ -1535,11 +1535,11 @@
      "date": "2026-12-25",
      "median": 1.3,
      "min": 0.6,
-     "max": 4.4,
+     "max": 4.8,
      "n": 5,
      "models": {
       "gfs_seamless": 1.3,
-      "ncep_nbm_conus": 4.4,
+      "ncep_nbm_conus": 4.8,
       "ecmwf_ifs025": 0.6,
       "icon_seamless": 1.2,
       "gem_seamless": 4.2
@@ -1637,7 +1637,7 @@
    "d7": {
     "median": 9.7,
     "min": 2.4,
-    "max": 14.0,
+    "max": 14.3,
     "n": 4
    },
    "by_model": {
@@ -1646,8 +1646,8 @@
      "d7": 6.9
     },
     "ncep_nbm_conus": {
-     "h72": 8.0,
-     "d7": 14.0
+     "h72": 8.4,
+     "d7": 14.3
     },
     "ecmwf_ifs025": {
      "h72": 1.0,
@@ -1708,11 +1708,11 @@
      "date": "2026-12-25",
      "median": 1.2,
      "min": 0.6,
-     "max": 4.3,
+     "max": 4.6,
      "n": 5,
      "models": {
       "gfs_seamless": 1.0,
-      "ncep_nbm_conus": 4.3,
+      "ncep_nbm_conus": 4.6,
       "ecmwf_ifs025": 0.6,
       "icon_seamless": 1.2,
       "gem_seamless": 4.2
@@ -1802,7 +1802,7 @@
     }
    ],
    "h72": {
-    "median": 7.7,
+    "median": 7.9,
     "min": 1.0,
     "max": 9.3,
     "n": 5
@@ -1810,7 +1810,7 @@
    "d7": {
     "median": 9.5,
     "min": 2.4,
-    "max": 13.8,
+    "max": 14.1,
     "n": 4
    },
    "by_model": {
@@ -1819,8 +1819,8 @@
      "d7": 6.6
     },
     "ncep_nbm_conus": {
-     "h72": 7.7,
-     "d7": 13.8
+     "h72": 8.0,
+     "d7": 14.1
     },
     "ecmwf_ifs025": {
      "h72": 1.0,
@@ -1885,7 +1885,7 @@
      "n": 5,
      "models": {
       "gfs_seamless": 1.3,
-      "ncep_nbm_conus": 3.7,
+      "ncep_nbm_conus": 4.0,
       "ecmwf_ifs025": 0.7,
       "icon_seamless": 1.2,
       "gem_seamless": 4.2
@@ -1975,7 +1975,7 @@
     }
    ],
    "h72": {
-    "median": 7.3,
+    "median": 7.6,
     "min": 1.8,
     "max": 9.3,
     "n": 5
@@ -1983,7 +1983,7 @@
    "d7": {
     "median": 10.3,
     "min": 4.8,
-    "max": 13.1,
+    "max": 13.3,
     "n": 4
    },
    "by_model": {
@@ -1992,8 +1992,8 @@
      "d7": 8.0
     },
     "ncep_nbm_conus": {
-     "h72": 7.3,
-     "d7": 13.1
+     "h72": 7.6,
+     "d7": 13.3
     },
     "ecmwf_ifs025": {
      "h72": 1.8,
@@ -2054,11 +2054,11 @@
      "date": "2026-12-25",
      "median": 1.2,
      "min": 0.6,
-     "max": 4.2,
+     "max": 4.4,
      "n": 5,
      "models": {
       "gfs_seamless": 0.6,
-      "ncep_nbm_conus": 4.1,
+      "ncep_nbm_conus": 4.4,
       "ecmwf_ifs025": 0.7,
       "icon_seamless": 1.2,
       "gem_seamless": 4.2
@@ -2156,7 +2156,7 @@
    "d7": {
     "median": 9.9,
     "min": 4.8,
-    "max": 13.7,
+    "max": 13.9,
     "n": 4
    },
    "by_model": {
@@ -2165,8 +2165,8 @@
      "d7": 7.3
     },
     "ncep_nbm_conus": {
-     "h72": 8.0,
-     "d7": 13.7
+     "h72": 8.3,
+     "d7": 13.9
     },
     "ecmwf_ifs025": {
      "h72": 1.8,
@@ -2227,11 +2227,11 @@
      "date": "2026-12-25",
      "median": 0.6,
      "min": 0.3,
-     "max": 1.9,
+     "max": 2.0,
      "n": 5,
      "models": {
       "gfs_seamless": 0.3,
-      "ncep_nbm_conus": 1.9,
+      "ncep_nbm_conus": 2.0,
       "ecmwf_ifs025": 0.6,
       "icon_seamless": 1.2,
       "gem_seamless": 0.6
@@ -2329,7 +2329,7 @@
    "d7": {
     "median": 4.4,
     "min": 1.4,
-    "max": 9.6,
+    "max": 9.7,
     "n": 4
    },
    "by_model": {
@@ -2338,8 +2338,8 @@
      "d7": 6.0
     },
     "ncep_nbm_conus": {
-     "h72": 5.2,
-     "d7": 9.6
+     "h72": 5.3,
+     "d7": 9.7
     },
     "ecmwf_ifs025": {
      "h72": 1.3,
@@ -2386,11 +2386,11 @@
      "date": "2026-12-25",
      "median": 2.4,
      "min": 0.6,
-     "max": 4.6,
+     "max": 5.1,
      "n": 5,
      "models": {
       "gfs_seamless": 2.4,
-      "ncep_nbm_conus": 4.6,
+      "ncep_nbm_conus": 5.1,
       "ecmwf_ifs025": 0.6,
       "icon_seamless": 1.2,
       "gem_seamless": 4.2
@@ -2480,13 +2480,13 @@
     }
    ],
    "h72": {
-    "median": 7.1,
+    "median": 7.6,
     "min": 1.0,
     "max": 9.3,
     "n": 5
    },
    "d7": {
-    "median": 9.9,
+    "median": 10.2,
     "min": 2.4,
     "max": 12.5,
     "n": 4
@@ -2497,8 +2497,8 @@
      "d7": 8.0
     },
     "ncep_nbm_conus": {
-     "h72": 7.1,
-     "d7": 11.8
+     "h72": 7.6,
+     "d7": 12.3
     },
     "ecmwf_ifs025": {
      "h72": 1.0,
@@ -2559,11 +2559,11 @@
      "date": "2026-12-25",
      "median": 1.2,
      "min": 0.6,
-     "max": 4.6,
+     "max": 4.9,
      "n": 5,
      "models": {
       "gfs_seamless": 0.9,
-      "ncep_nbm_conus": 4.6,
+      "ncep_nbm_conus": 4.9,
       "ecmwf_ifs025": 0.6,
       "icon_seamless": 1.2,
       "gem_seamless": 4.2
@@ -2661,7 +2661,7 @@
    "d7": {
     "median": 9.5,
     "min": 2.4,
-    "max": 14.1,
+    "max": 14.4,
     "n": 4
    },
    "by_model": {
@@ -2670,8 +2670,8 @@
      "d7": 6.5
     },
     "ncep_nbm_conus": {
-     "h72": 8.6,
-     "d7": 14.1
+     "h72": 8.9,
+     "d7": 14.4
     },
     "ecmwf_ifs025": {
      "h72": 1.0,
@@ -2732,11 +2732,11 @@
      "date": "2026-12-25",
      "median": 4.2,
      "min": 2.8,
-     "max": 11.6,
+     "max": 11.8,
      "n": 5,
      "models": {
       "gfs_seamless": 4.2,
-      "ncep_nbm_conus": 11.6,
+      "ncep_nbm_conus": 11.8,
       "ecmwf_ifs025": 2.8,
       "icon_seamless": 4.6,
       "gem_seamless": 3.3
@@ -2828,13 +2828,13 @@
    "h72": {
     "median": 11.9,
     "min": 5.0,
-    "max": 22.5,
+    "max": 22.6,
     "n": 5
    },
    "d7": {
     "median": 17.2,
     "min": 7.5,
-    "max": 26.6,
+    "max": 26.7,
     "n": 4
    },
    "by_model": {
@@ -2843,8 +2843,8 @@
      "d7": 9.4
     },
     "ncep_nbm_conus": {
-     "h72": 22.5,
-     "d7": 26.6
+     "h72": 22.6,
+     "d7": 26.7
     },
     "ecmwf_ifs025": {
      "h72": 5.0,
@@ -2905,11 +2905,11 @@
      "date": "2026-12-25",
      "median": 2.8,
      "min": 2.4,
-     "max": 7.1,
+     "max": 7.3,
      "n": 5,
      "models": {
       "gfs_seamless": 2.4,
-      "ncep_nbm_conus": 7.1,
+      "ncep_nbm_conus": 7.3,
       "ecmwf_ifs025": 2.8,
       "icon_seamless": 3.0,
       "gem_seamless": 2.8
@@ -3001,13 +3001,13 @@
    "h72": {
     "median": 8.7,
     "min": 3.8,
-    "max": 16.8,
+    "max": 16.9,
     "n": 5
    },
    "d7": {
     "median": 11.7,
     "min": 8.1,
-    "max": 22.4,
+    "max": 22.5,
     "n": 4
    },
    "by_model": {
@@ -3016,8 +3016,8 @@
      "d7": 13.0
     },
     "ncep_nbm_conus": {
-     "h72": 16.8,
-     "d7": 22.4
+     "h72": 16.9,
+     "d7": 22.5
     },
     "ecmwf_ifs025": {
      "h72": 5.8,
@@ -3240,19 +3240,19 @@
  "nws_alerts": [],
  "discussion": {
   "office": "SLC",
-  "issued": "2026-12-24T12:12:00+00:00",
-  "key_messages": "- Very cold temperatures are expected early this morning, with widespread apparent temperatures in single digits to below zero for much of Utah and southwest Wyoming. - Temperatures climb closer to normal by Christmas. A weak passing system continues to provide favorable odds of light snow across portions of northern to central Utah and southwest Wyoming on Christmas Day. - Another quick system is anticipated Sunday. Models support potential for a more widespread system somewhere mid to late next week, but confidence in regards to details is low at this time.",
+  "issued": "2026-12-24T19:17:00+00:00",
+  "key_messages": "- After widespread cold temperatures this morning, temperatures will rise much closer to normal by Christmas Day tomorrow. Expect light snowfall accumulations across northern/central Utah and southwest Wyoming Friday afternoon/night as a weak system passes through. - Another quick system is anticipated Sunday. Models support potential for a more widespread system somewhere mid to late next week, but confidence in regards to details is low at this time.",
   "synopsis": null,
   "short_term": null,
   "long_term": null,
-  "discussion": "Cold temperatures left in the wake of the most recent storm system will bring another night of some of the coldest temperatures we've seen across the region in quite some time. To be more precise, the last time the low temperature in Salt Lake City reached below 15 degrees (forecast is for 14) was in January of 2024. Just before sunrise on Thursday morning, low temperatures across the region will fall into the upper single digits to low teens for the lower elevations valleys, and into the low single digits above zero to low single digits below zero in the higher elevation valleys. These cold temperatures, when paired with nocturnal drainage winds, may present apparent temperatures up to 5 degrees colder! Warmer temperatures will build into the region over the coming days as a compact ridge of high pressure translates through the region and helps to phase out the colder temperatures. This brief, compact ridge of high pressure will bring stabilizing conditions across the region on Thursday, leading to a pleasant winter day. This ridge will, however, quickly move east of the region by mid- to-late day Thursday which will help to introduce increasing high level cloud cover during the second half of the day. Upstream, a deep and broad trough positioned over the northeast Pacific will keep a relatively active weather pattern in play over the eastern Great Basin as we head into Christmas day and beyond, with only temporary stabilization expected in between shortwave troughs. The first shortwave trough to move into the region will be expected on Christmas Day as it ejects from the aforementioned longwave trough to our west. Models are in fairly good agreement that this shortwave will move into the region through the day on Friday, introducing a quick hitting cold front. Sufficient low- level moisture paired with favorable dynamics along the cold frontal boundary (and in the mid-levels) will help to support snowfall across the northern half of the forecast area, with the highest likelihood for snowfall (75% chance) existing from the Salt Lake Valley northward through the Cache Valley and eastern Box Elder County. Current most likely accumulations throughout the day range from around 0.5 to 2.5 inches of snowfall. A nice treat on Christmas Day. Quickly stabilizing conditions return in the wake of this system by Saturday as another quick moving ridge translates through the region. Any colder temperatures left in the wake of the Friday cold front will quickly become scoured out as strong warm advection spreads over the region from the south, allowing for daytime high temperatures to warm into the upper-30s to low-40s. Another ejecting shortwave trough looks to translate across the northern Rockies/ northern Great Basin region on Sunday, however, there are some notable differences between guidance members. While the overall trend will want to favor a broad ridge over the interior Western U.S., the GEFS ensemble favors a more robust shortwave trough than the EPS suite. As such, the GEFS output is in support of a relatively deeper shortwave trough which produces precipitation as far south as Richfield, whereas the EPS suite only supports precipitation from the northern Skyline northward. As such, there is greater confidence that the northern third of Utah will see another round of light valley and mountain snowfall again on Sunday with lower confidence farther south. A ridge of high pressure is expected to build in the wake of this shortwave once again as we head into the beginning of next week, with the upstream trough remaining steadfast over the northeast Pacific. That said, another chunk of shortwave energy looks to be released from this trough around the Tuesday through Wednesday timeframe which would act to bring another round of precipitation into the forecast area. This shortwave, however, looks to approach the region from the southwest as opposed to the west/ northwest approach from the previously mentioned waves. As this is the case, the southwest trajectory will carry potential to introduce a moderate amount of warmer, subtropical moisture. There is currently a relatively high amount of uncertainty with this system and how much moisture is actually introduced into the region, however, one thing looks more certain... and that's the potential for valley rainfall. How much and when remains some of the bigger questions as the low end forecasts for valley QPF range from as little as nothing to as much as 1+ inch.",
+  "discussion": "Observed temperatures this morning were quite cold, reaching the single digits to mid-teens across most valleys and even below zero in the Wasatch Back and northern mountains. A few cherry-picked observations in the highest peaks of northern Utah even observed wind chills down to -40F yesterday evening. Today, in contrast, brings warming in the low- to mid-levels as a brief period of southwesterly flow gradually increases across Utah and southwest Wyoming through Christmas morning. Valleys may be a bit slower to warm than higher terrain given overall stable conditions and increasing high clouds this afternoon. Tomorrow, a weak, but fast-moving system will sweep through the state, resulting in minor snowfall accumulations across primarily northern/central Utah and southwest Wyoming during the afternoon and evening. Valleys will likely see a trace to an inch of snow, with the mountains seeing 1-3 inches of snow (2-6 inches in the Upper Cottonwoods given modestly unstable northwest flow). After a ridge quickly progressing through the area on Saturday, another weak, fast-moving storm system will bring additional snowfall to the area on Sunday with temperatures decreasing again. Similar to the last system but perhaps with a slightly more organized frontal passage, expect minor snow accumulations across primarily northern/central Utah and southwest Wyoming. With this system however, the upper end forecast for the northern mountains is a bit higher than the Friday system, upwards of 6-10 inches of snow in the Upper Cottonwoods as a \"worst\" (best?) case scenario. More active weather will be on deck for much of the rest of the week after a brief period of high pressure on Monday. Model guidance almost unanimously favors a highly-amplified trough deepening over the northeast Pacific early next week, which will ultimately bring warmer, moist air into the southwestern US via southwesterly flow ahead of this trough. Typically with this type of pattern, low-level moisture is initially blocked by the Sierra Nevada with lower precipitation amounts here in Utah, but as this trough pushes eastward, this moisture could wrap around the southern end of the Sierra and into Utah, resulting in heavier precipitation later in the week. Additionally, atmospheric river moisture tends to be associated with high snow levels, which is reflected in initial ensemble guidance with valley rain and mountain snow for Wednesday and beyond. In summary, expect modestly active weather through early next week, with gradual warming at the surface (and a bit of a rollercoaster at 700-mb as these weak systems move through). Later in the week, although there is still plenty of forecast uncertainty, we can expect increasingly more active weather as an atmospheric river moves into the western US.",
   "headings": [
    "KEY MESSAGES",
-   "DISCUSSION, ISSUED 1019 PM MST WED DEC 23 2026",
+   "DISCUSSION",
    "AVIATION",
    "SLC WATCHES/WARNINGS/ADVISORIES"
   ],
-  "text": "000\nFXUS65 KSLC 241212\nAFDSLC\n\nArea Forecast Discussion\nNational Weather Service Salt Lake City UT\n512 AM MST Thu Dec 24 2026\n\n.KEY MESSAGES...\n\n- Very cold temperatures are expected early this morning, with\n  widespread apparent temperatures in single digits to below zero\n  for much of Utah and southwest Wyoming.\n\n- Temperatures climb closer to normal by Christmas. A weak \n  passing system continues to provide favorable odds of light snow\n  across portions of northern to central Utah and southwest \n  Wyoming on Christmas Day.\n\n- Another quick system is anticipated Sunday. Models support\n  potential for a more widespread system somewhere mid to late\n  next week, but confidence in regards to details is low at this\n  time.\n\n&&\n\n.DISCUSSION, Issued 1019 PM MST Wed Dec 23 2026...\n\nCold temperatures left in the wake of the most recent storm \nsystem will bring another night of some of the coldest \ntemperatures we've seen across the region in quite some time. To \nbe more precise, the last time the low temperature in Salt Lake \nCity reached below 15 degrees (forecast is for 14) was in January \nof 2024. Just before sunrise on Thursday morning, low temperatures\nacross the region will fall into the upper single digits to low \nteens for the lower elevations valleys, and into the low single \ndigits above zero to low single digits below zero in the higher \nelevation valleys. These cold temperatures, when paired with \nnocturnal drainage winds, may present apparent temperatures up to \n5 degrees colder! \n\nWarmer temperatures will build into the region over the coming\ndays as a compact ridge of high pressure translates through the\nregion and helps to phase out the colder temperatures. This brief,\ncompact ridge of high pressure will bring stabilizing conditions\nacross the region on Thursday, leading to a pleasant winter day.\nThis ridge will, however, quickly move east of the region by mid-\nto-late day Thursday which will help to introduce increasing high\nlevel cloud cover during the second half of the day. Upstream, a\ndeep and broad trough positioned over the northeast Pacific will\nkeep a relatively active weather pattern in play over the eastern\nGreat Basin as we head into Christmas day and beyond, with only\ntemporary stabilization expected in between shortwave troughs. \n\nThe first shortwave trough to move into the region will be\nexpected on Christmas Day as it ejects from the aforementioned\nlongwave trough to our west. Models are in fairly good agreement\nthat this shortwave will move into the region through the day on\nFriday, introducing a quick hitting cold front. Sufficient low-\nlevel moisture paired with favorable dynamics along the cold\nfrontal boundary (and in the mid-levels) will help to support\nsnowfall across the northern half of the forecast area, with the\nhighest likelihood for snowfall (75% chance) existing from the\nSalt Lake Valley northward through the Cache Valley and eastern\nBox Elder County. Current most likely accumulations throughout the\nday range from around 0.5 to 2.5 inches of snowfall. A nice treat\non Christmas Day.\n\nQuickly stabilizing conditions return in the wake of this\nsystem by Saturday as another quick moving ridge translates\nthrough the region. Any colder temperatures left in the wake of\nthe Friday cold front will quickly become scoured out as strong\nwarm advection spreads over the region from the south, allowing\nfor daytime high temperatures to warm into the upper-30s to\nlow-40s.\n\nAnother ejecting shortwave trough looks to translate across the\nnorthern Rockies/ northern Great Basin region on Sunday, however,\nthere are some notable differences between guidance members. While\nthe overall trend will want to favor a broad ridge over the\ninterior Western U.S., the GEFS ensemble favors a more robust\nshortwave trough than the EPS suite. As such, the GEFS output is\nin support of a relatively deeper shortwave trough which produces\nprecipitation as far south as Richfield, whereas the EPS suite\nonly supports precipitation from the northern Skyline northward.\nAs such, there is greater confidence that the northern third of\nUtah will see another round of light valley and mountain snowfall\nagain on Sunday with lower confidence farther south. \n\nA ridge of high pressure is expected to build in the wake of this\nshortwave once again as we head into the beginning of next week,\nwith the upstream trough remaining steadfast over the northeast\nPacific. That said, another chunk of shortwave energy looks to be\nreleased from this trough around the Tuesday through Wednesday\ntimeframe which would act to bring another round of precipitation\ninto the forecast area. This shortwave, however, looks to approach\nthe region from the southwest as opposed to the west/ northwest\napproach from the previously mentioned waves. As this is the case,\nthe southwest trajectory will carry potential to introduce a\nmoderate amount of warmer, subtropical moisture. There is\ncurrently a relatively high amount of uncertainty with this system\nand how much moisture is actually introduced into the region,\nhowever, one thing looks more certain... and that's the potential\nfor valley rainfall. How much and when remains some of the bigger\nquestions as the low end forecasts for valley QPF range from as\nlittle as nothing to as much as 1+ inch.\n\n\n&&\n\n.AVIATION...\n\nKSLC...VFR conditions will prevail through the TAF period. Winds\nwill remain southerly through at least 20Z, and there is a 40% \na late afternoon wind shift does not occur, and winds remain \nsoutherly through the valid TAF period.\n\nREST OF UTAH AND SOUTHWEST WYOMING...VFR conditions are expected\nat all TAF sites through the valid period, with gusty south winds\ndeveloping this afternoon. The exception is KLGU, where there is a\n30% chance for dense fog reducing VIS to 1/4SM or less through \n16Z this morning.\n\n\n&&\n\n.SLC WATCHES/WARNINGS/ADVISORIES...\nUT...None.\nWY...None.\n&&\n\n$$\n\nPUBLIC...Webber\nAVIATION...Seaman\n\nFor more information from NOAA's National Weather Service visit...\nhttp://weather.gov/saltlakecity",
+  "text": "000\nFXUS65 KSLC 241917\nAFDSLC\n\nArea Forecast Discussion\nNational Weather Service Salt Lake City UT\n1217 PM MST Thu Dec 24 2026\n\n.KEY MESSAGES...\n\n- After widespread cold temperatures this morning, temperatures\n  will rise much closer to normal by Christmas Day tomorrow.\n  Expect light snowfall accumulations across northern/central Utah\n  and southwest Wyoming Friday afternoon/night as a weak system \n  passes through.\n\n- Another quick system is anticipated Sunday. Models support\n  potential for a more widespread system somewhere mid to late\n  next week, but confidence in regards to details is low at this\n  time.\n\n&&\n\n.DISCUSSION...Observed temperatures this morning were quite cold,\nreaching the single digits to mid-teens across most valleys and\neven below zero in the Wasatch Back and northern mountains. A few\ncherry-picked observations in the highest peaks of northern Utah\neven observed wind chills down to -40F yesterday evening. Today,\nin contrast, brings warming in the low- to mid-levels as a brief \nperiod of southwesterly flow gradually increases across Utah and \nsouthwest Wyoming through Christmas morning. Valleys may be a bit\nslower to warm than higher terrain given overall stable \nconditions and increasing high clouds this afternoon.\n\nTomorrow, a weak, but fast-moving system will sweep through the \nstate, resulting in minor snowfall accumulations across primarily \nnorthern/central Utah and southwest Wyoming during the afternoon \nand evening. Valleys will likely see a trace to an inch of snow, \nwith the mountains seeing 1-3 inches of snow (2-6 inches in the \nUpper Cottonwoods given modestly unstable northwest flow). \n\nAfter a ridge quickly progressing through the area on Saturday,\nanother weak, fast-moving storm system will bring additional\nsnowfall to the area on Sunday with temperatures decreasing again.\nSimilar to the last system but perhaps with a slightly more \norganized frontal passage, expect minor snow accumulations across \nprimarily northern/central Utah and southwest Wyoming. With this \nsystem however, the upper end forecast for the northern mountains \nis a bit higher than the Friday system, upwards of 6-10 inches of \nsnow in the Upper Cottonwoods as a \"worst\" (best?) case scenario.\n\nMore active weather will be on deck for much of the rest of the \nweek after a brief period of high pressure on Monday. Model \nguidance almost unanimously favors a highly-amplified trough \ndeepening over the northeast Pacific early next week, which will \nultimately bring warmer, moist air into the southwestern US via \nsouthwesterly flow ahead of this trough. Typically with this type \nof pattern, low-level moisture is initially blocked by the Sierra\nNevada with lower precipitation amounts here in Utah, but as this\ntrough pushes eastward, this moisture could wrap around the \nsouthern end of the Sierra and into Utah, resulting in heavier \nprecipitation later in the week. Additionally, atmospheric river \nmoisture tends to be associated with high snow levels, which is \nreflected in initial ensemble guidance with valley rain and \nmountain snow for Wednesday and beyond.\n\nIn summary, expect modestly active weather through early next\nweek, with gradual warming at the surface (and a bit of a\nrollercoaster at 700-mb as these weak systems move through). Later\nin the week, although there is still plenty of forecast \nuncertainty, we can expect increasingly more active weather as \nan atmospheric river moves into the western US.\n\n&&\n\n.AVIATION...\n\nKSLC...VFR conditions will prevail at the KSLC terminal through the \nforecast period, with occasional periods of passing low and high \nclouds. Winds are predominantly southerly, although there is a \n20-30% chance of a northwesterly wind shift between 22-00Z this \nafternoon; Otherwise, southerly flow will prevail through tomorrow\nafternoon. Furthermore, a weak storm system will move into the \nGreat Basin region Friday afternoon, bringing the potential for \nsnow showers, reduced visibility, and lowering ceilings.\n\nREST OF UTAH AND SOUTHWEST WYOMING...The airspace will see \npredominately VFR conditions throughout tonight with increasing high \nclouds starting during the overnight hours and continuing through \nChristmas evening ahead of a fast moving winter storm. Snow from \nthis upcoming holiday storm won't start until tomorrow evening, \nresulting in little to no accumulations during this forecast period. \n\n&&\n\n.SLC WATCHES/WARNINGS/ADVISORIES...\nUT...None.\nWY...None.\n&&\n\n$$\n\nPUBLIC...Cunningham\nAVIATION...Peachey/Tekoe\n\nFor more information from NOAA's National Weather Service visit...\nhttp://weather.gov/saltlakecity",
   "url": "https://forecast.weather.gov/product.php?site=SLC&issuedby=SLC&product=AFD"
  },
  "posts": [
@@ -3301,8 +3301,8 @@
   "UAC detail (optional): HTTPError: HTTP Error 401: Unauthorized"
  ],
  "scorecard": {
-  "generated_at": "2026-12-24T12:17-07:00",
-  "generated_utc": "2026-12-24T19:17Z",
+  "generated_at": "2026-12-24T12:29-07:00",
+  "generated_utc": "2026-12-24T19:29Z",
   "timezone": "America/Denver",
   "dates": [
    "2026-12-24",
@@ -4997,7 +4997,7 @@
       "grid_elevation_m": 1381.0,
       "snow_in": {
        "2026-12-24": 0.0,
-       "2026-12-25": 1.65,
+       "2026-12-25": 1.69,
        "2026-12-26": 0.18,
        "2026-12-27": 0.67,
        "2026-12-28": 0.0,
@@ -5033,7 +5033,7 @@
       "open_meteo_implied_ratio": 3.4,
       "open_meteo_daily_in": {
        "2026-12-24": 0.0,
-       "2026-12-25": 1.65,
+       "2026-12-25": 1.69,
        "2026-12-26": 0.07,
        "2026-12-27": 0.78,
        "2026-12-28": 0.0,
@@ -5267,8 +5267,8 @@
         0.118,
         0.157,
         0.039,
-        0.236,
-        0.236,
+        0.039,
+        0.472,
         0.0,
         0.0,
         0.0,
@@ -5827,8 +5827,8 @@
       "elevation_m": 1398.1176,
       "periods": [
        {
-        "name": "Today",
-        "start": "2026-12-24T11:00:00-07:00",
+        "name": "This Afternoon",
+        "start": "2026-12-24T12:00:00-07:00",
         "end": "2026-12-24T18:00:00-07:00",
         "daytime": true,
         "short": "Mostly Sunny",
@@ -8143,7 +8143,7 @@
       "grid_elevation_m": 2586.0,
       "snow_in": {
        "2026-12-24": 0.0,
-       "2026-12-25": 4.45,
+       "2026-12-25": 4.53,
        "2026-12-26": 0.97,
        "2026-12-27": 3.35,
        "2026-12-28": 0.01,
@@ -8179,7 +8179,7 @@
       "open_meteo_implied_ratio": 12.7,
       "open_meteo_daily_in": {
        "2026-12-24": 0.0,
-       "2026-12-25": 4.45,
+       "2026-12-25": 4.53,
        "2026-12-26": 0.42,
        "2026-12-27": 3.9,
        "2026-12-28": 0.0,
@@ -8413,8 +8413,8 @@
         0.354,
         0.236,
         0.079,
-        0.472,
-        0.472,
+        0.079,
+        0.945,
         0.0,
         0.0,
         0.0,
@@ -8973,12 +8973,12 @@
       "elevation_m": 2499.0552,
       "periods": [
        {
-        "name": "Today",
-        "start": "2026-12-24T11:00:00-07:00",
+        "name": "This Afternoon",
+        "start": "2026-12-24T12:00:00-07:00",
         "end": "2026-12-24T18:00:00-07:00",
         "daytime": true,
         "short": "Mostly Sunny",
-        "detailed": "Mostly sunny. High near 20, with temperatures falling to around 15 in the afternoon. Wind chill values as low as 2. West southwest wind around 12 mph."
+        "detailed": "Mostly sunny. High near 20, with temperatures falling to around 15 in the afternoon. Wind chill values as low as 3. West southwest wind around 12 mph."
        },
        {
         "name": "Tonight",
@@ -11289,7 +11289,7 @@
       "grid_elevation_m": 2263.0,
       "snow_in": {
        "2026-12-24": 0.0,
-       "2026-12-25": 2.8,
+       "2026-12-25": 2.83,
        "2026-12-26": 0.83,
        "2026-12-27": 2.95,
        "2026-12-28": 0.01,
@@ -11325,7 +11325,7 @@
       "open_meteo_implied_ratio": 9.8,
       "open_meteo_daily_in": {
        "2026-12-24": 0.0,
-       "2026-12-25": 2.79,
+       "2026-12-25": 2.83,
        "2026-12-26": 0.35,
        "2026-12-27": 3.42,
        "2026-12-28": 0.0,
@@ -11559,8 +11559,8 @@
         0.276,
         0.197,
         0.039,
-        0.335,
-        0.335,
+        0.039,
+        0.669,
         0.0,
         0.0,
         0.0,
@@ -12119,12 +12119,12 @@
       "elevation_m": 2314.956,
       "periods": [
        {
-        "name": "Today",
-        "start": "2026-12-24T11:00:00-07:00",
+        "name": "This Afternoon",
+        "start": "2026-12-24T12:00:00-07:00",
         "end": "2026-12-24T18:00:00-07:00",
         "daytime": true,
         "short": "Mostly Sunny",
-        "detailed": "Mostly sunny. High near 23, with temperatures falling to around 19 in the afternoon. Wind chill values as low as 5. West wind 3 to 8 mph."
+        "detailed": "Mostly sunny. High near 23, with temperatures falling to around 19 in the afternoon. Wind chill values as low as 9. West wind 3 to 8 mph."
        },
        {
         "name": "Tonight",
@@ -12777,7 +12777,7 @@
      "location": "Tony Grove",
      "url": "https://wcc.sc.egov.usda.gov/reportGenerator/view_csv/customSingleStationReport/daily/start_of_period/823:UT:SNTL%7Cid=%22%22%7Cname/-10,0/SNWD::value,WTEQ::value",
      "reported_name": "Tony Grove Lake",
-     "fetched_at": "2026-12-24T12:17-07:00",
+     "fetched_at": "2026-12-24T12:29-07:00",
      "latest_date": "2026-12-24",
      "days": {
       "2026-12-14": {
@@ -12832,7 +12832,7 @@
      "location": "Beaver Mountain",
      "url": "https://wcc.sc.egov.usda.gov/reportGenerator/view_csv/customSingleStationReport/daily/start_of_period/1098:UT:SNTL%7Cid=%22%22%7Cname/-10,0/SNWD::value,WTEQ::value",
      "reported_name": "Usu Doc Daniel",
-     "fetched_at": "2026-12-24T12:17-07:00",
+     "fetched_at": "2026-12-24T12:29-07:00",
      "latest_date": "2026-12-24",
      "days": {
       "2026-12-14": {
@@ -12887,7 +12887,7 @@
      "location": null,
      "url": "https://wcc.sc.egov.usda.gov/reportGenerator/view_csv/customSingleStationReport/daily/start_of_period/1114:UT:SNTL%7Cid=%22%22%7Cname/-10,0/SNWD::value,WTEQ::value",
      "reported_name": "Garden City Summit",
-     "fetched_at": "2026-12-24T12:17-07:00",
+     "fetched_at": "2026-12-24T12:29-07:00",
      "latest_date": "2026-12-24",
      "days": {
       "2026-12-14": {
@@ -12944,7 +12944,7 @@
      "location": "Logan",
      "url": "https://data.rcc-acis.org/StnData?sid=USC00425186&sdate=2026-12-10&edate=2026-12-24&elems=snow,snwd,pcpn&output=csv",
      "reported_name": "LOGAN UTAH ST U",
-     "fetched_at": "2026-12-24T12:17-07:00",
+     "fetched_at": "2026-12-24T12:29-07:00",
      "latest_snow_date": "2026-12-22",
      "days": {
       "2026-12-10": {
