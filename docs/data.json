@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T12:22-07:00",
+ "generated_at": "2026-12-25T12:23-07:00",
  "timezone": "America/Denver",
  "home": {
   "name": "Logan",
@@ -3301,8 +3301,8 @@
   "UAC detail (optional): HTTPError: HTTP Error 401: Unauthorized"
  ],
  "scorecard": {
-  "generated_at": "2026-12-25T12:22-07:00",
-  "generated_utc": "2026-12-25T19:22Z",
+  "generated_at": "2026-12-25T12:23-07:00",
+  "generated_utc": "2026-12-25T19:23Z",
   "timezone": "America/Denver",
   "dates": [
    "2026-12-25",
@@ -5842,7 +5842,7 @@
       "periods": [
        {
         "name": "Christmas Day",
-        "start": "2026-12-25T11:00:00-07:00",
+        "start": "2026-12-25T12:00:00-07:00",
         "end": "2026-12-25T18:00:00-07:00",
         "daytime": true,
         "short": "Chance Light Snow",
@@ -9002,7 +9002,7 @@
       "periods": [
        {
         "name": "Christmas Day",
-        "start": "2026-12-25T11:00:00-07:00",
+        "start": "2026-12-25T12:00:00-07:00",
         "end": "2026-12-25T18:00:00-07:00",
         "daytime": true,
         "short": "Light Snow Likely",
@@ -12162,7 +12162,7 @@
       "periods": [
        {
         "name": "Christmas Day",
-        "start": "2026-12-25T11:00:00-07:00",
+        "start": "2026-12-25T12:00:00-07:00",
         "end": "2026-12-25T18:00:00-07:00",
         "daytime": true,
         "short": "Light Snow Likely",
