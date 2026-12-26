@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T11:22-07:00",
+ "generated_at": "2026-12-26T11:51-07:00",
  "timezone": "America/Denver",
  "home": {
   "name": "Logan",
@@ -8,20 +8,20 @@
     "date": "2026-12-26",
     "name": "Today",
     "hi": 38,
-    "short": "Partly Sunny",
-    "detailed": "Partly sunny. High near 38, with temperatures falling to around 36 in the afternoon. East southeast wind 1 to 6 mph.",
-    "pop": 0,
-    "lo": 29,
+    "short": "Mostly Cloudy",
+    "detailed": "Mostly cloudy. High near 38, with temperatures falling to around 35 in the afternoon. East northeast wind around 3 mph.",
+    "pop": 1,
+    "lo": 28,
     "night_short": "Light Snow Likely",
-    "pop_night": 69
+    "pop_night": 58
    },
    {
     "date": "2026-12-27",
     "name": "Sunday",
-    "hi": 37,
+    "hi": 38,
     "short": "Chance Light Snow then Mostly Sunny",
-    "detailed": "A chance of snow before 8am. Mostly sunny. High near 37, with temperatures falling to around 33 in the afternoon. South southwest wind around 2 mph. Chance of precipitation is 40%. New snow accumulation of less than half an inch possible.",
-    "pop": 35,
+    "detailed": "A chance of snow before 8am. Mostly sunny. High near 38, with temperatures falling to around 32 in the afternoon. Northeast wind around 2 mph. Chance of precipitation is 30%. Little or no snow accumulation expected.",
+    "pop": 32,
     "lo": 18,
     "night_short": "Mostly Clear",
     "pop_night": 0
@@ -31,55 +31,55 @@
     "name": "Monday",
     "hi": 40,
     "short": "Mostly Sunny",
-    "detailed": "Mostly sunny, with a high near 40. East northeast wind 0 to 5 mph.",
+    "detailed": "Mostly sunny, with a high near 40. East wind 0 to 5 mph.",
     "pop": 0,
-    "lo": 24,
+    "lo": 23,
     "night_short": "Mostly Cloudy",
-    "pop_night": 2
+    "pop_night": 0
    },
    {
     "date": "2026-12-29",
     "name": "Tuesday",
-    "hi": 41,
+    "hi": 40,
     "short": "Partly Sunny",
-    "detailed": "Partly sunny, with a high near 41.",
-    "pop": 4,
+    "detailed": "Partly sunny, with a high near 40.",
+    "pop": 5,
     "lo": 28,
-    "night_short": "Partly Cloudy then Slight Chance Light Snow",
-    "pop_night": 23
+    "night_short": "Mostly Cloudy then Slight Chance Light Snow",
+    "pop_night": 22
    },
    {
     "date": "2026-12-30",
     "name": "Wednesday",
     "hi": 44,
     "short": "Chance Rain And Snow",
-    "detailed": "A slight chance of snow before 11am, then a chance of rain and snow between 11am and 2pm, then a chance of rain and snow. Mostly cloudy, with a high near 44.",
-    "pop": 53,
-    "lo": 36,
-    "night_short": "Rain And Snow Likely",
-    "pop_night": 73
+    "detailed": "A slight chance of snow before 11am, then a chance of rain and snow. Mostly cloudy, with a high near 44.",
+    "pop": 50,
+    "lo": 37,
+    "night_short": "Light Rain Likely",
+    "pop_night": 65
    },
    {
     "date": "2026-12-31",
     "name": "Thursday",
     "hi": 45,
-    "short": "Rain And Snow",
-    "detailed": "Rain and snow. Mostly cloudy, with a high near 45.",
-    "pop": 76,
-    "lo": 34,
-    "night_short": "Rain And Snow Likely",
-    "pop_night": 70
+    "short": "Light Rain",
+    "detailed": "Rain before 5pm, then rain and snow likely. Mostly cloudy, with a high near 45.",
+    "pop": 75,
+    "lo": 35,
+    "night_short": "Rain And Snow Likely then Chance Rain And Snow",
+    "pop_night": 71
    },
    {
     "date": "2027-01-01",
     "name": "New Year's Day",
-    "hi": 42,
-    "short": "Rain And Snow Likely",
-    "detailed": "Rain and snow likely. Mostly cloudy, with a high near 42.",
-    "pop": 61,
+    "hi": 45,
+    "short": "Chance Rain And Snow",
+    "detailed": "A chance of rain before 8am, then a chance of rain and snow. Mostly cloudy, with a high near 45.",
+    "pop": 54,
     "lo": 30,
     "night_short": "Chance Rain And Snow",
-    "pop_night": 49
+    "pop_night": 54
    }
   ]
  },
@@ -126,7 +126,7 @@
      "max": 2.7,
      "n": 5,
      "models": {
-      "gfs_seamless": 0.8,
+      "gfs_seamless": 1.1,
       "ncep_nbm_conus": 2.7,
       "ecmwf_ifs025": 1.1,
       "icon_seamless": 2.4,
@@ -223,15 +223,15 @@
     "n": 5
    },
    "d7": {
-    "median": 6.7,
+    "median": 7.0,
     "min": 0.2,
     "max": 23.4,
     "n": 5
    },
    "by_model": {
     "gfs_seamless": {
-     "h72": 0.8,
-     "d7": 6.7
+     "h72": 1.1,
+     "d7": 7.0
     },
     "ncep_nbm_conus": {
      "h72": 2.8,
@@ -267,16 +267,16 @@
    },
    "nws": {
     "days": {
-     "2026-12-26": 0.2,
-     "2026-12-27": 1.6,
+     "2026-12-26": 0.1,
+     "2026-12-27": 0.5,
      "2026-12-28": 0,
      "2026-12-29": 0,
-     "2026-12-30": 3.3,
-     "2026-12-31": 10.9,
-     "2027-01-01": 6.2
+     "2026-12-30": 1.2,
+     "2026-12-31": 5.5,
+     "2027-01-01": 3.9
     },
-    "h72": 1.8,
-    "d7": 22.2,
+    "h72": 0.6,
+    "d7": 11.2,
     "days_covered": 5
    }
   },
@@ -308,12 +308,12 @@
     },
     {
      "date": "2026-12-27",
-     "median": 1.3,
+     "median": 1.6,
      "min": 0.1,
      "max": 3.2,
      "n": 5,
      "models": {
-      "gfs_seamless": 1.3,
+      "gfs_seamless": 1.6,
       "ncep_nbm_conus": 3.2,
       "ecmwf_ifs025": 0.6,
       "icon_seamless": 2.2,
@@ -404,21 +404,21 @@
     }
    ],
    "h72": {
-    "median": 1.3,
+    "median": 1.6,
     "min": 0.1,
     "max": 3.3,
     "n": 5
    },
    "d7": {
-    "median": 7.6,
+    "median": 7.9,
     "min": 0.4,
     "max": 24.8,
     "n": 5
    },
    "by_model": {
     "gfs_seamless": {
-     "h72": 1.3,
-     "d7": 7.6
+     "h72": 1.6,
+     "d7": 7.9
     },
     "ncep_nbm_conus": {
      "h72": 3.3,
@@ -454,16 +454,16 @@
    },
    "nws": {
     "days": {
-     "2026-12-26": 0.3,
-     "2026-12-27": 2.3,
+     "2026-12-26": 0.1,
+     "2026-12-27": 0.7,
      "2026-12-28": 0,
      "2026-12-29": 0,
-     "2026-12-30": 3.7,
-     "2026-12-31": 13.5,
-     "2027-01-01": 7.4
+     "2026-12-30": 1.4,
+     "2026-12-31": 6.0,
+     "2027-01-01": 4.0
     },
-    "h72": 2.5,
-    "d7": 27.1,
+    "h72": 0.8,
+    "d7": 12.2,
     "days_covered": 5
    }
   },
@@ -495,12 +495,12 @@
     },
     {
      "date": "2026-12-27",
-     "median": 1.2,
+     "median": 1.7,
      "min": 0.2,
      "max": 3.2,
      "n": 5,
      "models": {
-      "gfs_seamless": 1.2,
+      "gfs_seamless": 1.7,
       "ncep_nbm_conus": 3.2,
       "ecmwf_ifs025": 1.1,
       "icon_seamless": 2.4,
@@ -591,21 +591,21 @@
     }
    ],
    "h72": {
-    "median": 1.2,
+    "median": 1.7,
     "min": 0.2,
     "max": 3.2,
     "n": 5
    },
    "d7": {
-    "median": 7.0,
+    "median": 7.6,
     "min": 0.2,
     "max": 26.0,
     "n": 5
    },
    "by_model": {
     "gfs_seamless": {
-     "h72": 1.2,
-     "d7": 7.0
+     "h72": 1.7,
+     "d7": 7.6
     },
     "ncep_nbm_conus": {
      "h72": 3.2,
@@ -641,16 +641,16 @@
    },
    "nws": {
     "days": {
-     "2026-12-26": 0.2,
-     "2026-12-27": 2.1,
+     "2026-12-26": 0.4,
+     "2026-12-27": 2.0,
      "2026-12-28": 0,
      "2026-12-29": 0,
-     "2026-12-30": 4.7,
-     "2026-12-31": 14.7,
-     "2027-01-01": 7.8
+     "2026-12-30": 1.7,
+     "2026-12-31": 7.8,
+     "2027-01-01": 5.1
     },
     "h72": 2.3,
-    "d7": 29.4,
+    "d7": 17.0,
     "days_covered": 5
    }
   },
@@ -687,7 +687,7 @@
      "max": 2.2,
      "n": 5,
      "models": {
-      "gfs_seamless": 0.2,
+      "gfs_seamless": 0.3,
       "ncep_nbm_conus": 1.3,
       "ecmwf_ifs025": 0.6,
       "icon_seamless": 2.2,
@@ -784,15 +784,15 @@
     "n": 5
    },
    "d7": {
-    "median": 1.1,
+    "median": 1.3,
     "min": 0.0,
     "max": 9.8,
     "n": 5
    },
    "by_model": {
     "gfs_seamless": {
-     "h72": 0.2,
-     "d7": 1.1
+     "h72": 0.3,
+     "d7": 1.3
     },
     "ncep_nbm_conus": {
      "h72": 1.4,
@@ -855,12 +855,12 @@
     },
     {
      "date": "2026-12-27",
-     "median": 0.6,
+     "median": 0.4,
      "min": 0.2,
      "max": 1.7,
      "n": 5,
      "models": {
-      "gfs_seamless": 0.6,
+      "gfs_seamless": 0.3,
       "ncep_nbm_conus": 1.6,
       "ecmwf_ifs025": 0.4,
       "icon_seamless": 1.7,
@@ -951,21 +951,21 @@
     }
    ],
    "h72": {
-    "median": 0.6,
+    "median": 0.4,
     "min": 0.2,
     "max": 1.7,
     "n": 5
    },
    "d7": {
-    "median": 2.8,
+    "median": 2.6,
     "min": 0.3,
     "max": 11.0,
     "n": 5
    },
    "by_model": {
     "gfs_seamless": {
-     "h72": 0.6,
-     "d7": 2.8
+     "h72": 0.3,
+     "d7": 2.6
     },
     "ncep_nbm_conus": {
      "h72": 1.6,
@@ -1028,12 +1028,12 @@
     },
     {
      "date": "2026-12-27",
-     "median": 1.0,
+     "median": 0.6,
      "min": 0.3,
      "max": 2.5,
      "n": 5,
      "models": {
-      "gfs_seamless": 1.0,
+      "gfs_seamless": 0.4,
       "ncep_nbm_conus": 2.5,
       "ecmwf_ifs025": 0.6,
       "icon_seamless": 1.7,
@@ -1124,21 +1124,21 @@
     }
    ],
    "h72": {
-    "median": 1.0,
+    "median": 0.5,
     "min": 0.3,
     "max": 2.5,
     "n": 5
    },
    "d7": {
-    "median": 7.2,
+    "median": 6.7,
     "min": 0.5,
     "max": 23.1,
     "n": 5
    },
    "by_model": {
     "gfs_seamless": {
-     "h72": 1.0,
-     "d7": 7.2
+     "h72": 0.4,
+     "d7": 6.7
     },
     "ncep_nbm_conus": {
      "h72": 2.5,
@@ -1203,10 +1203,10 @@
      "date": "2026-12-27",
      "median": 0.9,
      "min": 0.1,
-     "max": 1.8,
+     "max": 1.1,
      "n": 5,
      "models": {
-      "gfs_seamless": 1.8,
+      "gfs_seamless": 1.0,
       "ncep_nbm_conus": 0.9,
       "ecmwf_ifs025": 1.1,
       "icon_seamless": 0.4,
@@ -1299,7 +1299,7 @@
    "h72": {
     "median": 0.9,
     "min": 0.1,
-    "max": 1.8,
+    "max": 1.1,
     "n": 5
    },
    "d7": {
@@ -1310,8 +1310,8 @@
    },
    "by_model": {
     "gfs_seamless": {
-     "h72": 1.8,
-     "d7": 2.9
+     "h72": 1.0,
+     "d7": 2.1
     },
     "ncep_nbm_conus": {
      "h72": 0.9,
@@ -1359,11 +1359,11 @@
     {
      "date": "2026-12-26",
      "median": 0.3,
-     "min": 0.2,
-     "max": 1.3,
+     "min": 0.0,
+     "max": 0.7,
      "n": 5,
      "models": {
-      "gfs_seamless": 1.3,
+      "gfs_seamless": 0.0,
       "ncep_nbm_conus": 0.3,
       "ecmwf_ifs025": 0.2,
       "icon_seamless": 0.3,
@@ -1375,11 +1375,11 @@
     {
      "date": "2026-12-27",
      "median": 1.5,
-     "min": 0.9,
+     "min": 0.4,
      "max": 2.6,
      "n": 5,
      "models": {
-      "gfs_seamless": 1.1,
+      "gfs_seamless": 0.4,
       "ncep_nbm_conus": 2.6,
       "ecmwf_ifs025": 1.9,
       "icon_seamless": 1.5,
@@ -1470,21 +1470,21 @@
     }
    ],
    "h72": {
-    "median": 2.0,
-    "min": 1.5,
+    "median": 1.8,
+    "min": 0.4,
     "max": 2.9,
     "n": 5
    },
    "d7": {
     "median": 16.7,
     "min": 1.7,
-    "max": 19.5,
+    "max": 18.9,
     "n": 5
    },
    "by_model": {
     "gfs_seamless": {
-     "h72": 2.4,
-     "d7": 19.5
+     "h72": 0.4,
+     "d7": 17.5
     },
     "ncep_nbm_conus": {
      "h72": 2.9,
@@ -1533,12 +1533,12 @@
     },
     {
      "date": "2026-12-27",
-     "median": 1.5,
+     "median": 1.6,
      "min": 0.3,
      "max": 1.8,
      "n": 5,
      "models": {
-      "gfs_seamless": 0.9,
+      "gfs_seamless": 1.6,
       "ncep_nbm_conus": 1.8,
       "ecmwf_ifs025": 0.3,
       "icon_seamless": 1.5,
@@ -1629,21 +1629,21 @@
     }
    ],
    "h72": {
-    "median": 1.5,
+    "median": 1.6,
     "min": 0.3,
     "max": 1.9,
     "n": 5
    },
    "d7": {
-    "median": 4.7,
+    "median": 5.0,
     "min": 1.8,
     "max": 24.8,
     "n": 5
    },
    "by_model": {
     "gfs_seamless": {
-     "h72": 0.9,
-     "d7": 4.3
+     "h72": 1.6,
+     "d7": 5.0
     },
     "ncep_nbm_conus": {
      "h72": 1.9,
@@ -1706,12 +1706,12 @@
     },
     {
      "date": "2026-12-27",
-     "median": 1.5,
+     "median": 1.6,
      "min": 0.3,
      "max": 1.9,
      "n": 5,
      "models": {
-      "gfs_seamless": 0.9,
+      "gfs_seamless": 1.6,
       "ncep_nbm_conus": 1.9,
       "ecmwf_ifs025": 0.3,
       "icon_seamless": 1.5,
@@ -1802,21 +1802,21 @@
     }
    ],
    "h72": {
-    "median": 1.5,
+    "median": 1.6,
     "min": 0.3,
     "max": 2.0,
     "n": 5
    },
    "d7": {
-    "median": 4.7,
+    "median": 5.0,
     "min": 1.8,
     "max": 25.7,
     "n": 5
    },
    "by_model": {
     "gfs_seamless": {
-     "h72": 0.9,
-     "d7": 4.3
+     "h72": 1.6,
+     "d7": 5.0
     },
     "ncep_nbm_conus": {
      "h72": 2.0,
@@ -1884,7 +1884,7 @@
      "max": 1.7,
      "n": 5,
      "models": {
-      "gfs_seamless": 0.9,
+      "gfs_seamless": 1.6,
       "ncep_nbm_conus": 1.5,
       "ecmwf_ifs025": 0.4,
       "icon_seamless": 1.5,
@@ -1975,21 +1975,21 @@
     }
    ],
    "h72": {
-    "median": 1.5,
+    "median": 1.6,
     "min": 0.4,
     "max": 1.8,
     "n": 5
    },
    "d7": {
-    "median": 7.1,
+    "median": 7.8,
     "min": 2.1,
     "max": 23.5,
     "n": 5
    },
    "by_model": {
     "gfs_seamless": {
-     "h72": 0.9,
-     "d7": 7.1
+     "h72": 1.6,
+     "d7": 7.8
     },
     "ncep_nbm_conus": {
      "h72": 1.6,
@@ -2057,7 +2057,7 @@
      "max": 1.7,
      "n": 5,
      "models": {
-      "gfs_seamless": 0.6,
+      "gfs_seamless": 1.3,
       "ncep_nbm_conus": 1.3,
       "ecmwf_ifs025": 0.4,
       "icon_seamless": 1.5,
@@ -2154,15 +2154,15 @@
     "n": 5
    },
    "d7": {
-    "median": 6.9,
+    "median": 7.6,
     "min": 2.1,
     "max": 23.5,
     "n": 5
    },
    "by_model": {
     "gfs_seamless": {
-     "h72": 0.6,
-     "d7": 6.9
+     "h72": 1.3,
+     "d7": 7.6
     },
     "ncep_nbm_conus": {
      "h72": 1.4,
@@ -2230,7 +2230,7 @@
      "max": 1.5,
      "n": 5,
      "models": {
-      "gfs_seamless": 0.5,
+      "gfs_seamless": 0.9,
       "ncep_nbm_conus": 0.7,
       "ecmwf_ifs025": 0.7,
       "icon_seamless": 1.5,
@@ -2327,15 +2327,15 @@
     "n": 5
    },
    "d7": {
-    "median": 2.9,
+    "median": 3.3,
     "min": 0.3,
     "max": 16.9,
     "n": 5
    },
    "by_model": {
     "gfs_seamless": {
-     "h72": 0.5,
-     "d7": 2.9
+     "h72": 0.9,
+     "d7": 3.3
     },
     "ncep_nbm_conus": {
      "h72": 0.7,
@@ -2384,12 +2384,12 @@
     },
     {
      "date": "2026-12-27",
-     "median": 1.5,
+     "median": 1.6,
      "min": 0.3,
      "max": 2.0,
      "n": 5,
      "models": {
-      "gfs_seamless": 0.9,
+      "gfs_seamless": 1.6,
       "ncep_nbm_conus": 2.0,
       "ecmwf_ifs025": 0.3,
       "icon_seamless": 1.5,
@@ -2480,21 +2480,21 @@
     }
    ],
    "h72": {
-    "median": 1.5,
+    "median": 1.6,
     "min": 0.3,
     "max": 2.0,
     "n": 5
    },
    "d7": {
-    "median": 4.7,
+    "median": 5.0,
     "min": 1.8,
     "max": 19.9,
     "n": 5
    },
    "by_model": {
     "gfs_seamless": {
-     "h72": 0.9,
-     "d7": 4.3
+     "h72": 1.6,
+     "d7": 5.0
     },
     "ncep_nbm_conus": {
      "h72": 2.0,
@@ -2562,7 +2562,7 @@
      "max": 1.7,
      "n": 5,
      "models": {
-      "gfs_seamless": 0.6,
+      "gfs_seamless": 1.5,
       "ncep_nbm_conus": 1.7,
       "ecmwf_ifs025": 0.3,
       "icon_seamless": 1.5,
@@ -2659,15 +2659,15 @@
     "n": 5
    },
    "d7": {
-    "median": 4.7,
+    "median": 4.8,
     "min": 1.8,
     "max": 23.4,
     "n": 5
    },
    "by_model": {
     "gfs_seamless": {
-     "h72": 0.6,
-     "d7": 4.0
+     "h72": 1.5,
+     "d7": 4.8
     },
     "ncep_nbm_conus": {
      "h72": 1.7,
@@ -2714,12 +2714,12 @@
    "days": [
     {
      "date": "2026-12-26",
-     "median": 0.2,
+     "median": 0.4,
      "min": 0.1,
      "max": 1.3,
      "n": 5,
      "models": {
-      "gfs_seamless": 0.2,
+      "gfs_seamless": 0.7,
       "ncep_nbm_conus": 0.4,
       "ecmwf_ifs025": 0.2,
       "icon_seamless": 1.3,
@@ -2731,11 +2731,11 @@
     {
      "date": "2026-12-27",
      "median": 3.1,
-     "min": 1.8,
+     "min": 1.7,
      "max": 7.6,
      "n": 5,
      "models": {
-      "gfs_seamless": 2.3,
+      "gfs_seamless": 1.7,
       "ncep_nbm_conus": 7.6,
       "ecmwf_ifs025": 3.1,
       "icon_seamless": 5.8,
@@ -2839,7 +2839,7 @@
    },
    "by_model": {
     "gfs_seamless": {
-     "h72": 2.3,
+     "h72": 2.2,
      "d7": 10.6
     },
     "ncep_nbm_conus": {
@@ -2904,11 +2904,11 @@
     {
      "date": "2026-12-27",
      "median": 4.1,
-     "min": 2.5,
+     "min": 2.1,
      "max": 5.1,
      "n": 5,
      "models": {
-      "gfs_seamless": 2.5,
+      "gfs_seamless": 2.1,
       "ncep_nbm_conus": 5.1,
       "ecmwf_ifs025": 4.1,
       "icon_seamless": 4.3,
@@ -3000,20 +3000,20 @@
    ],
    "h72": {
     "median": 4.2,
-    "min": 2.5,
+    "min": 2.1,
     "max": 5.2,
     "n": 5
    },
    "d7": {
-    "median": 23.7,
+    "median": 23.3,
     "min": 10.2,
     "max": 31.0,
     "n": 5
    },
    "by_model": {
     "gfs_seamless": {
-     "h72": 2.5,
-     "d7": 23.7
+     "h72": 2.1,
+     "d7": 23.3
     },
     "ncep_nbm_conus": {
      "h72": 5.2,
@@ -3077,11 +3077,11 @@
     {
      "date": "2026-12-27",
      "median": 3.4,
-     "min": 3.0,
+     "min": 2.7,
      "max": 5.2,
      "n": 5,
      "models": {
-      "gfs_seamless": 3.0,
+      "gfs_seamless": 2.7,
       "ncep_nbm_conus": 5.2,
       "ecmwf_ifs025": 3.1,
       "icon_seamless": 5.2,
@@ -3173,20 +3173,20 @@
    ],
    "h72": {
     "median": 3.6,
-    "min": 3.0,
+    "min": 2.7,
     "max": 6.1,
     "n": 5
    },
    "d7": {
-    "median": 21.3,
+    "median": 21.0,
     "min": 8.2,
     "max": 30.4,
     "n": 5
    },
    "by_model": {
     "gfs_seamless": {
-     "h72": 3.0,
-     "d7": 21.3
+     "h72": 2.7,
+     "d7": 21.0
     },
     "ncep_nbm_conus": {
      "h72": 5.3,
@@ -3240,19 +3240,19 @@
  "nws_alerts": [],
  "discussion": {
   "office": "SLC",
-  "issued": "2026-12-26T11:34:00+00:00",
-  "key_messages": "- Light snow will once again be possible Saturday night into Sunday morning as another quick moving system moves through. Any accumulations are expected to be modest, with limited impacts. - A strong deepening Pacific system will result in unsettled conditions from midweek into the weekend. This system is anticipated to initially be more mild in nature, favoring valley rain and accumulating mountain snow, as well as enhanced winds/gusts.",
+  "issued": "2026-12-26T18:25:00+00:00",
+  "key_messages": "- Light snow will once again be possible Saturday night into Sunday morning as another quick moving system moves through. Any accumulations are expected to be minimal, with limited impacts. - Unsettled conditions are expected during the second half of the week ahead of a strong Pacific system. This system is anticipated to initially be more mild in nature, favoring valley rain and accumulating mountain snow, as well as enhanced southwesterly winds/gusts.",
   "synopsis": null,
   "short_term": null,
   "long_term": null,
-  "discussion": "A quick moving system continues to ripple through the area this evening. Radar continues to pick up on some light returns, but observations show light snow at best. Activity will further wane pushing deeper into the overnight hours. While some light accumulations will remain possible in the northern mountains, do not anticipate much if any low elevation snow impacts. Overnight temperatures are expected to drop/remain below freezing at most locations though, so untreated wet roadways may become slick in spots. A transient ridge will bring drier and milder conditions to the region Saturday before the next quick moving shortwave trough pushes in. Much like the Christmas system, this appears quite limited in terms of moisture. While it will be capable of light snow Saturday night into early Sunday, low elevation accumulation potential looks minimal, and even the mountains look unlikely to see much more than a couple of inches or so. However, if it trends wetter, wouldn't rule out a trace or so at some lower elevations, especially at areas further north. A broad trough will deepen across the northeast Pacific early next week. Initially, this will help shift another ridge through overhead, once again bringing dry weather and maintaining mild conditions. Thereafter, uncertainty increases. Models have continued to trend towards yet another quick moving embedded shortwave impulse slipping through Tuesday, though lower level moisture looks meager at best. Specific details remain murky, but models then continue to support the broader trough enhancing moist southwesterly flow into the Pacific coast and through the Great Basin from midweek on into the weekend. One remaining question though is just how much moisture is pulled out moving over the Sierra-Nevada Mountains and actually makes it through the Great Basin and into the local forecast region. Overall, deterministic and ensemble guidance currently suggest potential for a fairly robust plume of available moisture, albeit with some timing differences. With the milder southwest flow, snow levels are forecast to quickly climb into the 6000-7000 ft range, supporting valley rain and mountain snow. Given potential for prolonged moist and strong jet flow though, mountain accumulations areawide could be somewhat substantial over a period of a few days. Again though, confidence in details remain low, and there is a good bit of spread in guidance. For example, the NBM 10th percentile water amounts in the Upper Cottonwoods/northern Utah mountains are only around 0.10\" to 0.20\", while the 90th percentile is more on the order of 2\" to 3\" of water, and across a wider area. Once again, trends bear watching as the higher end scenarios would result in fairly substantial mountain snow accumulation. Aside from precipitation, the strong deep southwest flow will also enhance area winds and gusts. As typical, the signal so far is most pronounced over western to central valleys, and the West Desert region in particular. Current NBM mean winds contain widespread gusts around 30-45 mph, and around a 40-70% chance of periods of wind gusts in excess of 45 mph Wednesday and Thursday. Winds will start to trend downward once the trough finally begins to migrate inland and the enhanced southwesterly flow decreases. Uncertainty further increases moving into the weekend given differences on the evolution of the large scale trough, especially at this time range. Generally, models support the trough progressing inland in some fashion, but differ in if/where it cuts off, or if it progresses as a more cohesive wave. The latter scenario would likely maintain more moisture and produce a better tap of cold air, allowing snow levels to once again fall. Being over a week out, would not put too much confidence in any one solution though.",
+  "discussion": "Dry conditions are expected today as a brief area of high pressure passes overhead. Although a couple of degrees of warming is expected across higher terrain, valleys will struggle to increase by much at all given persistent cold pools that have developed over the past couple of days. Increasing high to mid- level clouds will also limit warming. A weak storm system will move through the area tonight, bringing light snow showers to primarily northern/central Utah and southwest Wyoming between roughly midnight and noon Sunday. Little to no snow accumulations are expected, with an inch or two at best across the northern mountains. Yet another shortwave trough will sweep through the area on Tuesday following another brief period of high pressure late Sunday through Monday. This system looks to be even drier than the couple of shortwaves that will have moved through this weekend, with little to no precipitation expected. In general, conditions will remain fairly dry through at least Tuesday with temperatures hovering near to just above normal. Aside from the weak trough moving through on Tuesday, large-scale southwesterly flow will begin to develop across the Great Basin early in the week. This flow will become increasingly moist as an atmospheric river landfalls in California, associated with a strong and deepening trough over the northeastern Pacific. These southwesterly winds will likely be strongest across western Utah, peaking Wednesday and Thursday with ensemble 700-mb winds at 45-55kts. At the surface, this translates to a 40-70% chance of wind gusts exceeding 45 mph across western valleys. Precipitation may begin as early as Wednesday across Utah and southwest Wyoming, however the heaviest precipitation isn't expected until sometime between Thursday and Saturday. Initially, low-level moisture may be blocked by the Sierra Nevada, with ensemble guidance favoring lighter precipitation statewide on Wednesday and potentially into Thursday, too. As the main plume of moisture shifts southward as the parent trough inches closer, this will likely allow more moisture to infiltrate into Utah, resulting in higher QPF later in the week. However, confidence decreases greatly heading into late Friday/Saturday given model uncertainty in whether or not (and when/where) that trough splits as it pushes through the western US. This will ultimately impact rain/snow totals particularly regarding precipitation intensity heading into the weekend. Overall, model consensus favors valley rain and mountain snow for the majority of the event with snow levels around 6000-7000ft. Areas near Brian Head, Provo Canyon, and other southwesterly to southerly-favored areas could see significant orographic enhancement, though QPF/snowfall spread remains high even for these areas. For example, the NBM 25th-75th percentile spread for Brian Head QPF ranges between 1.60-3.80\" over a three- day period...which has trended upwards since yesterday. Other locations will see less, with a 0.15-1.00\" spread in Salt Lake City. The upper-end of totals could occur if precipitation is more persistent, whereas the lower-end could occur if there are more breaks in precipitation like the deterministic EC favors.",
   "headings": [
-   "KEY MESSAGES, ISSUED 920 PM MST FRI DEC 25 2026",
-   "DISCUSSION, ISSUED 920 PM MST FRI DEC 25 2026",
+   "KEY MESSAGES",
+   "DISCUSSION",
    "AVIATION",
    "SLC WATCHES/WARNINGS/ADVISORIES"
   ],
-  "text": "000\nFXUS65 KSLC 261134\nAFDSLC\n\nArea Forecast Discussion\nNational Weather Service Salt Lake City UT\n434 AM MST Sat Dec 26 2026\n\n.KEY MESSAGES, Issued 920 PM MST Fri Dec 25 2026...\n\n\n- Light snow will once again be possible Saturday night into\n  Sunday morning as another quick moving system moves through. Any\n  accumulations are expected to be modest, with limited impacts.\n\n- A strong deepening Pacific system will result in unsettled\n  conditions from midweek into the weekend. This system is\n  anticipated to initially be more mild in nature, favoring \n  valley rain and accumulating mountain snow, as well as enhanced \n  winds/gusts.\n\n&&\n\n.DISCUSSION, Issued 920 PM MST Fri Dec 25 2026...\nA quick moving system continues to ripple through the \narea this evening. Radar continues to pick up on some light \nreturns, but observations show light snow at best. Activity will \nfurther wane pushing deeper into the overnight hours. While some \nlight accumulations will remain possible in the northern \nmountains, do not anticipate much if any low elevation snow \nimpacts. Overnight temperatures are expected to drop/remain below \nfreezing at most locations though, so untreated wet roadways may \nbecome slick in spots.\n\nA transient ridge will bring drier and milder conditions to the \nregion Saturday before the next quick moving shortwave trough \npushes in. Much like the Christmas system, this appears quite \nlimited in terms of moisture. While it will be capable of light \nsnow Saturday night into early Sunday, low elevation accumulation \npotential looks minimal, and even the mountains look unlikely to \nsee much more than a couple of inches or so. However, if it trends\nwetter, wouldn't rule out a trace or so at some lower elevations,\nespecially at areas further north.\n\nA broad trough will deepen across the northeast Pacific early \nnext week. Initially, this will help shift another ridge through \noverhead, once again bringing dry weather and maintaining mild \nconditions. Thereafter, uncertainty increases. Models have \ncontinued to trend towards yet another quick moving embedded \nshortwave impulse slipping through Tuesday, though lower level \nmoisture looks meager at best. Specific details remain murky, but\nmodels then continue to support the broader trough enhancing \nmoist southwesterly flow into the Pacific coast and through the \nGreat Basin from midweek on into the weekend. One remaining \nquestion though is just how much moisture is pulled out moving \nover the Sierra-Nevada Mountains and actually makes it through the\nGreat Basin and into the local forecast region. \n\nOverall, deterministic and ensemble guidance currently suggest \npotential for a fairly robust plume of available moisture, albeit \nwith some timing differences. With the milder southwest flow, snow\nlevels are forecast to quickly climb into the 6000-7000 ft range,\nsupporting valley rain and mountain snow. Given potential for \nprolonged moist and strong jet flow though, mountain accumulations\nareawide could be somewhat substantial over a period of a few \ndays. Again though, confidence in details remain low, and there is\na good bit of spread in guidance. For example, the NBM 10th \npercentile water amounts in the Upper Cottonwoods/northern Utah \nmountains are only around 0.10\" to 0.20\", while the 90th \npercentile is more on the order of 2\" to 3\" of water, and across a\nwider area. Once again, trends bear watching as the higher end \nscenarios would result in fairly substantial mountain snow \naccumulation.\n\nAside from precipitation, the strong deep southwest flow will \nalso enhance area winds and gusts. As typical, the signal so far \nis most pronounced over western to central valleys, and the West \nDesert region in particular. Current NBM mean winds contain \nwidespread gusts around 30-45 mph, and around a 40-70% chance of \nperiods of wind gusts in excess of 45 mph Wednesday and Thursday. \nWinds will start to trend downward once the trough finally begins \nto migrate inland and the enhanced southwesterly flow decreases.\n\nUncertainty further increases moving into the weekend given \ndifferences on the evolution of the large scale trough, especially\nat this time range. Generally, models support the trough \nprogressing inland in some fashion, but differ in if/where it cuts\noff, or if it progresses as a more cohesive wave. The latter \nscenario would likely maintain more moisture and produce a better \ntap of cold air, allowing snow levels to once again fall. Being \nover a week out, would not put too much confidence in any one \nsolution though.\n\n\n\n&&\n\n.AVIATION...\nKSLC...The SLC terminal will see VFR conditions throughout the day \nwith increasing clouds during the afternoon and evening. Southerly \nwinds are expected to shift to the northwest between 20Z and 22Z. \nThere is a 30 percent chance winds will be southerly throughout the \nday. \n\nREST OF UTAH AND SOUTHWEST WYOMING...VFR conditions are expected to \nprevail across the airspace throughout the day. The exception is for \nisolated pockets of northern Utah and southwest Wyoming, including \nKEVW, which will see MVFR conditions in stratus, rising to VFR \nbetween 15Z and 17Z. \n\n&&\n\n.SLC WATCHES/WARNINGS/ADVISORIES...\nUT...None.\nWY...None.\n&&\n\n$$\n\nPUBLIC...Warthen\nAVIATION...Traphagan\n\nFor more information from NOAA's National Weather Service visit...\nhttp://weather.gov/saltlakecity",
+  "text": "000\nFXUS65 KSLC 261825\nAFDSLC\n\nArea Forecast Discussion\nNational Weather Service Salt Lake City UT\n1125 AM MST Sat Dec 26 2026\n\n.KEY MESSAGES...\n\n- Light snow will once again be possible Saturday night into\n  Sunday morning as another quick moving system moves through. Any\n  accumulations are expected to be minimal, with limited impacts.\n\n- Unsettled conditions are expected during the second half of the\n  week ahead of a strong Pacific system. This system is\n  anticipated to initially be more mild in nature, favoring valley\n  rain and accumulating mountain snow, as well as enhanced\n  southwesterly winds/gusts.\n\n&&\n\n.DISCUSSION...Dry conditions are expected today as a brief area of\nhigh pressure passes overhead. Although a couple of degrees of\nwarming is expected across higher terrain, valleys will struggle\nto increase by much at all given persistent cold pools that have\ndeveloped over the past couple of days. Increasing high to mid-\nlevel clouds will also limit warming. A weak storm system will\nmove through the area tonight, bringing light snow showers to\nprimarily northern/central Utah and southwest Wyoming between\nroughly midnight and noon Sunday. Little to no snow accumulations\nare expected, with an inch or two at best across the northern\nmountains.\n\nYet another shortwave trough will sweep through the area on\nTuesday following another brief period of high pressure late\nSunday through Monday. This system looks to be even drier than the\ncouple of shortwaves that will have moved through this weekend,\nwith little to no precipitation expected. In general, conditions\nwill remain fairly dry through at least Tuesday with temperatures\nhovering near to just above normal.\n\nAside from the weak trough moving through on Tuesday, large-scale\nsouthwesterly flow will begin to develop across the Great Basin\nearly in the week. This flow will become increasingly moist as an\natmospheric river landfalls in California, associated with a\nstrong and deepening trough over the northeastern Pacific. These\nsouthwesterly winds will likely be strongest across western Utah,\npeaking Wednesday and Thursday with ensemble 700-mb winds at \n45-55kts. At the surface, this translates to a 40-70% chance of \nwind gusts exceeding 45 mph across western valleys.\n\nPrecipitation may begin as early as Wednesday across Utah and\nsouthwest Wyoming, however the heaviest precipitation isn't\nexpected until sometime between Thursday and Saturday. Initially,\nlow-level moisture may be blocked by the Sierra Nevada, with\nensemble guidance favoring lighter precipitation statewide on\nWednesday and potentially into Thursday, too. As the main plume \nof moisture shifts southward as the parent trough inches closer,\nthis will likely allow more moisture to infiltrate into Utah,\nresulting in higher QPF later in the week. However, confidence\ndecreases greatly heading into late Friday/Saturday given model\nuncertainty in whether or not (and when/where) that trough \nsplits as it pushes through the western US. This will ultimately \nimpact rain/snow totals particularly regarding precipitation \nintensity heading into the weekend. \n\nOverall, model consensus favors valley rain and mountain snow for\nthe majority of the event with snow levels around 6000-7000ft. \nAreas near Brian Head, Provo Canyon, and other southwesterly to \nsoutherly-favored areas could see significant orographic \nenhancement, though QPF/snowfall spread remains high even for \nthese areas. For example, the NBM 25th-75th percentile spread for \nBrian Head QPF ranges between 1.60-3.80\" over a three- day \nperiod...which has trended upwards since yesterday. Other \nlocations will see less, with a 0.15-1.00\" spread in Salt Lake \nCity. The upper-end of totals could occur if precipitation is more\npersistent, whereas the lower-end could occur if there are more \nbreaks in precipitation like the deterministic EC favors.\n \n&&\n\n.AVIATION...\n\nKSLC...VFR conditions will prevail at the KSLC terminal through most \nof the TAF period, with increasing clouds and lowering ceiling late \nthis afternoon into the evening. The winds are predominantly \nsoutherly but could briefly switch to northerly flow between 20Z \nand 22Z. There is a chance of snow developing over northern and \ncentral Utah tonight into Sunday morning, bringing the potential \nof MVFR conditions. Northerly winds are expected to return around \n18Z tomorrow.\n\nREST OF UTAH AND SOUTHWEST WYOMING...VFR conditions are expected \nduring this afternoon across the airspace with increasing clouds.\nThere is a chance of snow developing over northern and central Utah \ntonight into Sunday morning, bringing chances of MVFR conditions \nat northern and central terminals. Conditions are expected to \nimprove to VFR between 15Z and 17Z.\n\n&&\n\n.SLC WATCHES/WARNINGS/ADVISORIES...\nUT...None.\nWY...None.\n&&\n\n$$\n\nPUBLIC...Cunningham\nAVIATION...Tekoe\n\nFor more information from NOAA's National Weather Service visit...\nhttp://weather.gov/saltlakecity",
   "url": "https://forecast.weather.gov/product.php?site=SLC&issuedby=SLC&product=AFD"
  },
  "posts": [
@@ -3274,7 +3274,7 @@
   }
  ],
  "take": null,
- "rules_take": "Beaver Mountain: the forecasts put <1\u201323 in. over the next 7 days (middle 7 in.), and they disagree a lot. About 1 in. of that lands in the next 72 hours. The NWS forecasters have 22 in. for the week.",
+ "rules_take": "Beaver Mountain: the forecasts put <1\u201323 in. over the next 7 days (middle 7 in.), and they disagree a lot. About 1 in. of that lands in the next 72 hours. The NWS forecasters have 11 in. for the week.",
  "alerts_active": [],
  "thresholds": {
   "local_72h_in": 8,
@@ -3295,8 +3295,8 @@
   "UAC detail (optional): HTTPError: HTTP Error 401: Unauthorized"
  ],
  "scorecard": {
-  "generated_at": "2026-12-26T11:22-07:00",
-  "generated_utc": "2026-12-26T18:22Z",
+  "generated_at": "2026-12-26T11:51-07:00",
+  "generated_utc": "2026-12-26T18:51Z",
   "timezone": "America/Denver",
   "dates": [
    "2026-12-26",
@@ -3316,7 +3316,7 @@
    "2027-01-09"
   ],
   "model_ids": {
-   "GFS": "ncep_gfs_global",
+   "GFS": "gfs_global",
    "ECMWF": "ecmwf_ifs025",
    "ICON": "icon_seamless",
    "GEM": "gem_seamless",
@@ -3329,7 +3329,7 @@
     "lon": -111.8338,
     "models": {
      "GFS": {
-      "model_id": "ncep_gfs_global",
+      "model_id": "gfs_global",
       "grid_elevation_m": 1381.0,
       "snow_in": {
        "2026-12-26": 0.18,
@@ -5831,16 +5831,16 @@
     },
     "nws": {
      "text": {
-      "updated": "2026-12-26T06:31:28+00:00",
+      "updated": "2026-12-26T18:31:27+00:00",
       "elevation_m": 1398.1176,
       "periods": [
        {
         "name": "Today",
-        "start": "2026-12-26T10:00:00-07:00",
+        "start": "2026-12-26T11:00:00-07:00",
         "end": "2026-12-26T18:00:00-07:00",
         "daytime": true,
-        "short": "Partly Sunny",
-        "detailed": "Partly sunny. High near 38, with temperatures falling to around 36 in the afternoon. East southeast wind 1 to 6 mph."
+        "short": "Mostly Cloudy",
+        "detailed": "Mostly cloudy. High near 38, with temperatures falling to around 35 in the afternoon. East northeast wind around 3 mph."
        },
        {
         "name": "Tonight",
@@ -5848,7 +5848,7 @@
         "end": "2026-12-27T06:00:00-07:00",
         "daytime": false,
         "short": "Light Snow Likely",
-        "detailed": "Snow likely after 11pm. Cloudy. Low around 29, with temperatures rising to around 31 overnight. South southeast wind around 3 mph. Chance of precipitation is 70%. New snow accumulation of less than half an inch possible."
+        "detailed": "Snow likely after 11pm. Cloudy. Low around 28, with temperatures rising to around 30 overnight. Southeast wind around 3 mph. Chance of precipitation is 60%. Little or no snow accumulation expected."
        },
        {
         "name": "Sunday",
@@ -5856,7 +5856,7 @@
         "end": "2026-12-27T18:00:00-07:00",
         "daytime": true,
         "short": "Chance Light Snow then Mostly Sunny",
-        "detailed": "A chance of snow before 8am. Mostly sunny. High near 37, with temperatures falling to around 33 in the afternoon. South southwest wind around 2 mph. Chance of precipitation is 40%. New snow accumulation of less than half an inch possible."
+        "detailed": "A chance of snow before 8am. Mostly sunny. High near 38, with temperatures falling to around 32 in the afternoon. Northeast wind around 2 mph. Chance of precipitation is 30%. Little or no snow accumulation expected."
        },
        {
         "name": "Sunday Night",
@@ -5864,7 +5864,7 @@
         "end": "2026-12-28T06:00:00-07:00",
         "daytime": false,
         "short": "Mostly Clear",
-        "detailed": "Mostly clear, with a low around 18. East southeast wind around 5 mph."
+        "detailed": "Mostly clear, with a low around 18. East southeast wind around 3 mph."
        },
        {
         "name": "Monday",
@@ -5872,7 +5872,7 @@
         "end": "2026-12-28T18:00:00-07:00",
         "daytime": true,
         "short": "Mostly Sunny",
-        "detailed": "Mostly sunny, with a high near 40. East northeast wind 0 to 5 mph."
+        "detailed": "Mostly sunny, with a high near 40. East wind 0 to 5 mph."
        },
        {
         "name": "Monday Night",
@@ -5880,7 +5880,7 @@
         "end": "2026-12-29T06:00:00-07:00",
         "daytime": false,
         "short": "Mostly Cloudy",
-        "detailed": "Mostly cloudy, with a low around 24."
+        "detailed": "Mostly cloudy, with a low around 23."
        },
        {
         "name": "Tuesday",
@@ -5888,15 +5888,15 @@
         "end": "2026-12-29T18:00:00-07:00",
         "daytime": true,
         "short": "Partly Sunny",
-        "detailed": "Partly sunny, with a high near 41."
+        "detailed": "Partly sunny, with a high near 40."
        },
        {
         "name": "Tuesday Night",
         "start": "2026-12-29T18:00:00-07:00",
         "end": "2026-12-30T06:00:00-07:00",
         "daytime": false,
-        "short": "Partly Cloudy then Slight Chance Light Snow",
-        "detailed": "A slight chance of snow after 5am. Partly cloudy, with a low around 28."
+        "short": "Mostly Cloudy then Slight Chance Light Snow",
+        "detailed": "A slight chance of snow after 5am. Mostly cloudy, with a low around 28."
        },
        {
         "name": "Wednesday",
@@ -5904,39 +5904,39 @@
         "end": "2026-12-30T18:00:00-07:00",
         "daytime": true,
         "short": "Chance Rain And Snow",
-        "detailed": "A slight chance of snow before 11am, then a chance of rain and snow between 11am and 2pm, then a chance of rain and snow. Mostly cloudy, with a high near 44."
+        "detailed": "A slight chance of snow before 11am, then a chance of rain and snow. Mostly cloudy, with a high near 44."
        },
        {
         "name": "Wednesday Night",
         "start": "2026-12-30T18:00:00-07:00",
         "end": "2026-12-31T06:00:00-07:00",
         "daytime": false,
-        "short": "Rain And Snow Likely",
-        "detailed": "A chance of rain before 8pm, then rain and snow likely between 8pm and 5am, then rain and snow likely. Mostly cloudy, with a low around 36."
+        "short": "Light Rain Likely",
+        "detailed": "Rain likely. Mostly cloudy, with a low around 37."
        },
        {
         "name": "Thursday",
         "start": "2026-12-31T06:00:00-07:00",
         "end": "2026-12-31T18:00:00-07:00",
         "daytime": true,
-        "short": "Rain And Snow",
-        "detailed": "Rain and snow. Mostly cloudy, with a high near 45."
+        "short": "Light Rain",
+        "detailed": "Rain before 5pm, then rain and snow likely. Mostly cloudy, with a high near 45."
        },
        {
         "name": "Thursday Night",
         "start": "2026-12-31T18:00:00-07:00",
         "end": "2027-01-01T06:00:00-07:00",
         "daytime": false,
-        "short": "Rain And Snow Likely",
-        "detailed": "Rain and snow likely. Mostly cloudy, with a low around 34."
+        "short": "Rain And Snow Likely then Chance Rain And Snow",
+        "detailed": "Rain and snow likely before 11pm, then a chance of rain and snow. Mostly cloudy, with a low around 35."
        },
        {
         "name": "New Year's Day",
         "start": "2027-01-01T06:00:00-07:00",
         "end": "2027-01-01T18:00:00-07:00",
         "daytime": true,
-        "short": "Rain And Snow Likely",
-        "detailed": "Rain and snow likely. Mostly cloudy, with a high near 42."
+        "short": "Chance Rain And Snow",
+        "detailed": "A chance of rain before 8am, then a chance of rain and snow. Mostly cloudy, with a high near 45."
        },
        {
         "name": "Friday Night",
@@ -5944,12 +5944,12 @@
         "end": "2027-01-02T06:00:00-07:00",
         "daytime": false,
         "short": "Chance Rain And Snow",
-        "detailed": "A chance of rain and snow. Mostly cloudy, with a low around 30. New snow accumulation of less than half an inch possible."
+        "detailed": "A chance of rain before 11pm, then a chance of rain and snow. Mostly cloudy, with a low around 30. New snow accumulation of less than half an inch possible."
        }
       ]
      },
      "grid": {
-      "updated": "2026-12-26T06:31:28+00:00",
+      "updated": "2026-12-26T18:31:27+00:00",
       "hourly": {
        "time": [
         "2026-12-26T11:00",
@@ -6078,84 +6078,88 @@
         32.0,
         35.0,
         36.0,
+        37.0,
+        36.0,
+        35.0,
+        34.0,
+        32.0,
+        32.0,
+        32.0,
+        33.0,
+        33.0,
+        34.0,
+        34.0,
+        33.0,
+        33.0,
+        32.0,
+        30.0,
+        31.0,
+        30.0,
+        28.0,
+        29.0,
+        30.0,
+        33.0,
+        35.0,
         36.0,
         37.0,
         36.0,
-        34.0,
-        34.0,
+        35.0,
         32.0,
-        32.0,
-        33.0,
-        34.0,
-        34.0,
-        34.0,
-        34.0,
-        33.0,
-        32.0,
-        31.0,
-        30.0,
-        30.0,
         29.0,
-        29.0,
-        30.0,
-        33.0,
-        34.0,
-        35.0,
-        36.0,
-        35.0,
-        35.0,
-        33.0,
-        30.0,
-        28.0,
         27.0,
+        26.0,
         25.0,
         24.0,
         23.0,
         23.0,
         23.0,
-        22.0,
+        23.0,
         21.0,
         21.0,
         20.0,
         19.0,
         18.0,
         19.0,
-        23.0,
+        22.0,
         27.0,
         32.0,
-        35.0,
-        38.0,
+        36.0,
         39.0,
+        40.0,
         39.0,
         37.0,
         34.0,
-        32.0,
-        30.0,
-        28.0,
-        27.0,
-        27.0,
-        27.0,
-        27.0,
-        27.0,
-        27.0,
-        27.0,
-        26.0,
-        26.0,
-        25.0,
-        25.0,
-        25.0,
-        28.0,
         31.0,
+        29.0,
+        27.0,
+        26.0,
+        26.0,
+        26.0,
+        26.0,
+        26.0,
+        26.0,
+        26.0,
+        25.0,
+        25.0,
+        24.0,
+        23.0,
+        24.0,
+        27.0,
+        30.0,
+        34.0,
+        37.0,
+        38.0,
+        39.0,
+        38.0,
+        37.0,
         35.0,
-        38.0,
-        39.0,
-        40.0,
-        39.0,
-        38.0,
-        36.0,
-        34.0,
-        31.0,
+        33.0,
         30.0,
+        29.0,
+        28.0,
+        29.0,
+        29.0,
+        29.0,
         30.0,
         30.0,
         30.0,
@@ -6164,11 +6168,7 @@
         30.0,
         30.0,
         31.0,
-        31.0,
-        31.0,
-        31.0,
-        32.0,
-        34.0,
+        33.0,
         36.0,
         38.0,
         40.0,
@@ -6178,21 +6178,21 @@
         42.0,
         42.0,
         41.0,
+        41.0,
         40.0,
-        39.0,
-        39.0,
         40.0,
-        41.0,
-        41.0,
-        41.0,
-        41.0,
         41.0,
         41.0,
         41.0,
         40.0,
+        40.0,
+        40.0,
+        41.0,
+        41.0,
+        40.0,
+        40.0,
         39.0,
-        38.0,
-        38.0,
+        39.0,
         39.0
        ],
        "liquid_in": [
@@ -6208,114 +6208,114 @@
         0.0,
         0.0,
         0.0,
-        0.005,
-        0.005,
-        0.005,
-        0.005,
-        0.005,
-        0.005,
-        0.003,
-        0.003,
-        0.003,
-        0.003,
-        0.003,
-        0.003,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
         0.002,
         0.002,
         0.002,
         0.002,
         0.002,
         0.002,
-        0.005,
-        0.005,
-        0.005,
-        0.005,
-        0.005,
-        0.005,
+        0.002,
+        0.002,
+        0.002,
+        0.002,
+        0.002,
+        0.002,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.003,
+        0.003,
+        0.003,
+        0.003,
+        0.003,
+        0.003,
         0.008,
         0.008,
         0.008,
         0.008,
         0.008,
         0.008,
-        0.013,
-        0.013,
-        0.013,
-        0.013,
-        0.013,
-        0.013,
-        0.02,
-        0.02,
-        0.02,
-        0.02,
-        0.02,
-        0.02
+        0.005,
+        0.005,
+        0.005,
+        0.005,
+        0.005,
+        0.005,
+        0.015,
+        0.015,
+        0.015,
+        0.015,
+        0.015,
+        0.015
        ],
        "snow_in": [
         0.0,
@@ -6330,18 +6330,18 @@
         0.0,
         0.0,
         0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
         0.017,
         0.017,
         0.017,
         0.017,
         0.017,
         0.017,
-        0.033,
-        0.033,
-        0.033,
-        0.033,
-        0.033,
-        0.033,
         0.0,
         0.0,
         0.0,
@@ -6442,11 +6442,11 @@
       },
       "snow_by_day": {
        "2026-12-26": {
-        "in": 0.02,
-        "hours": 24
+        "in": 0.0,
+        "hours": 19
        },
        "2026-12-27": {
-        "in": 0.28,
+        "in": 0.1,
         "hours": 24
        },
        "2026-12-28": {
@@ -6466,11 +6466,11 @@
         "hours": 24
        },
        "2027-01-01": {
-        "in": 0.03,
+        "in": 0.0,
         "hours": 24
        },
        "2027-01-02": {
-        "in": 0.37,
+        "in": 0.2,
         "hours": 17
        },
        "2027-01-03": null,
@@ -6489,7 +6489,7 @@
     "lon": -111.6296,
     "models": {
      "GFS": {
-      "model_id": "ncep_gfs_global",
+      "model_id": "gfs_global",
       "grid_elevation_m": 2586.0,
       "snow_in": {
        "2026-12-26": 1.26,
@@ -8991,7 +8991,7 @@
     },
     "nws": {
      "text": {
-      "updated": "2026-12-26T06:31:28+00:00",
+      "updated": "2026-12-26T18:31:27+00:00",
       "elevation_m": 2499.0552,
       "periods": [
        {
@@ -9000,15 +9000,15 @@
         "end": "2026-12-26T18:00:00-07:00",
         "daytime": true,
         "short": "Partly Sunny",
-        "detailed": "Partly sunny. High near 26, with temperatures falling to around 22 in the afternoon. Wind chill values as low as 10. Southwest wind 7 to 12 mph."
+        "detailed": "Partly sunny. High near 26, with temperatures falling to around 23 in the afternoon. Southwest wind 6 to 13 mph."
        },
        {
         "name": "Tonight",
         "start": "2026-12-26T18:00:00-07:00",
         "end": "2026-12-27T06:00:00-07:00",
         "daytime": false,
-        "short": "Light Snow",
-        "detailed": "Snow after 11pm. Mostly cloudy. Low around 20, with temperatures rising to around 22 overnight. Wind chill values as low as 9. West southwest wind 9 to 13 mph. Chance of precipitation is 80%. New snow accumulation of 1 to 3 inches possible."
+        "short": "Light Snow Likely",
+        "detailed": "Snow likely after 11pm. Mostly cloudy, with a low around 20. Wind chill values as low as 9. West southwest wind around 14 mph. Chance of precipitation is 70%. New snow accumulation of less than one inch possible."
        },
        {
         "name": "Sunday",
@@ -9016,7 +9016,7 @@
         "end": "2026-12-27T18:00:00-07:00",
         "daytime": true,
         "short": "Chance Light Snow then Mostly Sunny",
-        "detailed": "A chance of snow before 11am. Mostly sunny. High near 24, with temperatures falling to around 17 in the afternoon. Wind chill values as low as 9. West wind 3 to 12 mph. Chance of precipitation is 40%. New snow accumulation of less than one inch possible."
+        "detailed": "A chance of snow before 11am. Mostly sunny. High near 25, with temperatures falling to around 19 in the afternoon. Wind chill values as low as 9. West wind 6 to 13 mph. Chance of precipitation is 40%. New snow accumulation of less than half an inch possible."
        },
        {
         "name": "Sunday Night",
@@ -9024,7 +9024,7 @@
         "end": "2026-12-28T06:00:00-07:00",
         "daytime": false,
         "short": "Mostly Clear",
-        "detailed": "Mostly clear, with a low around 11. Wind chill values as low as 3. North wind around 5 mph."
+        "detailed": "Mostly clear, with a low around 12. Wind chill values as low as 3. South wind 1 to 6 mph."
        },
        {
         "name": "Monday",
@@ -9032,7 +9032,7 @@
         "end": "2026-12-28T18:00:00-07:00",
         "daytime": true,
         "short": "Mostly Sunny",
-        "detailed": "Mostly sunny, with a high near 29. East northeast wind 5 to 9 mph."
+        "detailed": "Mostly sunny, with a high near 28. East wind 5 to 12 mph."
        },
        {
         "name": "Monday Night",
@@ -9048,7 +9048,7 @@
         "end": "2026-12-29T18:00:00-07:00",
         "daytime": true,
         "short": "Mostly Sunny",
-        "detailed": "Mostly sunny, with a high near 30."
+        "detailed": "Mostly sunny, with a high near 29."
        },
        {
         "name": "Tuesday Night",
@@ -9056,39 +9056,39 @@
         "end": "2026-12-30T06:00:00-07:00",
         "daytime": false,
         "short": "Partly Cloudy then Slight Chance Light Snow",
-        "detailed": "A slight chance of snow after 5am. Partly cloudy, with a low around 17. New snow accumulation of less than half an inch possible."
+        "detailed": "A slight chance of snow after 5am. Partly cloudy, with a low around 17."
        },
        {
         "name": "Wednesday",
         "start": "2026-12-30T06:00:00-07:00",
         "end": "2026-12-30T18:00:00-07:00",
         "daytime": true,
-        "short": "Light Snow Likely",
-        "detailed": "Snow likely. Partly sunny, with a high near 31. New snow accumulation of 2 to 4 inches possible."
+        "short": "Chance Light Snow",
+        "detailed": "A chance of snow. Mostly cloudy, with a high near 31. New snow accumulation of 1 to 2 inches possible."
        },
        {
         "name": "Wednesday Night",
         "start": "2026-12-30T18:00:00-07:00",
         "end": "2026-12-31T06:00:00-07:00",
         "daytime": false,
-        "short": "Snow",
-        "detailed": "Snow. Mostly cloudy, with a low around 27. New snow accumulation of 4 to 8 inches possible."
+        "short": "Light Snow Likely",
+        "detailed": "Snow likely. Mostly cloudy, with a low around 28. New snow accumulation of 2 to 4 inches possible."
        },
        {
         "name": "Thursday",
         "start": "2026-12-31T06:00:00-07:00",
         "end": "2026-12-31T18:00:00-07:00",
         "daytime": true,
-        "short": "Snow",
-        "detailed": "Snow. Mostly cloudy, with a high near 33. New snow accumulation of 7 to 11 inches possible."
+        "short": "Light Snow Likely",
+        "detailed": "Snow likely. Mostly cloudy, with a high near 34. New snow accumulation of 3 to 7 inches possible."
        },
        {
         "name": "Thursday Night",
         "start": "2026-12-31T18:00:00-07:00",
         "end": "2027-01-01T06:00:00-07:00",
         "daytime": false,
-        "short": "Snow Likely",
-        "detailed": "Snow likely. Mostly cloudy, with a low around 24. New snow accumulation of 5 to 9 inches possible."
+        "short": "Light Snow Likely",
+        "detailed": "Snow likely. Mostly cloudy, with a low around 27. New snow accumulation of 3 to 5 inches possible."
        },
        {
         "name": "New Year's Day",
@@ -9096,7 +9096,7 @@
         "end": "2027-01-01T18:00:00-07:00",
         "daytime": true,
         "short": "Light Snow Likely",
-        "detailed": "Snow likely. Mostly cloudy, with a high near 30. New snow accumulation of 3 to 7 inches possible."
+        "detailed": "Snow likely. Mostly cloudy, with a high near 33. New snow accumulation of 2 to 4 inches possible."
        },
        {
         "name": "Friday Night",
@@ -9104,12 +9104,12 @@
         "end": "2027-01-02T06:00:00-07:00",
         "daytime": false,
         "short": "Chance Light Snow",
-        "detailed": "A chance of snow. Mostly cloudy, with a low around 21. New snow accumulation of 2 to 4 inches possible."
+        "detailed": "A chance of snow. Mostly cloudy, with a low around 22. New snow accumulation of 1 to 2 inches possible."
        }
       ]
      },
      "grid": {
-      "updated": "2026-12-26T06:31:28+00:00",
+      "updated": "2026-12-26T18:31:27+00:00",
       "hourly": {
        "time": [
         "2026-12-26T11:00",
@@ -9234,101 +9234,101 @@
         "2026-12-31T10:00"
        ],
        "temp_f": [
+        21.0,
+        23.0,
+        25.0,
+        26.0,
+        24.0,
+        24.0,
+        23.0,
+        22.0,
+        21.0,
+        22.0,
+        22.0,
+        23.0,
+        23.0,
+        24.0,
+        24.0,
+        23.0,
+        23.0,
+        22.0,
+        21.0,
+        22.0,
+        21.0,
+        20.0,
         20.0,
         22.0,
+        23.0,
+        24.0,
         24.0,
         25.0,
-        25.0,
         23.0,
-        22.0,
-        22.0,
         21.0,
-        21.0,
-        21.0,
-        22.0,
-        23.0,
-        23.0,
-        23.0,
-        23.0,
-        22.0,
-        22.0,
-        22.0,
-        21.0,
-        21.0,
-        20.0,
-        20.0,
-        21.0,
-        22.0,
-        22.0,
-        24.0,
-        22.0,
-        22.0,
-        20.0,
-        17.0,
+        19.0,
         15.0,
+        13.0,
+        12.0,
+        12.0,
+        13.0,
+        13.0,
+        13.0,
+        13.0,
+        13.0,
         13.0,
         12.0,
         12.0,
         12.0,
         12.0,
         12.0,
-        12.0,
-        12.0,
-        12.0,
-        11.0,
-        11.0,
-        11.0,
-        11.0,
-        12.0,
         15.0,
         20.0,
         24.0,
         27.0,
         28.0,
-        29.0,
-        27.0,
-        25.0,
-        22.0,
-        20.0,
+        28.0,
+        26.0,
+        24.0,
+        21.0,
+        19.0,
         17.0,
+        16.0,
+        16.0,
+        16.0,
+        16.0,
+        16.0,
+        17.0,
+        17.0,
+        17.0,
+        16.0,
         16.0,
         15.0,
-        16.0,
-        16.0,
-        16.0,
-        17.0,
-        17.0,
-        17.0,
-        17.0,
-        17.0,
-        16.0,
-        16.0,
+        15.0,
         16.0,
         19.0,
         23.0,
         26.0,
         28.0,
-        29.0,
-        29.0,
         28.0,
-        25.0,
-        23.0,
-        21.0,
-        19.0,
-        18.0,
-        17.0,
-        18.0,
-        18.0,
-        19.0,
-        19.0,
-        20.0,
-        20.0,
-        20.0,
-        20.0,
-        20.0,
-        21.0,
-        22.0,
+        28.0,
+        27.0,
         24.0,
+        22.0,
+        20.0,
+        18.0,
+        17.0,
+        17.0,
+        17.0,
+        18.0,
+        18.0,
+        19.0,
+        19.0,
+        19.0,
+        19.0,
+        19.0,
+        19.0,
+        20.0,
+        21.0,
+        23.0,
         26.0,
         28.0,
         29.0,
@@ -9352,8 +9352,8 @@
         30.0,
         29.0,
         29.0,
-        29.0,
-        30.0
+        30.0,
+        31.0
        ],
        "liquid_in": [
         0.0,
@@ -9368,114 +9368,114 @@
         0.0,
         0.0,
         0.0,
+        0.007,
+        0.007,
+        0.007,
+        0.007,
+        0.007,
+        0.007,
+        0.002,
+        0.002,
+        0.002,
+        0.002,
+        0.002,
+        0.002,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.005,
+        0.005,
+        0.005,
+        0.005,
+        0.005,
+        0.005,
         0.017,
         0.017,
         0.017,
         0.017,
         0.017,
         0.017,
-        0.008,
-        0.008,
-        0.008,
-        0.008,
-        0.008,
-        0.008,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.003,
-        0.003,
-        0.003,
-        0.003,
-        0.003,
-        0.003,
-        0.017,
-        0.017,
-        0.017,
-        0.017,
-        0.017,
-        0.017,
+        0.013,
+        0.013,
+        0.013,
+        0.013,
+        0.013,
+        0.013,
         0.022,
         0.022,
         0.022,
         0.022,
         0.022,
-        0.022,
-        0.038,
-        0.038,
-        0.038,
-        0.038,
-        0.038,
-        0.038,
-        0.04,
-        0.04,
-        0.04,
-        0.04,
-        0.04,
-        0.04
+        0.022
        ],
        "snow_in": [
         0.0,
@@ -9490,18 +9490,24 @@
         0.0,
         0.0,
         0.0,
-        0.233,
-        0.233,
-        0.233,
-        0.233,
-        0.233,
-        0.233,
-        0.133,
-        0.133,
-        0.133,
-        0.133,
-        0.133,
-        0.133,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.033,
+        0.033,
+        0.033,
+        0.033,
+        0.033,
+        0.033,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
         0.0,
         0.0,
         0.0,
@@ -9574,39 +9580,33 @@
         0.05,
         0.05,
         0.05,
-        0.183,
-        0.183,
-        0.183,
-        0.183,
-        0.183,
-        0.183,
-        0.217,
-        0.217,
-        0.217,
-        0.217,
-        0.217,
-        0.217,
-        0.367,
-        0.367,
-        0.367,
-        0.367,
-        0.367,
-        0.367,
-        0.4,
-        0.4,
-        0.4,
-        0.4,
-        0.4,
-        0.4
+        0.167,
+        0.167,
+        0.167,
+        0.167,
+        0.167,
+        0.167,
+        0.133,
+        0.133,
+        0.133,
+        0.133,
+        0.133,
+        0.133,
+        0.2,
+        0.2,
+        0.2,
+        0.2,
+        0.2,
+        0.2
        ]
       },
       "snow_by_day": {
        "2026-12-26": {
-        "in": 0.23,
-        "hours": 24
+        "in": 0.1,
+        "hours": 19
        },
        "2026-12-27": {
-        "in": 1.97,
+        "in": 0.7,
         "hours": 24
        },
        "2026-12-28": {
@@ -9618,19 +9618,19 @@
         "hours": 24
        },
        "2026-12-30": {
-        "in": 3.07,
+        "in": 1.43,
         "hours": 24
        },
        "2026-12-31": {
-        "in": 10.8,
+        "in": 5.8,
         "hours": 24
        },
        "2027-01-01": {
-        "in": 6.93,
+        "in": 3.8,
         "hours": 24
        },
        "2027-01-02": {
-        "in": 0.9,
+        "in": 1.77,
         "hours": 17
        },
        "2027-01-03": null,
@@ -9649,7 +9649,7 @@
     "lon": -111.544,
     "models": {
      "GFS": {
-      "model_id": "ncep_gfs_global",
+      "model_id": "gfs_global",
       "grid_elevation_m": 2263.0,
       "snow_in": {
        "2026-12-26": 0.94,
@@ -12151,7 +12151,7 @@
     },
     "nws": {
      "text": {
-      "updated": "2026-12-26T06:31:28+00:00",
+      "updated": "2026-12-26T18:31:27+00:00",
       "elevation_m": 2314.956,
       "periods": [
        {
@@ -12160,7 +12160,7 @@
         "end": "2026-12-26T18:00:00-07:00",
         "daytime": true,
         "short": "Partly Sunny",
-        "detailed": "Partly sunny. High near 28, with temperatures falling to around 24 in the afternoon. South southwest wind around 6 mph."
+        "detailed": "Partly sunny. High near 28, with temperatures falling to around 24 in the afternoon. South southwest wind around 7 mph."
        },
        {
         "name": "Tonight",
@@ -12168,7 +12168,7 @@
         "end": "2026-12-27T06:00:00-07:00",
         "daytime": false,
         "short": "Light Snow Likely",
-        "detailed": "Snow likely after 11pm. Mostly cloudy. Low around 19, with temperatures rising to around 22 overnight. Southwest wind 3 to 7 mph. Chance of precipitation is 70%. New snow accumulation of 1 to 3 inches possible."
+        "detailed": "Snow likely after 11pm. Mostly cloudy, with a low around 21. West southwest wind 3 to 7 mph. Chance of precipitation is 60%. New snow accumulation of less than one inch possible."
        },
        {
         "name": "Sunday",
@@ -12176,7 +12176,7 @@
         "end": "2026-12-27T18:00:00-07:00",
         "daytime": true,
         "short": "Chance Light Snow then Mostly Sunny",
-        "detailed": "A chance of snow before 11am. Mostly sunny. High near 27, with temperatures falling to around 22 in the afternoon. West wind 1 to 8 mph. Chance of precipitation is 40%. New snow accumulation of less than one inch possible."
+        "detailed": "A chance of snow before 11am. Mostly sunny. High near 27, with temperatures falling to around 21 in the afternoon. West southwest wind 0 to 8 mph. Chance of precipitation is 40%. New snow accumulation of less than half an inch possible."
        },
        {
         "name": "Sunday Night",
@@ -12184,7 +12184,7 @@
         "end": "2026-12-28T06:00:00-07:00",
         "daytime": false,
         "short": "Mostly Clear",
-        "detailed": "Mostly clear, with a low around 9. Wind chill values as low as 10. North northeast wind around 1 mph."
+        "detailed": "Mostly clear, with a low around 10. Wind chill values as low as 10. Wind around 0 mph."
        },
        {
         "name": "Monday",
@@ -12192,7 +12192,7 @@
         "end": "2026-12-28T18:00:00-07:00",
         "daytime": true,
         "short": "Mostly Sunny",
-        "detailed": "Mostly sunny, with a high near 30. East wind 0 to 5 mph."
+        "detailed": "Mostly sunny, with a high near 29. East wind 0 to 7 mph."
        },
        {
         "name": "Monday Night",
@@ -12208,7 +12208,7 @@
         "end": "2026-12-29T18:00:00-07:00",
         "daytime": true,
         "short": "Mostly Sunny",
-        "detailed": "Mostly sunny, with a high near 32."
+        "detailed": "Mostly sunny, with a high near 31."
        },
        {
         "name": "Tuesday Night",
@@ -12216,7 +12216,7 @@
         "end": "2026-12-30T06:00:00-07:00",
         "daytime": false,
         "short": "Partly Cloudy then Slight Chance Light Snow",
-        "detailed": "A slight chance of snow after 5am. Partly cloudy, with a low around 17. New snow accumulation of less than half an inch possible."
+        "detailed": "A slight chance of snow after 5am. Partly cloudy, with a low around 16."
        },
        {
         "name": "Wednesday",
@@ -12224,31 +12224,31 @@
         "end": "2026-12-30T18:00:00-07:00",
         "daytime": true,
         "short": "Light Snow Likely",
-        "detailed": "Snow likely. Partly sunny, with a high near 34. New snow accumulation of 2 to 4 inches possible."
+        "detailed": "Snow likely. Mostly cloudy, with a high near 34. New snow accumulation of around one inch possible."
        },
        {
         "name": "Wednesday Night",
         "start": "2026-12-30T18:00:00-07:00",
         "end": "2026-12-31T06:00:00-07:00",
         "daytime": false,
-        "short": "Snow",
-        "detailed": "Snow. Mostly cloudy, with a low around 27. New snow accumulation of 4 to 8 inches possible."
+        "short": "Light Snow Likely",
+        "detailed": "Snow likely. Mostly cloudy, with a low around 28. New snow accumulation of 2 to 4 inches possible."
        },
        {
         "name": "Thursday",
         "start": "2026-12-31T06:00:00-07:00",
         "end": "2026-12-31T18:00:00-07:00",
         "daytime": true,
-        "short": "Snow",
-        "detailed": "Snow. Mostly cloudy, with a high near 36. New snow accumulation of 7 to 11 inches possible."
+        "short": "Light Snow",
+        "detailed": "Snow. Mostly cloudy, with a high near 37. New snow accumulation of 3 to 5 inches possible."
        },
        {
         "name": "Thursday Night",
         "start": "2026-12-31T18:00:00-07:00",
         "end": "2027-01-01T06:00:00-07:00",
         "daytime": false,
-        "short": "Snow Likely",
-        "detailed": "Snow likely. Mostly cloudy, with a low around 24. New snow accumulation of 4 to 8 inches possible."
+        "short": "Light Snow Likely",
+        "detailed": "Snow likely. Mostly cloudy, with a low around 27. New snow accumulation of 3 to 5 inches possible."
        },
        {
         "name": "New Year's Day",
@@ -12256,7 +12256,7 @@
         "end": "2027-01-01T18:00:00-07:00",
         "daytime": true,
         "short": "Light Snow Likely",
-        "detailed": "Snow likely. Mostly cloudy, with a high near 34. New snow accumulation of 3 to 5 inches possible."
+        "detailed": "Snow likely. Mostly cloudy, with a high near 35. New snow accumulation of 2 to 4 inches possible."
        },
        {
         "name": "Friday Night",
@@ -12264,12 +12264,12 @@
         "end": "2027-01-02T06:00:00-07:00",
         "daytime": false,
         "short": "Chance Light Snow",
-        "detailed": "A chance of snow. Mostly cloudy, with a low around 21. New snow accumulation of 1 to 3 inches possible."
+        "detailed": "A chance of snow. Mostly cloudy, with a low around 22. New snow accumulation of around one inch possible."
        }
       ]
      },
      "grid": {
-      "updated": "2026-12-26T06:31:28+00:00",
+      "updated": "2026-12-26T18:31:27+00:00",
       "hourly": {
        "time": [
         "2026-12-26T11:00",
@@ -12398,96 +12398,96 @@
         23.0,
         26.0,
         27.0,
-        27.0,
-        25.0,
-        24.0,
-        22.0,
-        21.0,
-        20.0,
-        21.0,
-        21.0,
-        22.0,
-        23.0,
-        23.0,
-        23.0,
-        22.0,
-        23.0,
-        22.0,
-        20.0,
-        21.0,
-        20.0,
-        21.0,
-        22.0,
-        24.0,
-        25.0,
-        25.0,
-        25.0,
+        28.0,
         26.0,
         24.0,
+        23.0,
+        21.0,
+        21.0,
+        21.0,
         22.0,
-        19.0,
-        15.0,
-        11.0,
-        10.0,
-        11.0,
-        12.0,
-        12.0,
-        11.0,
-        11.0,
-        11.0,
-        10.0,
-        10.0,
-        9.0,
-        9.0,
-        10.0,
+        23.0,
+        23.0,
+        23.0,
+        23.0,
+        23.0,
+        23.0,
+        22.0,
+        23.0,
+        22.0,
+        21.0,
+        21.0,
+        23.0,
+        25.0,
+        25.0,
+        27.0,
+        27.0,
+        26.0,
+        25.0,
+        21.0,
+        16.0,
         14.0,
-        19.0,
-        24.0,
-        27.0,
-        29.0,
-        30.0,
-        29.0,
-        26.0,
-        24.0,
-        21.0,
-        18.0,
-        16.0,
+        12.0,
+        11.0,
+        11.0,
+        11.0,
+        12.0,
+        12.0,
+        11.0,
+        11.0,
+        11.0,
+        10.0,
+        10.0,
+        10.0,
+        11.0,
         15.0,
-        16.0,
-        16.0,
-        16.0,
-        16.0,
-        16.0,
-        16.0,
-        16.0,
-        16.0,
-        16.0,
-        16.0,
-        16.0,
-        19.0,
-        23.0,
+        20.0,
+        24.0,
         27.0,
         29.0,
-        31.0,
-        31.0,
-        30.0,
+        29.0,
         28.0,
         25.0,
         22.0,
-        20.0,
-        18.0,
+        19.0,
+        17.0,
+        15.0,
+        14.0,
+        15.0,
+        15.0,
+        15.0,
+        16.0,
+        16.0,
+        16.0,
+        16.0,
+        16.0,
+        15.0,
+        15.0,
+        16.0,
+        19.0,
+        23.0,
+        27.0,
+        29.0,
+        30.0,
+        30.0,
+        29.0,
+        27.0,
+        25.0,
+        22.0,
+        19.0,
+        17.0,
+        16.0,
+        16.0,
+        17.0,
         17.0,
         18.0,
         18.0,
         18.0,
-        18.0,
-        18.0,
+        19.0,
+        19.0,
         19.0,
         19.0,
         20.0,
-        20.0,
-        20.0,
-        21.0,
         23.0,
         26.0,
         29.0,
@@ -12498,22 +12498,22 @@
         32.0,
         31.0,
         30.0,
-        29.0,
-        28.0,
-        28.0,
-        28.0,
-        28.0,
+        30.0,
         29.0,
         29.0,
+        29.0,
+        29.0,
+        29.0,
+        30.0,
+        30.0,
         30.0,
         31.0,
         31.0,
         31.0,
         30.0,
-        29.0,
-        29.0,
         30.0,
-        31.0
+        31.0,
+        33.0
        ],
        "liquid_in": [
         0.0,
@@ -12528,18 +12528,24 @@
         0.0,
         0.0,
         0.0,
-        0.012,
-        0.012,
-        0.012,
-        0.012,
-        0.012,
-        0.012,
-        0.008,
-        0.008,
-        0.008,
-        0.008,
-        0.008,
-        0.008,
+        0.005,
+        0.005,
+        0.005,
+        0.005,
+        0.005,
+        0.005,
+        0.002,
+        0.002,
+        0.002,
+        0.002,
+        0.002,
+        0.002,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
         0.0,
         0.0,
         0.0,
@@ -12612,30 +12618,24 @@
         0.003,
         0.003,
         0.003,
+        0.015,
+        0.015,
+        0.015,
+        0.015,
+        0.015,
+        0.015,
+        0.018,
+        0.018,
+        0.018,
+        0.018,
+        0.018,
+        0.018,
         0.02,
         0.02,
         0.02,
         0.02,
         0.02,
-        0.02,
-        0.025,
-        0.025,
-        0.025,
-        0.025,
-        0.025,
-        0.025,
-        0.043,
-        0.043,
-        0.043,
-        0.043,
-        0.043,
-        0.043,
-        0.042,
-        0.042,
-        0.042,
-        0.042,
-        0.042,
-        0.042
+        0.02
        ],
        "snow_in": [
         0.0,
@@ -12650,18 +12650,24 @@
         0.0,
         0.0,
         0.0,
-        0.167,
-        0.167,
-        0.167,
-        0.167,
-        0.167,
-        0.167,
-        0.133,
-        0.133,
-        0.133,
-        0.133,
-        0.133,
-        0.133,
+        0.067,
+        0.067,
+        0.067,
+        0.067,
+        0.067,
+        0.067,
+        0.033,
+        0.033,
+        0.033,
+        0.033,
+        0.033,
+        0.033,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
         0.0,
         0.0,
         0.0,
@@ -12734,39 +12740,33 @@
         0.033,
         0.033,
         0.033,
-        0.217,
-        0.217,
-        0.217,
-        0.217,
-        0.217,
-        0.217,
-        0.233,
-        0.233,
-        0.233,
-        0.233,
-        0.233,
-        0.233,
-        0.4,
-        0.4,
-        0.4,
-        0.4,
-        0.4,
-        0.4,
-        0.4,
-        0.4,
-        0.4,
-        0.4,
-        0.4,
-        0.4
+        0.133,
+        0.133,
+        0.133,
+        0.133,
+        0.133,
+        0.133,
+        0.167,
+        0.167,
+        0.167,
+        0.167,
+        0.167,
+        0.167,
+        0.167,
+        0.167,
+        0.167,
+        0.167,
+        0.167,
+        0.167
        ]
       },
       "snow_by_day": {
        "2026-12-26": {
-        "in": 0.17,
-        "hours": 24
+        "in": 0.07,
+        "hours": 19
        },
        "2026-12-27": {
-        "in": 1.63,
+        "in": 0.53,
         "hours": 24
        },
        "2026-12-28": {
@@ -12778,19 +12778,19 @@
         "hours": 24
        },
        "2026-12-30": {
-        "in": 3.3,
+        "in": 1.17,
         "hours": 24
        },
        "2026-12-31": {
-        "in": 10.87,
+        "in": 5.5,
         "hours": 24
        },
        "2027-01-01": {
-        "in": 6.23,
+        "in": 3.88,
         "hours": 24
        },
        "2027-01-02": {
-        "in": 0.7,
+        "in": 1.55,
         "hours": 17
        },
        "2027-01-03": null,
@@ -12813,7 +12813,7 @@
      "location": "Tony Grove",
      "url": "https://wcc.sc.egov.usda.gov/reportGenerator/view_csv/customSingleStationReport/daily/start_of_period/823:UT:SNTL%7Cid=%22%22%7Cname/-10,0/SNWD::value,WTEQ::value",
      "reported_name": "Tony Grove Lake",
-     "fetched_at": "2026-12-26T11:22-07:00",
+     "fetched_at": "2026-12-26T11:52-07:00",
      "latest_date": "2026-12-26",
      "days": {
       "2026-12-16": {
@@ -12868,7 +12868,7 @@
      "location": "Beaver Mountain",
      "url": "https://wcc.sc.egov.usda.gov/reportGenerator/view_csv/customSingleStationReport/daily/start_of_period/1098:UT:SNTL%7Cid=%22%22%7Cname/-10,0/SNWD::value,WTEQ::value",
      "reported_name": "Usu Doc Daniel",
-     "fetched_at": "2026-12-26T11:23-07:00",
+     "fetched_at": "2026-12-26T11:52-07:00",
      "latest_date": "2026-12-26",
      "days": {
       "2026-12-16": {
@@ -12923,7 +12923,7 @@
      "location": null,
      "url": "https://wcc.sc.egov.usda.gov/reportGenerator/view_csv/customSingleStationReport/daily/start_of_period/1114:UT:SNTL%7Cid=%22%22%7Cname/-10,0/SNWD::value,WTEQ::value",
      "reported_name": "Garden City Summit",
-     "fetched_at": "2026-12-26T11:23-07:00",
+     "fetched_at": "2026-12-26T11:52-07:00",
      "latest_date": "2026-12-26",
      "days": {
       "2026-12-16": {
@@ -12980,7 +12980,7 @@
      "location": "Logan",
      "url": "https://data.rcc-acis.org/StnData?sid=USC00425186&sdate=2026-12-12&edate=2026-12-26&elems=snow,snwd,pcpn&output=csv",
      "reported_name": "LOGAN UTAH ST U",
-     "fetched_at": "2026-12-26T11:23-07:00",
+     "fetched_at": "2026-12-26T11:52-07:00",
      "latest_snow_date": "2026-12-22",
      "days": {
       "2026-12-12": {
