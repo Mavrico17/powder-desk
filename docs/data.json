@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T11:30-07:00",
+ "generated_at": "2026-12-27T11:31-07:00",
  "timezone": "America/Denver",
  "home": {
   "name": "Logan",
@@ -8,9 +8,9 @@
     "date": "2026-12-27",
     "name": "Today",
     "hi": 39,
-    "short": "Sunny",
-    "detailed": "Sunny. High near 39, with temperatures falling to around 33 in the afternoon. South wind around 2 mph.",
-    "pop": 0,
+    "short": "Mostly Sunny",
+    "detailed": "Mostly sunny. High near 39, with temperatures falling to around 33 in the afternoon. South southeast wind around 2 mph.",
+    "pop": 1,
     "lo": 20,
     "night_short": "Mostly Clear",
     "pop_night": 0
@@ -3301,8 +3301,8 @@
   "UAC detail (optional): HTTPError: HTTP Error 401: Unauthorized"
  ],
  "scorecard": {
-  "generated_at": "2026-12-27T11:30-07:00",
-  "generated_utc": "2026-12-27T18:30Z",
+  "generated_at": "2026-12-27T11:31-07:00",
+  "generated_utc": "2026-12-27T18:31Z",
   "timezone": "America/Denver",
   "dates": [
    "2026-12-27",
@@ -5818,11 +5818,11 @@
       "periods": [
        {
         "name": "Today",
-        "start": "2026-12-27T11:00:00-07:00",
+        "start": "2026-12-27T10:00:00-07:00",
         "end": "2026-12-27T18:00:00-07:00",
         "daytime": true,
-        "short": "Sunny",
-        "detailed": "Sunny. High near 39, with temperatures falling to around 33 in the afternoon. South wind around 2 mph."
+        "short": "Mostly Sunny",
+        "detailed": "Mostly sunny. High near 39, with temperatures falling to around 33 in the afternoon. South southeast wind around 2 mph."
        },
        {
         "name": "Tonight",
@@ -8954,11 +8954,11 @@
       "periods": [
        {
         "name": "Today",
-        "start": "2026-12-27T11:00:00-07:00",
+        "start": "2026-12-27T10:00:00-07:00",
         "end": "2026-12-27T18:00:00-07:00",
         "daytime": true,
         "short": "Sunny",
-        "detailed": "Sunny. High near 25, with temperatures falling to around 19 in the afternoon. West northwest wind 6 to 10 mph."
+        "detailed": "Sunny. High near 25, with temperatures falling to around 19 in the afternoon. West northwest wind 6 to 10 mph. Little or no snow accumulation expected."
        },
        {
         "name": "Tonight",
@@ -12090,11 +12090,11 @@
       "periods": [
        {
         "name": "Today",
-        "start": "2026-12-27T11:00:00-07:00",
+        "start": "2026-12-27T10:00:00-07:00",
         "end": "2026-12-27T18:00:00-07:00",
         "daytime": true,
         "short": "Sunny",
-        "detailed": "Sunny. High near 28, with temperatures falling to around 22 in the afternoon. West northwest wind 1 to 7 mph."
+        "detailed": "Sunny. High near 28, with temperatures falling to around 22 in the afternoon. West northwest wind 1 to 7 mph. Little or no snow accumulation expected."
        },
        {
         "name": "Tonight",
@@ -12747,7 +12747,7 @@
      "location": "Tony Grove",
      "url": "https://wcc.sc.egov.usda.gov/reportGenerator/view_csv/customSingleStationReport/daily/start_of_period/823:UT:SNTL%7Cid=%22%22%7Cname/-10,0/SNWD::value,WTEQ::value",
      "reported_name": "Tony Grove Lake",
-     "fetched_at": "2026-12-27T11:30-07:00",
+     "fetched_at": "2026-12-27T11:31-07:00",
      "latest_date": "2026-12-27",
      "days": {
       "2026-12-17": {
@@ -12802,7 +12802,7 @@
      "location": "Beaver Mountain",
      "url": "https://wcc.sc.egov.usda.gov/reportGenerator/view_csv/customSingleStationReport/daily/start_of_period/1098:UT:SNTL%7Cid=%22%22%7Cname/-10,0/SNWD::value,WTEQ::value",
      "reported_name": "Usu Doc Daniel",
-     "fetched_at": "2026-12-27T11:30-07:00",
+     "fetched_at": "2026-12-27T11:31-07:00",
      "latest_date": "2026-12-27",
      "days": {
       "2026-12-17": {
@@ -12857,7 +12857,7 @@
      "location": null,
      "url": "https://wcc.sc.egov.usda.gov/reportGenerator/view_csv/customSingleStationReport/daily/start_of_period/1114:UT:SNTL%7Cid=%22%22%7Cname/-10,0/SNWD::value,WTEQ::value",
      "reported_name": "Garden City Summit",
-     "fetched_at": "2026-12-27T11:30-07:00",
+     "fetched_at": "2026-12-27T11:31-07:00",
      "latest_date": "2026-12-27",
      "days": {
       "2026-12-17": {
@@ -12914,7 +12914,7 @@
      "location": "Logan",
      "url": "https://data.rcc-acis.org/StnData?sid=USC00425186&sdate=2026-12-13&edate=2026-12-27&elems=snow,snwd,pcpn&output=csv",
      "reported_name": "LOGAN UTAH ST U",
-     "fetched_at": "2026-12-27T11:30-07:00",
+     "fetched_at": "2026-12-27T11:31-07:00",
      "latest_snow_date": "2026-12-26",
      "days": {
       "2026-12-13": {
