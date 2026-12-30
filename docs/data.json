@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T12:53-07:00",
+ "generated_at": "2026-12-30T12:56-07:00",
  "timezone": "America/Denver",
  "home": {
   "name": "Logan",
@@ -267,7 +267,7 @@
    },
    "nws": {
     "days": {
-     "2026-12-30": 2.4,
+     "2026-12-30": 2.5,
      "2026-12-31": 13.0,
      "2027-01-01": 5.5,
      "2027-01-02": 5.4,
@@ -276,7 +276,7 @@
      "2027-01-05": 0
     },
     "h72": 21.9,
-    "d7": 33.4,
+    "d7": 33.5,
     "days_covered": 6
    }
   },
@@ -1401,7 +1401,7 @@
       "icon_seamless": 3.3,
       "gem_seamless": 0.8
      },
-     "hi": 29,
+     "hi": 30,
      "lo": 24
     },
     {
@@ -2930,7 +2930,7 @@
       "icon_seamless": 4.4,
       "gem_seamless": 3.3
      },
-     "hi": 27,
+     "hi": 28,
      "lo": 20
     },
     {
@@ -3293,7 +3293,7 @@
   }
  ],
  "take": null,
- "rules_take": "Beaver Mountain: the forecasts put 21\u201355 in. over the next 7 days (middle 29 in.), and they disagree a lot. About 23 in. of that lands in the next 72 hours. The NWS forecasters have 33 in. for the week.",
+ "rules_take": "Beaver Mountain: the forecasts put 21\u201355 in. over the next 7 days (middle 29 in.), and they disagree a lot. About 23 in. of that lands in the next 72 hours. The NWS forecasters have 34 in. for the week.",
  "alerts_active": [
   {
    "kind": "local",
@@ -3335,8 +3335,8 @@
   "UAC detail (optional): HTTPError: HTTP Error 401: Unauthorized"
  ],
  "scorecard": {
-  "generated_at": "2026-12-30T12:53-07:00",
-  "generated_utc": "2026-12-30T19:53Z",
+  "generated_at": "2026-12-30T12:56-07:00",
+  "generated_utc": "2026-12-30T19:56Z",
   "timezone": "America/Denver",
   "dates": [
    "2026-12-30",
@@ -5989,7 +5989,7 @@
       ]
      },
      "grid": {
-      "updated": "2026-12-30T19:41:45+00:00",
+      "updated": "2026-12-30T18:31:32+00:00",
       "hourly": {
        "time": [
         "2026-12-30T12:00",
@@ -6483,7 +6483,7 @@
       "snow_by_day": {
        "2026-12-30": {
         "in": 0.0,
-        "hours": 18
+        "hours": 19
        },
        "2026-12-31": {
         "in": 0.0,
@@ -12191,7 +12191,7 @@
     },
     "nws": {
      "text": {
-      "updated": "2026-12-30T19:41:45+00:00",
+      "updated": "2026-12-30T18:31:32+00:00",
       "elevation_m": 2314.956,
       "periods": [
        {
@@ -12309,7 +12309,7 @@
       ]
      },
      "grid": {
-      "updated": "2026-12-30T19:41:45+00:00",
+      "updated": "2026-12-30T18:31:32+00:00",
       "hourly": {
        "time": [
         "2026-12-30T12:00",
@@ -12802,8 +12802,8 @@
       },
       "snow_by_day": {
        "2026-12-30": {
-        "in": 2.35,
-        "hours": 18
+        "in": 2.45,
+        "hours": 19
        },
        "2026-12-31": {
         "in": 13.05,
@@ -12853,7 +12853,7 @@
      "location": "Tony Grove",
      "url": "https://wcc.sc.egov.usda.gov/reportGenerator/view_csv/customSingleStationReport/daily/start_of_period/823:UT:SNTL%7Cid=%22%22%7Cname/-10,0/SNWD::value,WTEQ::value",
      "reported_name": "Tony Grove Lake",
-     "fetched_at": "2026-12-30T12:53-07:00",
+     "fetched_at": "2026-12-30T12:56-07:00",
      "latest_date": "2026-12-30",
      "days": {
       "2026-12-20": {
@@ -12908,7 +12908,7 @@
      "location": "Beaver Mountain",
      "url": "https://wcc.sc.egov.usda.gov/reportGenerator/view_csv/customSingleStationReport/daily/start_of_period/1098:UT:SNTL%7Cid=%22%22%7Cname/-10,0/SNWD::value,WTEQ::value",
      "reported_name": "Usu Doc Daniel",
-     "fetched_at": "2026-12-30T12:53-07:00",
+     "fetched_at": "2026-12-30T12:56-07:00",
      "latest_date": "2026-12-30",
      "days": {
       "2026-12-20": {
@@ -12963,7 +12963,7 @@
      "location": null,
      "url": "https://wcc.sc.egov.usda.gov/reportGenerator/view_csv/customSingleStationReport/daily/start_of_period/1114:UT:SNTL%7Cid=%22%22%7Cname/-10,0/SNWD::value,WTEQ::value",
      "reported_name": "Garden City Summit",
-     "fetched_at": "2026-12-30T12:53-07:00",
+     "fetched_at": "2026-12-30T12:56-07:00",
      "latest_date": "2026-12-30",
      "days": {
       "2026-12-20": {
@@ -13020,7 +13020,7 @@
      "location": "Logan",
      "url": "https://data.rcc-acis.org/StnData?sid=USC00425186&sdate=2026-12-16&edate=2026-12-30&elems=snow,snwd,pcpn&output=csv",
      "reported_name": "LOGAN UTAH ST U",
-     "fetched_at": "2026-12-30T12:53-07:00",
+     "fetched_at": "2026-12-30T12:56-07:00",
      "latest_snow_date": "2026-12-26",
      "days": {
       "2026-12-16": {
