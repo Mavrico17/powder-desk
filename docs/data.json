@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T13:55-07:00",
+ "generated_at": "2027-01-01T13:56-07:00",
  "timezone": "America/Denver",
  "home": {
   "name": "Logan",
@@ -3316,8 +3316,8 @@
   "UAC detail (optional): HTTPError: HTTP Error 401: Unauthorized"
  ],
  "scorecard": {
-  "generated_at": "2027-01-01T13:55-07:00",
-  "generated_utc": "2027-01-01T20:55Z",
+  "generated_at": "2027-01-01T13:56-07:00",
+  "generated_utc": "2027-01-01T20:56Z",
   "timezone": "America/Denver",
   "dates": [
    "2027-01-01",
@@ -5857,7 +5857,7 @@
       "periods": [
        {
         "name": "New Year's Day",
-        "start": "2027-01-01T12:00:00-07:00",
+        "start": "2027-01-01T13:00:00-07:00",
         "end": "2027-01-01T18:00:00-07:00",
         "daytime": true,
         "short": "Mostly Cloudy",
@@ -12834,7 +12834,7 @@
      "location": "Tony Grove",
      "url": "https://wcc.sc.egov.usda.gov/reportGenerator/view_csv/customSingleStationReport/daily/start_of_period/823:UT:SNTL%7Cid=%22%22%7Cname/-10,0/SNWD::value,WTEQ::value",
      "reported_name": "Tony Grove Lake",
-     "fetched_at": "2027-01-01T13:55-07:00",
+     "fetched_at": "2027-01-01T13:57-07:00",
      "latest_date": "2027-01-01",
      "days": {
       "2026-12-22": {
@@ -12889,7 +12889,7 @@
      "location": "Beaver Mountain",
      "url": "https://wcc.sc.egov.usda.gov/reportGenerator/view_csv/customSingleStationReport/daily/start_of_period/1098:UT:SNTL%7Cid=%22%22%7Cname/-10,0/SNWD::value,WTEQ::value",
      "reported_name": "Usu Doc Daniel",
-     "fetched_at": "2027-01-01T13:55-07:00",
+     "fetched_at": "2027-01-01T13:57-07:00",
      "latest_date": "2027-01-01",
      "days": {
       "2026-12-22": {
@@ -12944,7 +12944,7 @@
      "location": null,
      "url": "https://wcc.sc.egov.usda.gov/reportGenerator/view_csv/customSingleStationReport/daily/start_of_period/1114:UT:SNTL%7Cid=%22%22%7Cname/-10,0/SNWD::value,WTEQ::value",
      "reported_name": "Garden City Summit",
-     "fetched_at": "2027-01-01T13:55-07:00",
+     "fetched_at": "2027-01-01T13:57-07:00",
      "latest_date": "2027-01-01",
      "days": {
       "2026-12-22": {
@@ -13001,7 +13001,7 @@
      "location": "Logan",
      "url": "https://data.rcc-acis.org/StnData?sid=USC00425186&sdate=2026-12-18&edate=2027-01-01&elems=snow,snwd,pcpn&output=csv",
      "reported_name": "LOGAN UTAH ST U",
-     "fetched_at": "2027-01-01T13:55-07:00",
+     "fetched_at": "2027-01-01T13:57-07:00",
      "latest_snow_date": "2026-12-31",
      "days": {
       "2026-12-18": {
